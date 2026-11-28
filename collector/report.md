@@ -1,6 +1,6 @@
-# Jobindsamling 2026-11-28 16:33 UTC
+# Jobindsamling 2026-11-28 23:14 UTC
 
-1099 studiejob gemt. AI-kald i denne kørsel: 31, oversættelser: 2.
+1099 studiejob gemt. AI-kald i denne kørsel: 1, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -110,12 +110,12 @@
 | Ballerup Kommune | emply | 1 | 1 | 45 opslag på joblisten, 1 ligner studiejob |
 | Novo Nordisk Fonden | workable | 5 | 1 |  |
 | Albertslund Kommune | emply | 1 | 1 | 18 opslag på joblisten, 1 ligner studiejob |
-| Billund Kommune | hrmanager | 10 | 0 |  |
+| Billund Kommune | hrmanager | 0 | 0 | fejl: ConnectionError |
 | Faxe Kommune | hrmanager | 25 | 0 |  |
 | Fredericia Kommune | emply | 0 | 0 | 31 opslag på joblisten, 0 ligner studiejob |
 | Frederikshavn Kommune | emply | 0 | 0 | 34 opslag på joblisten, 0 ligner studiejob |
 | Faaborg-Midtfyn Kommune | hrmanager | 29 | 0 |  |
-| Glostrup Kommune | emply | 1 | 1 | 31 opslag på joblisten, 1 ligner studiejob |
+| Glostrup Kommune | emply | 1 | 1 | 30 opslag på joblisten, 1 ligner studiejob |
 | Greve Kommune | hrmanager | 7 | 0 |  |
 | Guldborgsund Kommune | emply | 0 | 0 | 39 opslag på joblisten, 0 ligner studiejob |
 | Haderslev Kommune | emply | 1 | 1 | 33 opslag på joblisten, 1 ligner studiejob |
@@ -150,5 +150,5 @@
 | Kammeradvokaten | emply | 1 | 1 | 5 opslag på joblisten, 1 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 4 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 1013 | 960 | 1125 af 1125 opslag hentet, 1013 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 1013 | 957 | 1123 af 1123 opslag hentet, 1013 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 8 | 0 |  |

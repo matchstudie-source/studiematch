@@ -76861,5 +76861,34 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for marketing og business, naturvidenskab, teknik og teknologi.",
   "openToAll": false
+ },
+ "841b43373cde19296d6fa81c4d0bad2ce7534e82": {
+  "fam": "marketing",
+  "sec": [
+   "product"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 25,
+  "skills": [
+   "content-produktion",
+   "Adobe-pakken",
+   "WordPress",
+   "grafisk design",
+   "selvstændighed"
+  ],
+  "blurb": "Du laver content til sociale medier, gennemfører interviews og udarbejder kundecases samt grafisk marketingmateriale. Du vedligeholder virksomhedens WordPress-hjemmeside og støtter de løbende marketingaktiviteter, primært hjemmefra.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "marketing",
+   "kommunikation",
+   "medievidenskab",
+   "grafisk design",
+   "erhvervskommunikation",
+   "erhvervsøkonomi"
+  ],
+  "why": "Jobbet kræver kreative, kommunikative og grafiske kompetencer, som marketing-, kommunikations- og medieuddannelser giver.",
+  "openToAll": false
  }
 }

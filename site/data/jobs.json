@@ -9168,6 +9168,64 @@
  },
  {
   "studies": [
+   "jura",
+   "erhvervsjura",
+   "law",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura, sprog og kommunikation, samfundsvidenskab.",
+  "catFam": true,
+  "title": "Studiejob med mening? Bliv rådgiver hos Djøf",
+  "kind": "studiejob",
+  "co": "DJØF",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "legal",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "rådgivning",
+   "ansættelsesret",
+   "forhandling",
+   "sagsbehandling",
+   "kommunikation"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du rådgiver Djøf-medlemmer telefonisk og over mail om jobsøgning, løn, ansættelsesvilkår og trivsel. Du behandler og forhandler sager om fx manglende løn eller afskedigelse i tæt sparring med Djøfs juridiske konsulenter.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3056590/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x75018c00575f",
+  "live": true,
+  "blurbEn": "You will advise Djøf members by phone and email on job search, pay, employment terms, and well-being. You will handle and negotiate cases such as unpaid wages or dismissal, in close consultation with Djøf's legal advisors.",
+  "whyEn": "The employer is looking for students in law, languages and communication, and social sciences."
+ },
+ {
+  "studies": [
    "it",
    "datalogi",
    "software",
@@ -9557,6 +9615,53 @@
   "live": true,
   "blurbEn": "You teach dramaturgical analysis of scenes and works at BA level over two semesters and run study-support activities. You also take part in coordination meetings about how the teaching is organized.",
   "whyEn": "The employer is looking for students in pedagogy and education, humanities, social science."
+ },
+ {
+  "openToAll": false,
+  "catFam": true,
+  "title": "Studentermedhjælper til Marketing & Kommunikation - Interfiller A/S",
+  "kind": "studiejob",
+  "co": "DEDIKATION ApS",
+  "city": "København",
+  "region": "remote",
+  "hMin": 15,
+  "hMax": 25,
+  "danish": "plus",
+  "fam": "marketing",
+  "sec": [
+   "product"
+  ],
+  "famConf": "title",
+  "skills": [
+   "content-produktion",
+   "Adobe-pakken",
+   "WordPress",
+   "grafisk design",
+   "selvstændighed"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du laver content til sociale medier, gennemfører interviews og udarbejder kundecases samt grafisk marketingmateriale. Du vedligeholder virksomhedens WordPress-hjemmeside og støtter de løbende marketingaktiviteter, primært hjemmefra.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3154305/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "studies": [
+   "marketing",
+   "kommunikation",
+   "medievidenskab",
+   "grafisk design",
+   "erhvervskommunikation",
+   "erhvervsøkonomi"
+  ],
+  "why": "Jobbet kræver kreative, kommunikative og grafiske kompetencer, som marketing-, kommunikations- og medieuddannelser giver.",
+  "id": "x681505d966e1",
+  "live": true,
+  "blurbEn": "You create social media content, conduct interviews, write customer cases and design marketing materials. You maintain the company's WordPress website and support ongoing marketing activities, mainly remotely.",
+  "whyEn": "The role requires creative, communication and graphic design skills, such as those gained from marketing, communications or media studies."
  },
  {
   "studies": [
@@ -10725,6 +10830,65 @@
    "administration",
    "administrationsøkonom",
    "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "catFam": true,
+  "title": "Studentermedhjælper til Rigspolitiets Koncernregnskab",
+  "kind": "studiejob",
+  "co": "Rigspolitiet",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "finance",
+  "sec": [
+   "operations"
+  ],
+  "famConf": "title",
+  "skills": [
+   "Excel",
+   "regnskab",
+   "økonomisystemer",
+   "dokumentation",
+   "samarbejde"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2026-12-16T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper med det løbende regnskabsarbejde og vejleder andre enheder i brugen af økonomisystemer. Du laver også dokumentation af regnskabsregler og forretningsgange, lægger indhold på intranettet og bidrager med Excel-beregninger og notater.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3167189/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "xd6540cd306e7",
+  "live": true,
+  "blurbEn": "You help with ongoing accounting work and advise other units on using financial systems. You also document accounting rules and business procedures, post content on the intranet, and contribute Excel calculations and notes.",
+  "whyEn": "The employer is looking for students in administration, economics and auditing, social science."
+ },
+ {
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
    "kommunikation",
    "journalistik",
    "medie",
@@ -11097,8 +11261,8 @@
   "openToAll": false,
   "id": "x60faa945f764",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication, social sciences.",
-  "blurbEn": "You carry out market analyses of German industries and professional networks, and identify potential partners and key profiles. You help prepare meetings and contact with lawyers and judges in connection with network and partnership agreements."
+  "blurbEn": "You carry out market analyses of German industries and professional networks, and identify potential partners and key profiles. You help prepare meetings and contact with lawyers and judges in connection with network and partnership agreements.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication, social sciences."
  },
  {
   "studies": [
@@ -11146,8 +11310,8 @@
   "openToAll": false,
   "id": "xb06a6f758faf",
   "live": true,
-  "whyEn": "The employer is looking for students in social sciences.",
-  "blurbEn": "You help draft and communicate Venstre's political messages to traditional media, and you work on social media. You learn political communication in the secretariat at Christiansborg under the guidance of colleagues."
+  "blurbEn": "You help draft and communicate Venstre's political messages to traditional media, and you work on social media. You learn political communication in the secretariat at Christiansborg under the guidance of colleagues.",
+  "whyEn": "The employer is looking for students in social sciences."
  },
  {
   "studies": [
@@ -11217,8 +11381,8 @@
   "openToAll": false,
   "id": "xe6e30145746c",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, IT, languages and communication.",
-  "blurbEn": "You produce and edit videos and posts for Viaplay's social media, and you plan, publish and optimise content. You also take part in developing new formats and on shoot days."
+  "blurbEn": "You produce and edit videos and posts for Viaplay's social media, and you plan, publish and optimise content. You also take part in developing new formats and on shoot days.",
+  "whyEn": "The employer is looking for students in marketing and business, IT, languages and communication."
  },
  {
   "studies": [
@@ -11451,8 +11615,8 @@
   "openToAll": false,
   "id": "xc8f7799b8f57",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, economics and auditing, marketing, and business.",
-  "blurbEn": "You support management and client teams with financial reporting, data work and project analyses. You help with credit analysis, follow-up on clients' finances and updating presentations."
+  "blurbEn": "You support management and client teams with financial reporting, data work and project analyses. You help with credit analysis, follow-up on clients' finances and updating presentations.",
+  "whyEn": "The employer is looking for students in administration, economics and auditing, marketing, and business."
  },
  {
   "catFam": true,
@@ -11602,8 +11766,8 @@
   "openToAll": false,
   "id": "x1490c3613f48",
   "live": true,
-  "whyEn": "The employer is looking for students in IT and social sciences.",
-  "blurbEn": "You clean, analyse and visualise data, including in Power BI dashboards, and support the annual project and country reporting. You also work on accountability matters such as anti-corruption and complaints handling, and provide administrative support to the unit."
+  "blurbEn": "You clean, analyse and visualise data, including in Power BI dashboards, and support the annual project and country reporting. You also work on accountability matters such as anti-corruption and complaints handling, and provide administrative support to the unit.",
+  "whyEn": "The employer is looking for students in IT and social sciences."
  },
  {
   "studies": [
@@ -11671,8 +11835,8 @@
   "openToAll": false,
   "id": "x4962626da934",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, IT, languages and communication.",
-  "blurbEn": "You help plan delegations, export drives and trade fairs for Danish companies, and write invitations, news and reports. You also conduct member surveys and update the website and LinkedIn."
+  "blurbEn": "You help plan delegations, export drives and trade fairs for Danish companies, and write invitations, news and reports. You also conduct member surveys and update the website and LinkedIn.",
+  "whyEn": "The employer is looking for students in marketing and business, IT, languages and communication."
  },
  {
   "studies": [
@@ -11731,8 +11895,8 @@
   "openToAll": false,
   "id": "xa472070e0a26",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, economics and auditing, social science.",
-  "blurbEn": "You help the project economists with vouchers, documentation and budget follow-up on research projects. You may also work on reconciliations, project accounts and financial overviews, including for EU projects."
+  "blurbEn": "You help the project economists with vouchers, documentation and budget follow-up on research projects. You may also work on reconciliations, project accounts and financial overviews, including for EU projects.",
+  "whyEn": "The employer is looking for students in administration, economics and auditing, social science."
  },
  {
   "studies": [
@@ -11775,8 +11939,8 @@
   "openToAll": false,
   "id": "x798972c9db36",
   "live": true,
-  "whyEn": "The employer is looking for students in law.",
-  "blurbEn": "You lead exercise classes in administrative law, reviewing cases and answering questions from lectures. You may also provide guidance for mock exams, which are paid separately."
+  "blurbEn": "You lead exercise classes in administrative law, reviewing cases and answering questions from lectures. You may also provide guidance for mock exams, which are paid separately.",
+  "whyEn": "The employer is looking for students in law."
  },
  {
   "studies": [
@@ -11819,8 +11983,8 @@
   "openToAll": false,
   "id": "xa4e5e3b434b2",
   "live": true,
-  "whyEn": "The employer is looking for students in law.",
-  "blurbEn": "You lead exercise classes in administrative law, reviewing cases and summarising questions from lectures. The position also includes guidance for mock exams, which are paid separately."
+  "blurbEn": "You lead exercise classes in administrative law, reviewing cases and summarising questions from lectures. The position also includes guidance for mock exams, which are paid separately.",
+  "whyEn": "The employer is looking for students in law."
  },
  {
   "studies": [
@@ -11886,8 +12050,8 @@
   "openToAll": false,
   "id": "x7e2c51c4865e",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You find and tell stories about AART's architecture and urban development projects on LinkedIn, Instagram and aart.dk, and help with PR, press releases and events. You work with text, images and short videos from idea to finished content."
+  "blurbEn": "You find and tell stories about AART's architecture and urban development projects on LinkedIn, Instagram and aart.dk, and help with PR, press releases and events. You work with text, images and short videos from idea to finished content.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -11987,8 +12151,8 @@
   "openToAll": false,
   "id": "xb595c9c20be4",
   "live": true,
-  "whyEn": "The employer is looking for students in humanities and social sciences.",
-  "blurbEn": "You help develop policy in primary and lower secondary education, for example by writing meeting materials, background notes and drafts of replies to citizen enquiries. You also support ministerial work, for example with parliamentary committee materials, preparation for the minister's meetings and planning of conferences."
+  "blurbEn": "You help develop policy in primary and lower secondary education, for example by writing meeting materials, background notes and drafts of replies to citizen enquiries. You also support ministerial work, for example with parliamentary committee materials, preparation for the minister's meetings and planning of conferences.",
+  "whyEn": "The employer is looking for students in humanities and social sciences."
  },
  {
   "studies": [
@@ -12042,8 +12206,8 @@
   "openToAll": false,
   "id": "xa275d190419e",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, law and social sciences.",
-  "blurbEn": "You handle freedom of information requests and citizen enquiries, carry out legal research, and draft notes and documents. The work takes place in a ministry close to the political decision-making process."
+  "blurbEn": "You handle freedom of information requests and citizen enquiries, carry out legal research, and draft notes and documents. The work takes place in a ministry close to the political decision-making process.",
+  "whyEn": "The employer is looking for students in administration, law and social sciences."
  },
  {
   "studies": [
@@ -12100,8 +12264,8 @@
   "openToAll": false,
   "id": "x0eb70f99d64a",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, social science.",
-  "blurbEn": "You sell Djøf memberships to students at CBS through presentations, events and stands. You negotiate agreements with partners in the student environments and help develop campaigns."
+  "blurbEn": "You sell Djøf memberships to students at CBS through presentations, events and stands. You negotiate agreements with partners in the student environments and help develop campaigns.",
+  "whyEn": "The employer is looking for students in marketing and business, social science."
  },
  {
   "studies": [
@@ -12170,8 +12334,8 @@
   "openToAll": false,
   "id": "x19b2aa4d7f72",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, IT, medicine and health.",
-  "blurbEn": "You register and manage medical technical equipment, and help with purchasing, orders and stock management. You also staff the department's service desk and resolve practical enquiries from the hospital's departments."
+  "blurbEn": "You register and manage medical technical equipment, and help with purchasing, orders and stock management. You also staff the department's service desk and resolve practical enquiries from the hospital's departments.",
+  "whyEn": "The employer is looking for students in administration, IT, medicine and health."
  },
  {
   "catFam": true,
@@ -12265,8 +12429,8 @@
   "openToAll": false,
   "id": "x7c8902f8691f",
   "live": true,
-  "whyEn": "The employer is looking for students in social sciences.",
-  "blurbEn": "You extract, process and quality-assure HR data, and create reports and data visualisations in Power BI and Excel. You also help set up HR systems, maintain data sources and test new solutions."
+  "blurbEn": "You extract, process and quality-assure HR data, and create reports and data visualisations in Power BI and Excel. You also help set up HR systems, maintain data sources and test new solutions.",
+  "whyEn": "The employer is looking for students in social sciences."
  },
  {
   "studies": [
@@ -12319,8 +12483,8 @@
   "openToAll": false,
   "id": "xd393638b1355",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology, construction, machinery, and design.",
-  "blurbEn": "You work side by side with experienced engineers and practitioners on asphalt production, laying and quality control. You take part in project management and meetings across departments, and you can influence your own tasks."
+  "blurbEn": "You work side by side with experienced engineers and practitioners on asphalt production, laying and quality control. You take part in project management and meetings across departments, and you can influence your own tasks.",
+  "whyEn": "The employer is looking for students in engineering and technology, construction, machinery, and design."
  },
  {
   "studies": [
@@ -12376,8 +12540,8 @@
   "openToAll": false,
   "id": "xae1f492555ef",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science.",
-  "blurbEn": "You help prepare the economic negotiations with KL and Danske Regioner, and carry out analyses of municipal and regional finances and task management. You also help draft decision papers on developing the public sector."
+  "blurbEn": "You help prepare the economic negotiations with KL and Danske Regioner, and carry out analyses of municipal and regional finances and task management. You also help draft decision papers on developing the public sector.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science."
  },
  {
   "openToAll": false,
@@ -12472,8 +12636,8 @@
   "openToAll": false,
   "id": "x63af0b52c968",
   "live": true,
-  "whyEn": "The employer is looking for students in social sciences.",
-  "blurbEn": "You screen and analyse portfolios, process ESG data, and prepare company dialogues and voting at annual general meetings. You also help develop the team's analysis tools and with reporting."
+  "blurbEn": "You screen and analyse portfolios, process ESG data, and prepare company dialogues and voting at annual general meetings. You also help develop the team's analysis tools and with reporting.",
+  "whyEn": "The employer is looking for students in social sciences."
  },
  {
   "openToAll": false,
@@ -12633,8 +12797,8 @@
   "openToAll": false,
   "id": "xd7118c84b3f8",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, IT, and engineering and technology.",
-  "blurbEn": "You help with operation and ongoing improvement of the SAP EWM system, which supports warehouses and the supply chain at Novo Nordisk. Tasks include incident management, finance-related tasks, reporting, and preparing materials and meeting minutes."
+  "blurbEn": "You help with operation and ongoing improvement of the SAP EWM system, which supports warehouses and the supply chain at Novo Nordisk. Tasks include incident management, finance-related tasks, reporting, and preparing materials and meeting minutes.",
+  "whyEn": "The employer is looking for students in marketing and business, IT, and engineering and technology."
  },
  {
   "studies": [
@@ -12693,8 +12857,8 @@
   "openToAll": false,
   "id": "xc9f6f07dbe4f",
   "live": true,
-  "whyEn": "The employer is looking for students in natural science, medicine, and health.",
-  "blurbEn": "You turn workshop results and process changes into training material such as PowerPoint slides, web pages and videos. You also help project managers plan meetings, document decisions and follow up on actions."
+  "blurbEn": "You turn workshop results and process changes into training material such as PowerPoint slides, web pages and videos. You also help project managers plan meetings, document decisions and follow up on actions.",
+  "whyEn": "The employer is looking for students in natural science, medicine, and health."
  },
  {
   "studies": [
@@ -16803,64 +16967,6 @@
   "live": true,
   "blurbEn": "You will find and contact candidates, especially for sales positions, via LinkedIn and other platforms, and screen them by phone. You will help write job ads together with managers and support other departments with recruitment.",
   "whyEn": "The employer is looking for students in HR."
- },
- {
-  "studies": [
-   "jura",
-   "erhvervsjura",
-   "law",
-   "kommunikation",
-   "journalistik",
-   "medie",
-   "sprog",
-   "engelsk",
-   "tysk",
-   "fransk",
-   "spansk",
-   "statskundskab",
-   "samfundsvidenskab",
-   "sociologi",
-   "økonomi",
-   "politik",
-   "antropologi",
-   "samfundsfag",
-   "socialvidenskab"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for jura, sprog og kommunikation, samfundsvidenskab.",
-  "catFam": true,
-  "title": "Studiejob med mening? Bliv rådgiver hos Djøf",
-  "kind": "studiejob",
-  "co": "DJØF",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 15,
-  "hMax": 15,
-  "danish": "required",
-  "fam": "legal",
-  "sec": [],
-  "famConf": "title",
-  "skills": [
-   "rådgivning",
-   "ansættelsesret",
-   "forhandling",
-   "sagsbehandling",
-   "kommunikation"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du rådgiver Djøf-medlemmer telefonisk og over mail om jobsøgning, løn, ansættelsesvilkår og trivsel. Du behandler og forhandler sager om fx manglende løn eller afskedigelse i tæt sparring med Djøfs juridiske konsulenter.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3056590/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x75018c00575f",
-  "live": true,
-  "blurbEn": "You will advise Djøf members by phone and email on job search, pay, employment terms, and well-being. You will handle and negotiate cases such as unpaid wages or dismissal, in close consultation with Djøf's legal advisors.",
-  "whyEn": "The employer is looking for students in law, languages and communication, and social sciences."
  },
  {
   "studies": [
@@ -23921,58 +24027,6 @@
   "live": true,
   "blurbEn": "You create marketing content such as posts, newsletters, and short videos, and help plan campaigns and events for the AI interpretation solution Lets Talk. You also research target groups and competitors and contribute to sales materials.",
   "whyEn": "The employer is looking for students in marketing and business, languages and communication."
- },
- {
-  "studies": [
-   "økonomi",
-   "revision",
-   "regnskab",
-   "finans",
-   "finansøkonom",
-   "erhvervsøkonomi",
-   "ha",
-   "cand.merc",
-   "jura",
-   "erhvervsjura",
-   "law"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, jura.",
-  "catFam": true,
-  "title": "Jurastuderende til efterforskningscentret for Økonomisk Kriminalitet",
-  "kind": "studiejob",
-  "co": "Rigspolitiet",
-  "city": "Horsens",
-  "region": "oj",
-  "hMin": 15,
-  "hMax": 15,
-  "danish": "required",
-  "fam": "finance",
-  "sec": [
-   "legal"
-  ],
-  "famConf": "title",
-  "skills": [
-   "juridisk analyse",
-   "skriftlige produkter",
-   "strafferet",
-   "straffeproces",
-   "forvaltningsret"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": "2026-12-03T00:00:00+00:00",
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du vurderer juridiske spørgsmål i sager om økonomisk kriminalitet, fx værneting, påtalebegæringer og internationale retsanmodninger, og skriver de tilhørende dokumenter. Arbejdet er 15 timer om ugen på to faste dage i Horsens.",
-  "req": "jura",
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3163645/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x196c7c39b9c7",
-  "live": true,
-  "blurbEn": "You assess legal issues in economic crime cases, e.g. venue, prosecution requests, and international legal requests, and write the related documents. The work is 15 hours per week on two fixed days in Horsens.",
-  "whyEn": "The employer is looking for students in economics and auditing, law."
  },
  {
   "studies": [
@@ -33054,53 +33108,6 @@
   "live": true,
   "blurbEn": "You validate product documentation and coordinate with buyers and suppliers on compliance requirements. You work with EU regulations such as PPWR and the Digital Product Passport and help optimize the team's processes.",
   "whyEn": "The employer is looking for students in administration, social science, production, and logistics."
- },
- {
-  "openToAll": false,
-  "catFam": true,
-  "title": "Studentermedhjælper til Marketing & Kommunikation - Interfiller A/S",
-  "kind": "studiejob",
-  "co": "DEDIKATION ApS",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 15,
-  "hMax": 25,
-  "danish": "required",
-  "fam": "marketing",
-  "sec": [
-   "product"
-  ],
-  "famConf": "title",
-  "skills": [
-   "Adobe-pakken",
-   "WordPress",
-   "content-produktion",
-   "grafisk design",
-   "selvstændighed"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du laver content til sociale medier, interviews og kundecases samt grafisk marketingmateriale. Du opdaterer også virksomhedens WordPress-hjemmeside.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3154305/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "studies": [
-   "markedsføringsøkonomi",
-   "kommunikation",
-   "medievidenskab",
-   "grafisk design",
-   "journalistik",
-   "erhvervsøkonomi"
-  ],
-  "why": "Jobbet kræver kommunikation, markedsføring og grafiske kompetencer, som netop undervises i på disse uddannelser.",
-  "id": "x681505d966e1",
-  "live": true,
-  "blurbEn": "You create content for social media, interviews, and customer cases, as well as graphic marketing material. You also update the company's WordPress website.",
-  "whyEn": "The job requires communication, marketing, and graphic design skills, which are taught in these programs."
  },
  {
   "studies": [
