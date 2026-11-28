@@ -580,6 +580,13 @@ Object.assign(EN,{
 "Startup-jobbørs":"Startup job board","Universitetets jobside":"University job page","Kommunens jobportal":"Municipal job portal","Regionens jobportal":"Regional job portal","Statens jobportal":"Government job portal","Vikarbureau":"Temp agency","Vagtbureau":"Staffing agency","Lægeforeningernes jobopslag":"Medical association job posts",
 "Del jobbet":"Share the job","Søg, fx firma, by eller Excel":"Search, e.g. company, city or Excel","Søg i job":"Search jobs","Sortering":"Sort","Bedste match":"Best match","Nyeste først":"Newest first","Frist først":"Deadline first","Linket er kopieret. Send det til en ven.":"Link copied. Send it to a friend.","Nogen har delt et job med dig":"Someone shared a job with you","Til mit feed":"To my feed","Find job, der passer til mig":"Find jobs that fit me","Se jobbet":"See the job",
 "er kun for studerende på en bestemt skole, fx CBS":"are only for students at a specific school, like CBS",
+"Opret en gratis bruger, så dine matches, gemte job og dit CV er med dig på alle enheder.":"Create a free account so your matches, saved jobs and CV follow you on all your devices.","Ikke nu":"Not now",
+"Din profil bliver i din browser, medmindre du opretter en bruger.":"Your profile stays in your browser unless you create an account.","Job hentes fra arbejdsgivernes egne sider og jobportaler, vi samarbejder med.":"Jobs are collected from employers' own sites and job portals we work with.","Eksempeljob fra opdigtede virksomheder.":"Example jobs from made-up companies.",
+"Vi har læst det ud fra navnet, du skrev, så det er et groft gæt. Justér herunder, så rammer vi bedre.":"We read this from the name you typed, so it's a rough guess. Adjust it below and we'll hit better.",
+"Højst én gang om dagen":"At most once a day","Én gang om ugen":"Once a week","Hvor tit":"How often",
+"Du er logget ind med en midlertidig adgangskode. Vælg en ny, som kun du kender.":"You are logged in with a temporary password. Choose a new one that only you know.",
+"Skriv navnet på din uddannelse.":"Type the name of your degree.","Fjern CV":"Remove CV",
+"Vælg din egen adgangskode":"Choose your own password","Bachelorfag":"Bachelor minor","Ingen uddannelse valgt":"No degree chosen",
 "Advokat":"Law firm","Biotek":"Biotech","Byggeri":"Construction","Børn og unge":"Children and youth","Detailhandel":"Retail","Energi":"Energy","Fonde":"Foundations","Fødevarer og drikkevarer":"Food and beverages","Fødevarer og drikke":"Food and beverages","Ingeniørrådgivning":"Engineering consultancy","Interesseorganisation":"Interest organisation","Jobportal for studerende":"Student job portal","Logistik og shipping":"Logistics and shipping","Medicinal":"Pharmaceuticals","Medicinsk udstyr":"Medical devices","Medier":"Media","Offentlig":"Public sector","Offentlig sektor":"Public sector","Pension og forsikring":"Pensions and insurance","Revision og rådgivning":"Audit and advisory","Rådgivning":"Consulting","Sundhed":"Health","Sundhed og region":"Health and regions","Tech og software":"Tech and software","Telekommunikation":"Telecom","Uddannelse og forskning":"Education and research","Uddannelse":"Education","Finans":"Finance","Transport":"Transport","Produktion":"Manufacturing","Kultur":"Culture","Forskning":"Research","Socialt arbejde":"Social work","Pharma og medtech":"Pharma and medtech"
 });
 EN_RE.push(
@@ -1408,7 +1415,7 @@ function vLanding(){
       </form>
     </div></section>
   </main>
-  <footer class="foot"><div class="wrap"><span class="foot-links"><b>Studiematch</b><a href="${L("/privatliv.html","/privacy.html")}">Privatliv</a><a href="mailto:matchstudie@gmail.com">Kontakt</a></span><span>${LIVE?"Job hentes fra arbejdsgivernes egne sider og jobportaler, vi samarbejder med.":"Eksempeljob fra opdigtede virksomheder."} Din profil bliver i din browser, medmindre du opretter en bruger.</span></div></footer>`;
+  <footer class="foot"><div class="wrap"><span class="foot-links"><b>Studiematch</b><a href="${L("/privatliv.html","/privacy.html")}">Privatliv</a><a href="mailto:matchstudie@gmail.com">Kontakt</a></span><span><span>${LIVE?"Job hentes fra arbejdsgivernes egne sider og jobportaler, vi samarbejder med.":"Eksempeljob fra opdigtede virksomheder."}</span> <span>Din profil bliver i din browser, medmindre du opretter en bruger.</span></span></div></footer>`;
 }
 
 function vOnboard(){
@@ -1613,8 +1620,8 @@ function tProfile(){
 
   <section class="pcard"><h2>Dine uddannelser</h2>
     <ul class="edu-list">
-      <li class="edu"><div><b>${esc(p.programName||"Ingen uddannelse valgt")}</b><span class="fine">${[p.uni,p.level?LEVELS[p.level]:"",p.guessed?(p.aiWeights?"tolket af AI":"tolket ud fra din tekst"):""].filter(Boolean).map(esc).join(" · ")}</span></div><span class="tag">Primær</span><button class="btn btn-ghost btn-sm" data-act="program-sheet" data-v="replace">Skift</button></li>
-      ${(p.extra||[]).map((e,i)=>`<li class="edu"><div><b>${esc(e.name)}</b><span class="fine">${[e.uni,e.level?LEVELS[e.level]:"",e.guessed?(e.ai?"tolket af AI":"tolket ud fra din tekst"):""].filter(Boolean).map(esc).join(" · ")}</span></div><button class="btn btn-quiet btn-sm" data-act="edu-primary" data-i="${i}">Gør til primær</button><button class="mini-x" data-act="edu-remove" data-i="${i}" aria-label="Fjern ${esc(e.name)}">${I.x}</button></li>`).join("")}
+      <li class="edu"><div><b>${esc(p.programName||"Ingen uddannelse valgt")}</b><span class="fine">${[p.uni,p.level?LEVELS[p.level]:"",p.guessed?(p.aiWeights?"tolket af AI":"tolket ud fra din tekst"):""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join(" · ")}</span></div><span class="tag">Primær</span><button class="btn btn-ghost btn-sm" data-act="program-sheet" data-v="replace">Skift</button></li>
+      ${(p.extra||[]).map((e,i)=>`<li class="edu"><div><b>${esc(e.name)}</b><span class="fine">${[e.uni,e.level?LEVELS[e.level]:"",e.guessed?(e.ai?"tolket af AI":"tolket ud fra din tekst"):""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join(" · ")}</span></div><button class="btn btn-quiet btn-sm" data-act="edu-primary" data-i="${i}">Gør til primær</button><button class="mini-x" data-act="edu-remove" data-i="${i}" aria-label="Fjern ${esc(e.name)}">${I.x}</button></li>`).join("")}
     </ul>
     ${(p.extra||[]).length<3?`<div><button class="btn btn-ghost btn-sm" data-act="program-sheet" data-v="add">+ Tilføj en uddannelse mere</button><p class="fine">Fx din bachelor, hvis du nu læser kandidat, eller et sidefag. Vi matcher på alle dine uddannelser.</p></div>`:""}
     <div class="field"><label class="label" for="pf-sem">Semester</label><select id="pf-sem" class="select" data-change="semester"><option value="">Ikke angivet</option>${sems.map((x,i)=>`<option value="${i+1}" ${String(p.semester)===String(i+1)?"selected":""}>${x}</option>`).join("")}</select></div>
@@ -1656,7 +1663,7 @@ function tProfile(){
     ${ACC.user?`<p class="hint">Få en mail, når der kommer nye studiejob, der passer til din uddannelse og dine filtre. Kun når der er noget nyt.</p>
       <div class="toggle-row"><button class="switch" role="switch" aria-checked="${!!p.alerts}" data-act="alerts" aria-label="Mail mig nye job, der passer til mig"></button><span>Mail mig nye job, der passer til mig</span></div>
       ${p.alerts?`<div class="chips" role="group" aria-label="Hvor tit"><button class="chip" data-act="alert-freq" data-v="daily" aria-pressed="${p.alertFreq!=="weekly"}">Højst én gang om dagen</button><button class="chip" data-act="alert-freq" data-v="weekly" aria-pressed="${p.alertFreq==="weekly"}">Én gang om ugen</button></div>
-      <p class="fine">Mailene går til ${esc(ACC.user.email)}.</p>`:""}`
+      <p class="fine">${L("Mailene går til","Emails go to")} <span data-notr>${esc(ACC.user.email)}</span>.</p>`:""}`
     :`<p class="hint">Opret en gratis bruger, så mailer vi dig, når der kommer nye studiejob, der passer til din uddannelse.</p><div><button class="btn btn-primary btn-sm" data-act="auth" data-v="signup">Opret bruger og få jobmails</button></div>`}
   </section>
 
