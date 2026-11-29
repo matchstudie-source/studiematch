@@ -76890,5 +76890,35 @@
   ],
   "why": "Jobbet kræver kreative, kommunikative og grafiske kompetencer, som marketing-, kommunikations- og medieuddannelser giver.",
   "openToAll": false
+ },
+ "7017ea9e5cf05d57de9cf912f10cae9e93442f6c": {
+  "fam": "bi",
+  "sec": [
+   "pmo",
+   "operations"
+  ],
+  "danish": "no",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "Power BI",
+   "dataanalyse",
+   "statistik",
+   "prognoser",
+   "programmering"
+  ],
+  "blurb": "Du laver analyser og prognoser, der understøtter porteføljeplanlægning og beslutninger om teamets fremtidige kapacitet. Du arbejder med Power BI og andre data- og automatiseringsværktøjer.",
+  "deadlineAt": "2026-12-06T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "it-teknologi",
+   "maskinteknik",
+   "elektroteknik",
+   "design og innovation",
+   "produktudvikling"
+  ],
+  "why": "Jobbet kræver teknisk forståelse, dataarbejde og interesse for systemer og automatisering, som især tekniske og it-uddannelser dækker.",
+  "openToAll": false
  }
 }
