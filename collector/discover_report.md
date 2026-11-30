@@ -1,6 +1,6 @@
-# Virksomhedsfinder 2026-11-23 04:14 UTC
+# Virksomhedsfinder 2026-11-30 04:20 UTC
 
-319 virksomheder tjekket. Jobsystem fundet hos 121. Nye kilder tilføjet: 1.
+319 virksomheder tjekket. Jobsystem fundet hos 124. Nye kilder tilføjet: 1.
 
 | Virksomhed | Fundet | Status |
 | --- | --- | --- |
@@ -57,7 +57,7 @@
 | Saxo Bank | workday: https://saxobank.wd3.myworkdayjobs.com/en-US/CareeratSaxoBank | kendt |
 | Lunar | teamtailor: https://jobs.lunar.app | kendt |
 | Pleo | ashby: pleo | kendt |
-| PFA |  | intet jobsystem fundet |
+| PFA | sitemap: https://www.pfa.dk | kendt |
 | ATP | hrmanager: atp | kendt |
 | PensionDanmark |  | intet jobsystem fundet |
 | Danica Pension |  | intet jobsystem fundet |
@@ -82,7 +82,7 @@
 | KMD |  | intet jobsystem fundet |
 | Systematic |  | intet jobsystem fundet |
 | Trifork |  | intet jobsystem fundet |
-| twoday | teamtailor: https://twodayfinland.teamtailor.com | kendt |
+| twoday | teamtailor: https://twodaydenmark.teamtailor.com | kendt |
 | Columbus | teamtailor: https://careers.columbusglobal.com | kendt |
 | Siteimprove |  | intet jobsystem fundet |
 | Templafy | teamtailor: https://templafy.teamtailor.com | kendt |
@@ -162,7 +162,7 @@
 | Zealand |  | intet jobsystem fundet |
 | Rigshospitalet |  | intet jobsystem fundet |
 | Novo Nordisk Fonden | workable: novonordiskfoundation | kendt |
-| Carlsbergfondet |  | intet jobsystem fundet |
+| Carlsbergfondet | teamtailor: https://hudsonnordicdenmark.teamtailor.com | ny |
 | Red Barnet |  | forsiden kunne ikke hentes |
 | Dansk Røde Kors | emply: https://rodekors.career.emply.com | kendt |
 | Mellemfolkeligt Samvirke | hrmanager: MFS | kendt |
@@ -295,7 +295,7 @@
 | Tivoli |  | intet jobsystem fundet |
 | Zalando Danmark |  | intet jobsystem fundet |
 | Boozt | teamtailor: https://careers.booztgroup.com | kendt |
-| Nemlig.com | hrmanager: nemlig | ny |
+| Nemlig.com | hrmanager: nemlig | kendt |
 | Wolt Danmark |  | intet jobsystem fundet |
 | Just Eat |  | forsiden kunne ikke hentes |
 | Vivino |  | forsiden kunne ikke hentes |
@@ -307,7 +307,7 @@
 | Ringkjøbing Landbobank |  | forsiden kunne ikke hentes |
 | Vestjysk Bank |  | intet jobsystem fundet |
 | Lån & Spar Bank |  | intet jobsystem fundet |
-| Topdanmark | workday: https://if.wd502.myworkdayjobs.com/Careers | kendt |
+| Topdanmark | workday: https://if.wd3.myworkdayjobs.com/Careers | kendt |
 | Willis Towers Watson Danmark |  | forsiden kunne ikke hentes |
 | Accenture Danmark | workday: https://accenture.wd103.myworkdayjobs.com/AccentureCareers | kendt |
 | McKinsey København |  | forsiden kunne ikke hentes |
@@ -318,7 +318,7 @@
 | Gorrissen Federspiel |  | intet jobsystem fundet |
 | Bech-Bruun | emply: https://bechbruun.career.emply.com | kendt |
 | Plesner |  | intet jobsystem fundet |
-| Accura |  | forsiden kunne ikke hentes |
+| Accura | hrmanager: accura | kendt |
 | DLA Piper Danmark |  | forsiden kunne ikke hentes |
 | Mazanti-Andersen |  | intet jobsystem fundet |
 | Lundgrens |  | intet jobsystem fundet |

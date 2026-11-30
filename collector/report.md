@@ -1,6 +1,6 @@
-# Jobindsamling 2026-11-29 23:30 UTC
+# Jobindsamling 2026-11-30 04:49 UTC
 
-1064 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 1.
+997 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | AutoProff | greenhouse | 15 | 1 |  |
 | Worksome | greenhouse | 0 | 0 | fejl: ConnectionError |
 | Veo | lever | 25 | 3 |  |
-| SEB | lever | 162 | 0 |  |
+| SEB | lever | 151 | 0 |  |
 | Devoteam | smartrecruiters | 100 | 1 |  |
 | Københavns Universitet | careerpage | 0 | 0 |  |
 | Danske Regioner | emply | 0 | 0 | 3 opslag på joblisten, 0 ligner studiejob |
@@ -32,7 +32,7 @@
 | Carelink | evergreen | 1 | 1 |  |
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 11 | 0 |  |
-| Region Syddanmark | hrmanager | 237 | 3 |  |
+| Region Syddanmark | hrmanager | 219 | 3 |  |
 | Novo Nordisk | rmk | 7 | 4 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
@@ -44,7 +44,7 @@
 | Energinet | hrmanager | 21 | 1 |  |
 | Norlys | sitemap | 2 | 2 |  |
 | Andel | hrmanager | 16 | 1 |  |
-| HOFOR | hrmanager | 17 | 0 |  |
+| HOFOR | hrmanager | 15 | 0 |  |
 | Carlsberg | rmk | 1 | 0 |  |
 | Danish Crown | rmk | 1 | 1 |  |
 | Royal Unibrew | sitemap | 0 | 0 |  |
@@ -60,7 +60,7 @@
 | Lunar | teamtailor | 24 | 0 |  |
 | Pleo | ashby | 29 | 0 |  |
 | PFA | sitemap | 0 | 0 |  |
-| ATP | hrmanager | 20 | 0 |  |
+| ATP | hrmanager | 16 | 0 |  |
 | PKA | hrmanager | 0 | 0 |  |
 | Alka | rmk | 15 | 12 |  |
 | Gjensidige | rmk | 1 | 0 |  |
@@ -79,7 +79,7 @@
 | 3 Danmark | teamtailor | 14 | 1 |  |
 | ISS | rmk | 1 | 0 |  |
 | HK | hrmanager | 9 | 1 |  |
-| Aarhus Kommune | hrmanager | 218 | 7 |  |
+| Aarhus Kommune | hrmanager | 213 | 7 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
 | Aalborg Kommune | emply | 1 | 1 | 105 opslag på joblisten, 1 ligner studiejob |
 | Frederiksberg Kommune | emply | 1 | 1 | 67 opslag på joblisten, 1 ligner studiejob |
@@ -107,7 +107,7 @@
 | DSV | rmk | 5 | 4 |  |
 | Coloplast | rmk | 3 | 2 |  |
 | Ascendis Pharma | workable | 23 | 0 |  |
-| Ballerup Kommune | emply | 1 | 1 | 42 opslag på joblisten, 1 ligner studiejob |
+| Ballerup Kommune | emply | 1 | 1 | 43 opslag på joblisten, 1 ligner studiejob |
 | Novo Nordisk Fonden | workable | 5 | 1 |  |
 | Albertslund Kommune | emply | 1 | 1 | 17 opslag på joblisten, 1 ligner studiejob |
 | Billund Kommune | hrmanager | 9 | 0 |  |
@@ -145,10 +145,11 @@
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 10 | 0 |  |
 | Danske Spil | teamtailor | 3 | 0 |  |
-| Topdanmark | workday | 2 | 0 |  |
+| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 1 | 1 | 5 opslag på joblisten, 1 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 4 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 980 | 926 | 1090 af 1090 opslag hentet, 980 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 970 | 916 | 1080 af 1080 opslag hentet, 970 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 8 | 0 |  |
+| Carlsbergfondet | teamtailor | 9 | 0 |  |
