@@ -31,7 +31,7 @@ class ParseTests(unittest.TestCase):
     def test_greenhouse(self):
         jobs = sources.parse_greenhouse_json(json.loads(fixture("greenhouse.json")), "Eksempel")
         self.assertEqual(jobs[0]["company"], "Eksempel ApS")
-        self.assertEqual(jobs[0]["deadline_at"][:10], "2026-11-30")
+        self.assertEqual(jobs[0]["deadline_at"][:10], "2099-11-30")
         self.assertIn("social media", jobs[0]["description"])
 
     def test_lever(self):
@@ -166,7 +166,7 @@ class AiTest(unittest.TestCase):
 
             def json(self):
                 return {"content": [{"type": "text", "text": '{"is_student_job": true, "fam": "finance", "sec": ["bi", "nope"], '
-                                     '"danish": "plus", "h_min": 10, "h_max": 15, "skills": ["Excel"], "deadline": "2026-12-01", '
+                                     '"danish": "plus", "h_min": 10, "h_max": 15, "skills": ["Excel"], "deadline": "2099-12-01", '
                                      '"blurb_da": "Du hjælper med regnskab."}'}]}
 
         original = enrich.requests.post
