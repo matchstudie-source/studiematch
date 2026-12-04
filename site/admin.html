@@ -38,6 +38,7 @@ main{padding:22px 0 60px;display:grid;gap:18px}
 h1{font-size:24px;margin:0}
 h2{font-size:16px;margin:0 0 10px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);min-width:0}
+th.n{text-align:right}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
 .kpi .v{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
@@ -130,7 +131,7 @@ function vLogin(msg){
 /* ---------- ramme ---------- */
 function shell(body){
   const pend=st.stats&&st.stats.pendingJobs?` <span class="pill">${st.stats.pendingJobs}</span>`:"";
-  const tabs=[["overview","Overblik"],["activity","Aktivitet"],["alljobs","Alle job"],["jobs","Opslag"+pend],["users","Brugere"],["companies","Virksomheder"]];
+  const tabs=[["overview","Overblik"],["insight","Indsigt"],["activity","Aktivitet"],["alljobs","Alle job"],["jobs","Opslag"+pend],["users","Brugere"],["companies","Virksomheder"]];
   return `<header><div class="wrap top">
     <div class="brand"><i></i>Studiematch <small>Admin</small></div>
     <nav class="tabs">${tabs.map(([k,l])=>`<button data-tab="${k}" ${st.tab===k?'aria-current="page"':""}>${l}</button>`).join("")}</nav>
@@ -359,10 +360,90 @@ async function loadAllJobs(){
   st.all=[...direct,...a]; st.hidden=h.ok?h.data.hidden:[]; render();
 }
 
+/* ---------- Virksomhedsindsigt ---------- */
+const FAMS={supply:"Supply chain",procurement:"Indkøb",pmo:"Projektledelse",bizdev:"Forretningsudvikling",strategy:"Strategi og rådgivning",salesops:"Salgsoperationer",logistics:"Logistik",operations:"Drift og processer",bi:"BI og data",finance:"Økonomi og regnskab",marketing:"Marketing",product:"Produkt og UX",software:"Software",datasci:"Data science",hr:"HR",sustain:"Bæredygtighed",customer:"Kundesucces",legal:"Jura",research:"Forskning",engineering:"Ingeniørarbejde",health:"Sundhed",education:"Pædagogik",social:"Socialt arbejde",public:"Offentlig forvaltning"};
+const SCHOOL_RE=/\b(DTU|CBS|KU|ITU|RUC|AU|AAU|SDU|Aarhus Universitet|Københavns Universitet|Copenhagen Business School|Danmarks Tekniske Universitet)\b/g;
+const SCHOOL_KEY={"aarhus universitet":"AU","københavns universitet":"KU","copenhagen business school":"CBS","danmarks tekniske universitet":"DTU"};
+const MIN_GROUP=10;
+st.ins={days:90,co:"",report:false,data:null};
+const pct=(a,b)=>!b?"–":!a?"0 %":`${(100*a/b).toFixed(a/b<.1?1:0)} %`;
+const clicks=r=>r.apply_click||0;
+function kGroups(rows){
+  if(!st.ins.report) return rows;
+  const keep=rows.filter(r=>r.seen>=MIN_GROUP && r.key), rest=rows.filter(r=>!(r.seen>=MIN_GROUP && r.key));
+  if(!rest.length) return keep;
+  const o={key:`Andre (grupper under ${MIN_GROUP})`,seen:0};
+  for(const r of rest) for(const k of ["seen","apply_click","save","like","dismiss","share"]) o[k]=(o[k]||0)+(r[k]||0);
+  return [...keep,o];
+}
+function targeting(co){
+  const jobs=(st.all||[]).filter(j=>j.co===co); const only=new Set(), named=new Set();
+  for(const j of jobs){
+    (j.onlySchools||[]).forEach(k=>only.add(k.toUpperCase()));
+    const txt=`${j.title} ${j.blurb||""} ${[].concat(j.why||[]).join(" ")}`;
+    for(const m of txt.matchAll(SCHOOL_RE)) named.add(SCHOOL_KEY[m[1].toLowerCase()]||m[1].toUpperCase());
+  }
+  return {jobs:jobs.length,only:[...only],named:[...named]};
+}
+function insightText(d){
+  const t=d.detail, tot=t.bySchool.reduce((a,r)=>({seen:a.seen+r.seen,c:a.c+clicks(r),s:a.s+(r.save||0)}),{seen:0,c:0,s:0});
+  const sch=kGroups(t.bySchool).filter(r=>clicks(r)).map(r=>`  ${r.key||"Ukendt"}: ${clicks(r)} klik (${pct(clicks(r),tot.c)})`).join("\n");
+  const prg=kGroups(t.byProgram).filter(r=>clicks(r)).slice(0,8).map(r=>`  ${r.key||"Ukendt"}: ${clicks(r)} klik`).join("\n");
+  const jobs=t.byJob.slice(0,8).map(r=>`  ${(r.label||r.key).split(" · ")[0]}: ${r.seen} visninger, ${clicks(r)} klik (${pct(clicks(r),r.seen)})`).join("\n");
+  return `${t.company} på Studiematch, de seneste ${d.days} dage\n\nVisninger: ${tot.seen}\nKlik videre til opslaget: ${tot.c} (${pct(tot.c,tot.seen)} af visningerne)\nGemt: ${tot.s}\n\nHvem klikker (skole):\n${sch||"  Ingen klik endnu"}\n\nHvem klikker (uddannelse):\n${prg||"  Ingen klik endnu"}\n\nOpslag:\n${jobs||"  Ingen data endnu"}\n\nTallene er samlede og anonyme. Grupper med under ${MIN_GROUP} personer er lagt sammen.`;
+}
+function vInsight(){
+  const I=st.ins, d=I.data;
+  const head=`<div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <h1 style="margin:0">${I.co?`<button class="btn" data-ins-back style="font-size:14px;vertical-align:middle">← Alle</button> ${esc(I.co)}`:"Virksomhedsindsigt"}</h1>
+    <div class="row" style="gap:8px;align-items:center">
+      <select class="input" id="ins-days" style="width:auto">${[30,90,365].map(n=>`<option value="${n}" ${I.days===n?"selected":""}>${n} dage</option>`).join("")}</select>
+      <label class="small"><input type="checkbox" id="ins-report" ${I.report?"checked":""}> Rapportvisning</label>
+    </div></div>
+    <p class="muted small">Visninger tælles, når et job har været på skærmen i et sekund. Klik, gem og fravalg har skole og uddannelse med fra ${"4. dec. 2026"}. ${I.report?`Rapportvisning lægger grupper med under ${MIN_GROUP} visninger sammen, så ingen kan genkendes. Brug den, når I deler tal med en virksomhed.`:"Slå Rapportvisning til, før du deler tal med en virksomhed."}</p>`;
+  if(!d) return head+`<p class="muted">Henter…</p>`;
+  if(!I.co){
+    const rows=d.companies.map(c=>`<tr data-ins-co="${esc(c.company)}" style="cursor:pointer"><td><b>${esc(c.company)}</b><div class="small muted">${c.jobs||0} job vist</div></td>
+      <td class="n">${fmt(c.seen)}</td><td class="n">${fmt(clicks(c))}</td><td class="n">${pct(clicks(c),c.seen)}</td><td class="n hide-s">${fmt(c.save||0)}</td><td class="n hide-s">${fmt(c.dismiss||0)}</td></tr>`).join("");
+    const sf={}; for(const r of d.schoolFam){ (sf[r.school]=sf[r.school]||[]).push(r); }
+    return head+`<section class="card"><h2>Virksomheder</h2><p class="muted small">Tryk på en virksomhed for at se, hvem der klikker på deres job.</p>
+      <div class="scroll"><table><thead><tr><th>Virksomhed</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n hide-s">Gemt</th><th class="n hide-s">Fravalgt</th></tr></thead><tbody>${rows||`<tr><td colspan="6" class="muted">Ingen data endnu. Det kommer, når folk bruger siden.</td></tr>`}</tbody></table></div></section>
+      <div class="grid2">
+      <section class="card"><h2>Hvad klikker hver skole på</h2>${Object.keys(sf).length?Object.entries(sf).map(([k,v])=>`<p><b>${esc(k)}</b><br><span class="small">${v.slice(0,4).map(r=>`${esc(FAMS[r.fam]||r.fam)} (${r.n})`).join(", ")}</span></p>`).join(""):`<p class="muted">Ingen klik endnu.</p>`}</section>
+      <section class="card"><h2>Mest søgte ord</h2>${list(d.searches,[{f:r=>esc(r.term)},{n:1,f:r=>fmt(r.n)}],"Ingen søgninger endnu.")}</section></div>`;
+  }
+  const t=d.detail; if(!t) return head+`<p class="muted">Henter…</p>`;
+  const tot=t.bySchool.reduce((a,r)=>({seen:a.seen+r.seen,c:a.c+clicks(r),s:a.s+(r.save||0),l:a.l+(r.like||0),x:a.x+(r.dismiss||0)}),{seen:0,c:0,s:0,l:0,x:0});
+  const tg=targeting(I.co), schools=kGroups(t.bySchool);
+  const others=tg.only.length||tg.named.length ? schools.filter(r=>r.key && clicks(r) && !tg.only.includes(r.key.toUpperCase()) && !tg.named.includes(r.key.toUpperCase())) : [];
+  const tbl=(rows,label)=>`<div class="scroll"><table><thead><tr><th>${label}</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n">Andel af klik</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.key||"Ukendt / ikke valgt")}</td><td class="n">${fmt(r.seen)}</td><td class="n">${fmt(clicks(r))}</td><td class="n">${pct(clicks(r),r.seen)}</td><td class="n">${pct(clicks(r),tot.c)}</td></tr>`).join("")||`<tr><td colspan="5" class="muted">Ingen data endnu.</td></tr>`}</tbody></table></div>`;
+  return head+`<div class="kpis">
+      <div class="kpi"><div class="v">${fmt(tot.seen)}</div><div class="l">Visninger</div></div>
+      <div class="kpi"><div class="v">${fmt(tot.c)}</div><div class="l">Klik videre (${pct(tot.c,tot.seen)})</div></div>
+      <div class="kpi"><div class="v">${fmt(tot.s)}</div><div class="l">Gemt</div></div>
+      <div class="kpi"><div class="v">${fmt(tot.x)}</div><div class="l">Fravalgt</div></div></div>
+    ${others.length?`<section class="card" style="border-color:var(--accent)"><h2>Uopdaget talent</h2><p>Opslagene ${tg.only.length?`er kun for ${esc(tg.only.join("/"))}-studerende`:`nævner ${esc(tg.named.join(", "))}`}, men ${others.map(r=>`<b>${esc(r.key)}</b> står for ${pct(clicks(r),tot.c)} af klikkene`).join(" og ")}. Det er et godt argument for at åbne opslagene for flere skoler.</p></section>`:""}
+    <section class="card"><h2>Hvem klikker: skole</h2>${tbl(schools,"Skole")}</section>
+    <section class="card"><h2>Hvem klikker: uddannelse</h2>${tbl(kGroups(t.byProgram).slice(0,20),"Uddannelse")}</section>
+    <section class="card"><h2>Opslag</h2><div class="scroll"><table><thead><tr><th>Job</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n hide-s">Gemt</th></tr></thead><tbody>${t.byJob.map(r=>`<tr><td>${esc((r.label||r.key).split(" · ")[0])}</td><td class="n">${fmt(r.seen)}</td><td class="n">${fmt(clicks(r))}</td><td class="n">${pct(clicks(r),r.seen)}</td><td class="n hide-s">${fmt(r.save||0)}</td></tr>`).join("")||`<tr><td colspan="5" class="muted">Ingen data endnu.</td></tr>`}</tbody></table></div></section>
+    <div class="grid2">
+      <section class="card"><h2>Hvorfor de fravælger</h2>${list(t.reasons,[{f:r=>esc(r.reason)},{n:1,f:r=>fmt(r.n)}],"Ingen fravalg.")}</section>
+      <section class="card"><h2>Søgninger med navnet</h2>${list(t.searches,[{f:r=>esc(r.term)},{n:1,f:r=>fmt(r.n)}],"Ingen har søgt på dem endnu.")}</section></div>
+    <section class="card"><h2>Rapport til virksomheden</h2><p class="muted small">Kort tekst med tallene, klar til en mail. Grupper med under ${MIN_GROUP} er altid lagt sammen her.</p>
+      <textarea class="input" id="ins-text" rows="14" style="width:100%;font-family:inherit" readonly>${esc((()=>{const r=I.report; I.report=true; const x=insightText(d); I.report=r; return x;})())}</textarea>
+      <button class="btn" data-ins-copy style="margin-top:8px">Kopiér rapport</button></section>`;
+}
+async function loadInsight(){
+  const I=st.ins;
+  if(!st.all) fetch("/data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(a=>{ st.all=st.all||a; if(st.tab==="insight") render(); }).catch(()=>{});
+  const r=await api(`admin/insight?days=${I.days}${I.co?"&company="+encodeURIComponent(I.co):""}`);
+  if(r.ok){ I.data=r.data; render(); }
+}
+
 function render(){
   const a=$("#app");
   if(!st.me) return;
-  a.innerHTML = shell(st.tab==="users"?vUsers():st.tab==="companies"?vCompanies():st.tab==="jobs"?vJobs():st.tab==="activity"?vActivity():st.tab==="alljobs"?vAllJobs():vOverview());
+  a.innerHTML = shell(st.tab==="users"?vUsers():st.tab==="companies"?vCompanies():st.tab==="jobs"?vJobs():st.tab==="activity"?vActivity():st.tab==="alljobs"?vAllJobs():st.tab==="insight"?vInsight():vOverview());
   if(st.focusJ){ const i=$("#jq"); if(i){ i.focus(); i.setSelectionRange(i.value.length,i.value.length); } }
 }
 async function loadStats(){ const r=await api("admin/stats"); if(r.ok){ st.stats=r.data; render(); } }
@@ -391,9 +472,14 @@ document.addEventListener("submit", async e=>{
   }
 });
 let qTimer=null;
-document.addEventListener("change", e=>{ if(e.target.id==="act-day" && e.target.value){ st.actDay=e.target.value; st.open={}; loadActivity(); } });
+document.addEventListener("change", e=>{ if(e.target.id==="ins-days"){ st.ins.days=Number(e.target.value); st.ins.data=null; render(); return loadInsight(); } if(e.target.id==="ins-report"){ st.ins.report=e.target.checked; return render(); } if(e.target.id==="act-day" && e.target.value){ st.actDay=e.target.value; st.open={}; loadActivity(); } });
 document.addEventListener("input", e=>{ if(e.target.id==="jq"){ st.jq=e.target.value; st.focusJ=true; render(); return; } if(e.target.id==="uq"){ st.q=e.target.value; st.focusQ=true; clearTimeout(qTimer); qTimer=setTimeout(loadUsers,250); } });
 document.addEventListener("click", async e=>{
+  const ic=e.target.closest("[data-ins-co],[data-ins-back],[data-ins-copy]");
+  if(ic){
+    if(ic.hasAttribute("data-ins-copy")){ const t=$("#ins-text"); try{ await navigator.clipboard.writeText(t.value); ic.textContent="Kopieret"; }catch(_){ t.select(); } return; }
+    st.ins.co=ic.hasAttribute("data-ins-back")?"":ic.dataset.insCo; st.ins.data=null; render(); window.scrollTo(0,0); return loadInsight();
+  }
   const x=e.target.closest("[data-visit],[data-day],[data-hide],[data-unhide]");
   if(x){
     if(x.dataset.visit){ st.open[x.dataset.visit]=!st.open[x.dataset.visit]; return render(); }
@@ -410,7 +496,7 @@ document.addEventListener("click", async e=>{
     await api("admin/jobs/"+id,{action:jb.dataset.jact,fam,region}); loadStats(); return loadJobs(); }
   const t=e.target.closest("[data-tab],[data-user],[data-close],[data-reset],[data-role],[data-del],#logout"); if(!t) return;
   if(t.id==="logout"){ await api("auth/logout",{}); location.reload(); return; }
-  if(t.dataset.tab){ st.tab=t.dataset.tab; st.focusQ=false; render(); if(st.tab==="overview"||st.tab==="companies") loadStats(); if(st.tab==="jobs") loadJobs(); if(st.tab==="activity"){ loadStats(); loadActivity(); } if(st.tab==="alljobs") loadAllJobs(); st.focusJ=false; return; }
+  if(t.dataset.tab){ st.tab=t.dataset.tab; st.focusQ=false; render(); if(st.tab==="overview"||st.tab==="companies") loadStats(); if(st.tab==="jobs") loadJobs(); if(st.tab==="activity"){ loadStats(); loadActivity(); } if(st.tab==="alljobs") loadAllJobs(); if(st.tab==="insight") loadInsight(); st.focusJ=false; return; }
   if(t.dataset.user){ st.focusQ=false; return openUser(t.dataset.user); }
   if(t.hasAttribute("data-close")){ st.detail=null; return render(); }
   if(t.dataset.reset){ const r=await api(`admin/users/${t.dataset.reset}/password`,{}); if(r.ok){ st.detail.newPw=r.data.password; render(); } return; }

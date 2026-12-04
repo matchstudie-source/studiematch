@@ -997,9 +997,12 @@ function openShared(){
 const SRC_PARAM = (()=>{ try{ const q=new URLSearchParams(location.search); return (q.get("ref")||q.get("utm_source")||"").toLowerCase().replace(/[^a-z0-9._-]/g,"").slice(0,40); }catch(e){ return ""; } })();
 const SRC_NOW = SRC_PARAM || (()=>{ try{ const h=new URL(document.referrer).hostname.replace(/^www\./,""); return h && h!==location.hostname.replace(/^www\./,"") ? h : ""; }catch(e){ return ""; } })();
 if(typeof window!=="undefined" && SRC_NOW && !S.profile.src){ S.profile.src=SRC_NOW; }
+/* Hvem klikker: skole og uddannelse fra profilen, virksomhed og felt fra jobbet. Bruges kun samlet i virksomhedsindsigt. */
+function seg(){ const p=S.profile||{}; return {school:(p.uni||"").slice(0,40), program:(p.programName||"").slice(0,120)}; }
 function track(type, extra){
   try{
-    const body=JSON.stringify(Object.assign({type, path:location.pathname}, extra||{}));
+    const j = extra && extra.jobId ? byId(extra.jobId) : null;
+    const body=JSON.stringify(Object.assign({type, path:location.pathname}, S.onboarded?seg():{}, j?{company:j.co, fam:j.fam}:{}, extra||{}));
     fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body,keepalive:true}).catch(()=>{});
   }catch(e){}
 }
@@ -1009,6 +1012,28 @@ function trackView(){
   track("pageview",{path:key, meta:"sprog:"+LANG, ref: firstPV ? (SRC_PARAM ? "https://"+SRC_PARAM+".kilde" : document.referrer) : ""}); firstPV=false;
 }
 const jobLabel = j => j ? `${j.title} · ${j.co}`.slice(0,160) : "";
+/* Visninger: et job tælles én gang pr. besøg, når mindst halvdelen af kortet har været på skærmen i et sekund. */
+const SEEN=new Set(), seenQueue=[]; let seenObs=null, seenTimer=null; const seenWait=new Map();
+function flushSeen(){
+  clearTimeout(seenTimer); seenTimer=null;
+  if(!seenQueue.length) return;
+  const jobs=seenQueue.splice(0,40).map(j=>({id:j.id, co:j.co, fam:j.fam}));
+  try{ fetch("/api/track/seen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({jobs},seg())),keepalive:true}).catch(()=>{}); }catch(e){}
+  if(seenQueue.length) seenTimer=setTimeout(flushSeen,3000);
+}
+function watchSeen(){
+  if(S.view!=="app" || typeof IntersectionObserver==="undefined") return;
+  if(!seenObs) seenObs=new IntersectionObserver(entries=>{
+    for(const en of entries){
+      const id=en.target.id.slice(5);
+      if(en.isIntersecting){ if(!SEEN.has(id) && !seenWait.has(id)) seenWait.set(id,setTimeout(()=>{ seenWait.delete(id); if(SEEN.has(id)) return; SEEN.add(id); const j=byId(id); if(j){ seenQueue.push(j); if(!seenTimer) seenTimer=setTimeout(flushSeen,3000); } },1000)); }
+      else if(seenWait.has(id)){ clearTimeout(seenWait.get(id)); seenWait.delete(id); }
+    }
+  },{threshold:.5});
+  seenObs.disconnect(); seenWait.forEach(t=>clearTimeout(t)); seenWait.clear();
+  root.querySelectorAll("article.job[id^='card-']").forEach(el=>{ if(!SEEN.has(el.id.slice(5))) seenObs.observe(el); });
+}
+if(typeof window!=="undefined"){ addEventListener("pagehide", flushSeen); document.addEventListener("visibilitychange", ()=>{ if(document.visibilityState==="hidden") flushSeen(); }); }
 
 /* ============ FORSTÅ UDDANNELSEN ============ */
 function derive(name){
@@ -1869,6 +1894,7 @@ function render(){
   root.innerHTML = S.view==="landing" ? vLanding()+sheetHTML() : S.view==="onboard" ? vOnboard()+sheetHTML() : vApp();
   translateDOM(root);
   trackView();
+  watchSeen();
   if(UI.focus){ const el=document.getElementById(UI.focus); if(el){ el.focus(); if(el.setSelectionRange && el.value!=null){ const n=el.value.length; try{el.setSelectionRange(n,n);}catch(e){} } } UI.focus=null; }
 }
 function commit(){ persist(); render(); }

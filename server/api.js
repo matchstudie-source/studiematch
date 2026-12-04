@@ -108,6 +108,10 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS hidden_jobs (job_id TEXT PRIMARY KEY, ts INTEGER, title TEXT, by_user INTEGER)`,
   `CREATE TABLE IF NOT EXISTS alert_sent (user_id INTEGER NOT NULL, job_id TEXT NOT NULL, ts INTEGER, PRIMARY KEY (user_id, job_id))`,
   `CREATE TABLE IF NOT EXISTS password_resets (token TEXT PRIMARY KEY, user_id INTEGER NOT NULL, expires_at INTEGER, used INTEGER DEFAULT 0)`,
+  /* Hvor mange gange et job er blevet vist, talt pr. dag og gruppe (skole/uddannelse). Ingen besøgende eller brugere her. */
+  `CREATE TABLE IF NOT EXISTS impressions (day TEXT NOT NULL, job_id TEXT NOT NULL, company TEXT, fam TEXT, school TEXT NOT NULL DEFAULT '',
+     program TEXT NOT NULL DEFAULT '', n INTEGER DEFAULT 0, PRIMARY KEY (day, job_id, school, program))`,
+  `CREATE INDEX IF NOT EXISTS impressions_co ON impressions(company, day)`,
   `CREATE TABLE IF NOT EXISTS posted_jobs (id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER, status TEXT DEFAULT 'pending',
      company TEXT, contact TEXT, email TEXT, title TEXT, city TEXT, region TEXT, h_min INTEGER, h_max INTEGER, danish TEXT,
      url TEXT, deadline TEXT, description TEXT, fam TEXT, sec TEXT, studies TEXT, why TEXT, approved_at INTEGER)`,
@@ -115,7 +119,10 @@ const SCHEMA = [
 /* Kolonner, der er kommet til senere. Fejler, hvis de allerede findes, og det er fint. */
 const MIGRATIONS = ["ALTER TABLE users ADD COLUMN last_alert INTEGER", "ALTER TABLE companies ADD COLUMN message TEXT", "ALTER TABLE companies ADD COLUMN name TEXT", "ALTER TABLE events ADD COLUMN meta TEXT",
   // Kun brugere, der har bevist, at de ejer mailen, kan blive admin. Eksisterende admins er bekræftet.
-  "ALTER TABLE users ADD COLUMN email_verified INTEGER DEFAULT 0", "UPDATE users SET email_verified=1 WHERE role='admin'"];
+  "ALTER TABLE users ADD COLUMN email_verified INTEGER DEFAULT 0", "UPDATE users SET email_verified=1 WHERE role='admin'",
+  // Til virksomhedsindsigt: hvilken virksomhed og hvilket felt klikket gjaldt, og hvilken skole og uddannelse den besøgende har valgt
+  "ALTER TABLE events ADD COLUMN company TEXT", "ALTER TABLE events ADD COLUMN fam TEXT", "ALTER TABLE events ADD COLUMN school TEXT",
+  "ALTER TABLE events ADD COLUMN program TEXT", "CREATE INDEX IF NOT EXISTS events_co ON events(company, day)"];
 let ready = null;
 function ensureSchema(db) {
   if (!ready) ready = db.batch(SCHEMA.map((s) => db.prepare(s)))
@@ -352,8 +359,21 @@ async function route(ctx, path, method) {
     let ref = "";
     try { const h = new URL(String(b.ref || "")).hostname; if (h && h !== new URL(req.url).hostname) ref = h; } catch {}
     const user = await currentUser(ctx);
-    await db.prepare("INSERT INTO events (ts, day, type, path, ref, visitor, user_id, job_id, label, meta) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
-      .bind(now(), day(), type, clip(b.path, 100), ref, visitor, user?.id ?? null, clip(b.jobId, 40) || null, clip(b.label, 160) || null, clip(b.meta, 120) || null).run();
+    await db.prepare("INSERT INTO events (ts, day, type, path, ref, visitor, user_id, job_id, label, meta, company, fam, school, program) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(now(), day(), type, clip(b.path, 100), ref, visitor, user?.id ?? null, clip(b.jobId, 40) || null, clip(b.label, 160) || null, clip(b.meta, 120) || null,
+        clip(b.company, 120) || null, clip(b.fam, 30) || null, clip(b.school, 40) || null, clip(b.program, 120) || null).run();
+    return new Response(null, { status: 204 });
+  }
+  /* visninger: hvilke job der har været på skærmen, samlet i tællere uden personer */
+  if (path === "track/seen" && method === "POST") {
+    const ua = req.headers.get("User-Agent") || "";
+    if (/bot|crawl|spider|preview|monitor/i.test(ua)) return new Response(null, { status: 204 });
+    const b = await readBody(req, 12000);
+    const jobs = (Array.isArray(b.jobs) ? b.jobs : []).slice(0, 40).filter((j) => j && j.id);
+    if (!jobs.length) return new Response(null, { status: 204 });
+    const school = clip(b.school, 40) || "", program = clip(b.program, 120) || "", d = day();
+    await db.batch(jobs.map((j) => db.prepare(`INSERT INTO impressions (day, job_id, company, fam, school, program, n) VALUES (?, ?, ?, ?, ?, ?, 1)
+      ON CONFLICT(day, job_id, school, program) DO UPDATE SET n = n + 1`).bind(d, clip(j.id, 40), clip(j.co, 120) || null, clip(j.fam, 30) || null, school, program)));
     return new Response(null, { status: 204 });
   }
 
@@ -674,6 +694,51 @@ async function admin(ctx, path, method, me) {
       hours: hours.results, weekdays: dows.results, actions: actions.results, anonPrograms: anonPrograms.results,
       lang: { users: Object.fromEntries(langUsers.results.map((r) => [r.lang, r.n])), visits: Object.fromEntries(langVisits.results.map((r) => [r.lang, r.n])) },
     });
+  }
+  /* virksomhedsindsigt: visninger, klik og hvem der klikker, samlet pr. virksomhed */
+  if (path === "insight" && method === "GET") {
+    const url = new URL(req.url);
+    const days = Math.min(365, Math.max(7, Number(url.searchParams.get("days")) || 90));
+    const since = day(now() - (days - 1) * 864e5);
+    const co = (url.searchParams.get("company") || "").slice(0, 120);
+    const q = (sql, ...a) => db.prepare(sql).bind(...a);
+    const ACT = "('apply_click','save','like','dismiss','share','why')";
+    const [seenCo, actCo, searches, schoolFam] = await db.batch([
+      q(`SELECT company, SUM(n) AS seen, COUNT(DISTINCT job_id) AS jobs FROM impressions WHERE day>=? AND company IS NOT NULL GROUP BY company`, since),
+      q(`SELECT company, type, COUNT(*) AS n FROM events WHERE day>=? AND company IS NOT NULL AND type IN ${ACT} GROUP BY company, type`, since),
+      q(`SELECT LOWER(TRIM(SUBSTR(meta, 10))) AS term, COUNT(*) AS n FROM events WHERE type='filter' AND meta LIKE 'Søgning:%' AND day>=? GROUP BY term ORDER BY n DESC LIMIT 25`, since),
+      q(`SELECT school, fam, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? AND school IS NOT NULL AND fam IS NOT NULL GROUP BY school, fam ORDER BY n DESC LIMIT 60`, since),
+    ]);
+    const map = new Map();
+    const get = (c) => { if (!map.has(c)) map.set(c, { company: c, seen: 0, jobs: 0 }); return map.get(c); };
+    for (const r of seenCo.results) Object.assign(get(r.company), { seen: r.seen, jobs: r.jobs });
+    for (const r of actCo.results) get(r.company)[r.type] = r.n;
+    const out = { days, companies: [...map.values()].sort((a, b) => (b.apply_click || 0) - (a.apply_click || 0) || b.seen - a.seen).slice(0, 200),
+      searches: searches.results, schoolFam: schoolFam.results };
+    if (co) {
+      const like = "%" + co.toLowerCase().replace(/[%_]/g, "") + "%";
+      const [sSchool, aSchool, sProg, aProg, sJob, aJob, reasons, coSearch, daily] = await db.batch([
+        q(`SELECT school, SUM(n) AS n FROM impressions WHERE company=? AND day>=? GROUP BY school`, co, since),
+        q(`SELECT COALESCE(school,'') AS school, type, COUNT(*) AS n FROM events WHERE company=? AND day>=? AND type IN ${ACT} GROUP BY school, type`, co, since),
+        q(`SELECT program, SUM(n) AS n FROM impressions WHERE company=? AND day>=? GROUP BY program`, co, since),
+        q(`SELECT COALESCE(program,'') AS program, type, COUNT(*) AS n FROM events WHERE company=? AND day>=? AND type IN ${ACT} GROUP BY program, type`, co, since),
+        q(`SELECT job_id, SUM(n) AS n FROM impressions WHERE company=? AND day>=? GROUP BY job_id`, co, since),
+        q(`SELECT job_id, MAX(label) AS label, type, COUNT(*) AS n FROM events WHERE company=? AND day>=? AND type IN ${ACT} GROUP BY job_id, type`, co, since),
+        q(`SELECT COALESCE(meta,'(ingen grund)') AS reason, COUNT(*) AS n FROM events WHERE company=? AND type='dismiss' AND day>=? GROUP BY reason ORDER BY n DESC`, co, since),
+        q(`SELECT LOWER(TRIM(SUBSTR(meta, 10))) AS term, COUNT(*) AS n FROM events WHERE type='filter' AND meta LIKE 'Søgning:%' AND LOWER(meta) LIKE ? AND day>=? GROUP BY term ORDER BY n DESC LIMIT 15`, like, since),
+        q(`SELECT day, SUM(n) AS seen FROM impressions WHERE company=? AND day>=? GROUP BY day ORDER BY day`, co, since),
+      ]);
+      const group = (seen, acts, key) => {
+        const m = new Map();
+        const g = (k) => { k = k || ""; if (!m.has(k)) m.set(k, { key: k, seen: 0 }); return m.get(k); };
+        for (const r of seen.results) g(r[key]).seen += r.n;
+        for (const r of acts.results) { const x = g(r[key]); x[r.type] = (x[r.type] || 0) + r.n; if (r.label) x.label = r.label; }
+        return [...m.values()].sort((a, b) => (b.apply_click || 0) - (a.apply_click || 0) || b.seen - a.seen);
+      };
+      out.detail = { company: co, bySchool: group(sSchool, aSchool, "school"), byProgram: group(sProg, aProg, "program"),
+        byJob: group(sJob, aJob, "job_id"), reasons: reasons.results, searches: coSearch.results, daily: daily.results };
+    }
+    return json(out);
   }
   if (path === "hidden" && method === "GET") {
     return json({ hidden: (await db.prepare("SELECT job_id, ts, title FROM hidden_jobs ORDER BY ts DESC").all()).results });
