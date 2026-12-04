@@ -10,7 +10,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | SEB | Information Security Consultant (Internal role) / SEB, Vilnius | udlandet: Vilnius |
 | SEB | IT Security Professional to Internal Audit / SEB, Stockholm | ikke et studiejob |
 | SEB | Serviceinriktade Studenter till vår Telefonbank / SEB Göteborg | udlandet: Göteborg |
-| SEB | Working student (m/f/d) FICC Markets - Risk Advisory (Solutions) | ikke et studiejob |
+| SEB | Working student (m/f/d) FICC Markets - Risk Advisory (Solutions) | udlandet: Frankfurt am Main |
 | Region Syddanmark | Bliv pædagogisk assistent i regionens interne vikarordning - og få værdifuld erfaring fra socialområdet | ikke et studiejob |
 | Region Syddanmark | Forsker til registerstudie om opportunisk screening for osteoporotiske frakturer ved Rygcenter Syddanmark | ikke et studiejob |
 | Region Syddanmark | Introduktionsstilling, intern medicin, Geriatrisk Afdeling G, Odense | ikke et studiejob |

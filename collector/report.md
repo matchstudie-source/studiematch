@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-04 15:45 UTC
+# Jobindsamling 2026-12-04 16:26 UTC
 
-944 studiejob gemt. AI-kald i denne kørsel: 5, oversættelser: 1.
+928 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -32,11 +32,11 @@
 | Carelink | evergreen | 1 | 1 |  |
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 13 | 1 |  |
-| Region Syddanmark | hrmanager | 250 | 5 |  |
+| Region Syddanmark | hrmanager | 251 | 5 |  |
 | Novo Nordisk | rmk | 7 | 5 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
-| Demant | rmk | 3 | 2 |  |
+| Demant | rmk | 2 | 1 |  |
 | GN Group | workday | 0 | 0 | fejl: HTTPError |
 | Bavarian Nordic | workday | 0 | 0 | fejl: HTTPError |
 | ALK | teamtailor | 25 | 0 |  |
@@ -45,7 +45,7 @@
 | Norlys | sitemap | 1 | 1 |  |
 | Andel | hrmanager | 19 | 1 |  |
 | HOFOR | hrmanager | 13 | 0 |  |
-| Carlsberg | rmk | 3 | 2 |  |
+| Carlsberg | rmk | 2 | 1 |  |
 | Danish Crown | rmk | 2 | 2 |  |
 | Royal Unibrew | sitemap | 0 | 0 |  |
 | Grundfos | sitemap | 0 | 0 |  |
@@ -58,15 +58,15 @@
 | Statslige arbejdsgivere | hrmanager | 339 | 40 |  |
 | Saxo Bank | workday | 0 | 0 | fejl: HTTPError |
 | Lunar | teamtailor | 24 | 0 |  |
-| Pleo | ashby | 20 | 0 |  |
+| Pleo | ashby | 19 | 0 |  |
 | PFA | sitemap | 0 | 0 |  |
-| ATP | hrmanager | 22 | 0 |  |
+| ATP | hrmanager | 23 | 0 |  |
 | PKA | hrmanager | 0 | 0 |  |
-| Alka | rmk | 8 | 4 |  |
+| Alka | rmk | 6 | 2 |  |
 | Gjensidige | rmk | 1 | 0 |  |
 | LB Forsikring | emply | 0 | 0 | ingen jobliste fundet |
 | KPMG Danmark | hrmanager | 9 | 0 |  |
-| BDO Danmark | emply | 2 | 2 | 24 opslag på joblisten, 2 ligner studiejob |
+| BDO Danmark | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | twoday | teamtailor | 6 | 0 |  |
 | Columbus | teamtailor | 57 | 0 |  |
 | Templafy | teamtailor | 2 | 0 |  |
@@ -88,7 +88,7 @@
 | Næstved Kommune | emply | 3 | 0 | 55 opslag på joblisten, 3 ligner studiejob |
 | Holbæk Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Svendborg Kommune | emply | 0 | 0 | 42 opslag på joblisten, 0 ligner studiejob |
-| Politiet | rmk | 14 | 10 |  |
+| Politiet | rmk | 10 | 6 |  |
 | Forbrugerrådet Tænk | hrmanager | 2 | 0 |  |
 | Roskilde Universitet | hrmanager | 4 | 1 |  |
 | IT-Universitetet | hrmanager | 7 | 0 |  |
@@ -105,12 +105,12 @@
 | Københavns Kommune (alle stillinger) | sitemap | 0 | 0 |  |
 | Aarhus Universitet | emply | 0 | 0 | ingen jobliste fundet |
 | DSV | rmk | 1 | 0 |  |
-| Coloplast | rmk | 3 | 2 |  |
-| Everllence | rmk | 13 | 13 |  |
+| Coloplast | rmk | 2 | 1 |  |
+| Everllence | rmk | 5 | 5 |  |
 | Ascendis Pharma | workable | 21 | 1 |  |
 | Ballerup Kommune | emply | 0 | 0 | 51 opslag på joblisten, 0 ligner studiejob |
 | Novo Nordisk Fonden | workable | 5 | 0 |  |
-| Albertslund Kommune | emply | 1 | 1 | 26 opslag på joblisten, 1 ligner studiejob |
+| Albertslund Kommune | emply | 1 | 1 | 12 opslag på joblisten, 1 ligner studiejob |
 | Billund Kommune | hrmanager | 16 | 0 |  |
 | Faxe Kommune | hrmanager | 30 | 0 |  |
 | Fredericia Kommune | emply | 0 | 0 | 33 opslag på joblisten, 0 ligner studiejob |
@@ -135,7 +135,7 @@
 | Stevns Kommune | emply | 0 | 0 | 25 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 20 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Tønder Kommune | emply | 0 | 0 | 31 opslag på joblisten, 0 ligner studiejob |
+| Tønder Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Varde Kommune | emply | 2 | 2 | 35 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 11 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 8 opslag på joblisten, 0 ligner studiejob |
