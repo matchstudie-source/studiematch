@@ -39,6 +39,16 @@ h1{font-size:24px;margin:0}
 h2{font-size:16px;margin:0 0 10px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);min-width:0}
 th.n{text-align:right}
+.hb{display:grid;gap:8px}.hb-row{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:10px;align-items:center;font-size:14px}
+.hb-l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hb-t{background:var(--accent-soft);border-radius:6px;height:14px;overflow:hidden}
+.hb-f{background:var(--accent);height:100%;border-radius:6px}.hb-v{font-weight:700;font-variant-numeric:tabular-nums;min-width:70px;text-align:right}
+.donut{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.donut svg{width:150px;height:150px;flex:none}
+.legend{display:grid;gap:6px;font-size:14px}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}
+.heat td,.heat th{text-align:center;font-size:13px;padding:6px 4px}.heat td:first-child,.heat th:first-child{text-align:left;font-weight:700}
+.heat th{writing-mode:vertical-rl;transform:rotate(180deg);height:120px;vertical-align:bottom;font-weight:600;color:var(--muted)}
+nav.tabs{overflow-x:auto;max-width:100%;scrollbar-width:none}nav.tabs button{white-space:nowrap}
+@media (max-width:600px){.fstep[style]{grid-template-columns:90px 1fr 82px!important}.legend{grid-template-columns:1fr 1fr}}
+.ins-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
 .kpi .v{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
@@ -366,7 +376,7 @@ const SCHOOL_RE=/\b(DTU|CBS|KU|ITU|RUC|AU|AAU|SDU|Aarhus Universitet|Københavns
 const SCHOOL_KEY={"aarhus universitet":"AU","københavns universitet":"KU","copenhagen business school":"CBS","danmarks tekniske universitet":"DTU"};
 const MIN_GROUP=10;
 st.ins={days:90,co:"",report:false,data:null};
-const pct=(a,b)=>!b?"–":!a?"0 %":`${(100*a/b).toFixed(a/b<.1?1:0)} %`;
+const pct=(a,b)=>!b?"–":!a?"0 %":`${(100*a/b).toFixed(a/b<.1?1:0).replace(".",",")} %`;
 const clicks=r=>r.apply_click||0;
 function kGroups(rows){
   if(!st.ins.report) return rows;
@@ -385,6 +395,86 @@ function targeting(co){
   }
   return {jobs:jobs.length,only:[...only],named:[...named]};
 }
+const PAL=["#0B7D60","#235FC2","#E0A21B","#8E5BD0","#D2553F","#2A9D8F","#9AA6AC"];
+function fillDays(daily,days){
+  const m=Object.fromEntries((daily||[]).map(r=>[r.day,r])), out=[];
+  for(let i=days-1;i>=0;i--){ const d=new Date(Date.now()-i*864e5).toISOString().slice(0,10); out.push(m[d]||{day:d,seen:0,clicks:0}); }
+  return out;
+}
+function colChart(vals,labels,color,title){
+  const max=Math.max(1,...vals), W=640,H=190,pad=28,bw=(W-pad)/vals.length, every=Math.ceil(vals.length/8);
+  const b=vals.map((v,i)=>`<rect x="${(pad+i*bw+bw*.12).toFixed(1)}" y="${(H-20-(H-34)*v/max).toFixed(1)}" width="${Math.max(1,bw*.76).toFixed(1)}" height="${((H-34)*v/max).toFixed(1)}" rx="2" fill="${color}"><title>${labels[i]}: ${v}</title></rect>`).join("");
+  const l=labels.map((t,i)=>i%every?"":`<text x="${(pad+i*bw+bw/2).toFixed(1)}" y="${H-5}" text-anchor="middle">${t}</text>`).join("");
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${title}"><text x="0" y="14">${fmt(max)}</text><text x="0" y="${H-22}">0</text><line x1="${pad}" x2="${W}" y1="${H-20}" y2="${H-20}" stroke="var(--line)"/>${b}${l}</svg>`;
+}
+function dayCharts(daily,days){
+  const f=fillDays(daily,days), lab=f.map(r=>{const d=new Date(r.day+"T12:00:00Z"); return `${d.getUTCDate()}/${d.getUTCMonth()+1}`;});
+  return `<div class="grid2"><section class="card"><h2>Visninger pr. dag</h2>${colChart(f.map(r=>r.seen),lab,"#9CCFB9","Visninger pr. dag")}</section>
+    <section class="card"><h2>Klik pr. dag</h2>${colChart(f.map(r=>r.clicks),lab,"var(--accent)","Klik pr. dag")}</section></div>`;
+}
+function hbars(rows,empty){
+  rows=rows.filter(r=>r.value>0); if(!rows.length) return `<p class="muted">${empty||"Ingen data endnu."}</p>`;
+  const max=Math.max(...rows.map(r=>r.value));
+  return `<div class="hb">${rows.map(r=>`<div class="hb-row" title="${esc(r.label)}"><span class="hb-l">${esc(r.label)}</span><span class="hb-t"><span class="hb-f" style="display:block;width:${(100*r.value/max).toFixed(1)}%;${r.color?`background:${r.color}`:""}"></span></span><span class="hb-v">${fmt(r.value)}${r.sub?` <span class="muted small" style="font-weight:400">${r.sub}</span>`:""}</span></div>`).join("")}</div>`;
+}
+function donut(rows,empty){
+  rows=rows.filter(r=>r.value>0); const tot=rows.reduce((a,r)=>a+r.value,0); if(!tot) return `<p class="muted">${empty||"Ingen klik endnu."}</p>`;
+  if(rows.length>6){ const rest=rows.slice(6).reduce((a,r)=>a+r.value,0); rows=[...rows.slice(0,6),{label:"Øvrige",value:rest}]; }
+  let off=0; const C=2*Math.PI*40;
+  const arcs=rows.map((r,i)=>{ const len=C*r.value/tot; const a=`<circle r="40" cx="60" cy="60" fill="none" stroke="${PAL[i%PAL.length]}" stroke-width="20" stroke-dasharray="${len.toFixed(2)} ${(C-len).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 60 60)"><title>${esc(r.label)}: ${r.value}</title></circle>`; off+=len; return a; }).join("");
+  return `<div class="donut"><svg viewBox="0 0 120 120">${arcs}<text x="60" y="58" text-anchor="middle" style="font-size:18px;font-weight:800;fill:var(--fg)">${fmt(tot)}</text><text x="60" y="74" text-anchor="middle" style="font-size:10px;fill:var(--muted)">klik</text></svg>
+    <div class="legend">${rows.map((r,i)=>`<span><i style="background:${PAL[i%PAL.length]}"></i>${esc(r.label)} <b>${pct(r.value,tot)}</b></span>`).join("")}</div></div>`;
+}
+function funnel3(seen,c,saved){
+  const steps=[["Visninger",seen],["Klik videre til opslaget",c],["Gemt",saved]], top=Math.max(1,seen);
+  return `<div class="funnel">${steps.map(([l,n],i)=>`<div class="fstep" style="grid-template-columns:minmax(120px,190px) 1fr 110px"><span>${l}</span><span class="fbar"><span style="width:${Math.max(n?2:0,Math.round(100*n/top))}%"></span></span><b class="n">${fmt(n)}${i?` <span class="muted small" style="font-weight:400">${pct(n,seen)}</span>`:""}</b></div>`).join("")}</div>`;
+}
+function heatmap(sf){
+  if(!sf.length) return `<p class="muted">Ingen klik endnu.</p>`;
+  const famTot={}, schTot={}; for(const r of sf){ famTot[r.fam]=(famTot[r.fam]||0)+r.n; schTot[r.school]=(schTot[r.school]||0)+r.n; }
+  const fams=Object.keys(famTot).sort((a,b)=>famTot[b]-famTot[a]).slice(0,10), schools=Object.keys(schTot).sort((a,b)=>schTot[b]-schTot[a]).slice(0,10);
+  const cell={}; for(const r of sf) cell[r.school+"|"+r.fam]=r.n; const max=Math.max(...sf.map(r=>r.n));
+  return `<div class="scroll"><table class="heat"><thead><tr><th></th>${fams.map(f=>`<th>${esc(FAMS[f]||f)}</th>`).join("")}</tr></thead><tbody>${schools.map(sc=>`<tr><td>${esc(sc)}</td>${fams.map(f=>{const n=cell[sc+"|"+f]||0; return `<td style="background:rgba(11,125,96,${n?(.12+.78*n/max).toFixed(2):0});color:${n/max>.5?"#fff":"inherit"}" title="${esc(sc)} · ${esc(FAMS[f]||f)}: ${n} klik">${n||""}</td>`;}).join("")}</tr>`).join("")}</tbody></table></div>
+    <p class="muted small">Antal klik pr. skole og jobfelt. Jo mørkere, jo flere.</p>`;
+}
+/* ---------- eksport til Excel ---------- */
+function loadXLSX(){
+  if(window.XLSX) return Promise.resolve(window.XLSX);
+  return new Promise((ok,no)=>{ const sc=document.createElement("script"); sc.src="/vendor/xlsx.full.min.js"; sc.onload=()=>ok(window.XLSX); sc.onerror=no; document.head.appendChild(sc); });
+}
+const rate=(a,b)=>b?Math.round(1000*a/b)/10:0;
+function insightSheets(){
+  const I=st.ins, d=I.data, sh=[];
+  const row=(r,name)=>({[name]:r.key||"Ukendt",Visninger:r.seen||0,Klik:r.apply_click||0,"Klikrate (%)":rate(r.apply_click||0,r.seen),Gemt:r.save||0,Interesseret:r.like||0,Fravalgt:r.dismiss||0,Delt:r.share||0});
+  if(!I.co){
+    sh.push(["Virksomheder",d.companies.map(c=>({Virksomhed:c.company,"Job vist":c.jobs||0,Visninger:c.seen||0,Klik:c.apply_click||0,"Klikrate (%)":rate(c.apply_click||0,c.seen),Gemt:c.save||0,Interesseret:c.like||0,Fravalgt:c.dismiss||0,Delt:c.share||0}))]);
+    sh.push(["Skole og jobfelt",d.schoolFam.map(r=>({Skole:r.school,Jobfelt:FAMS[r.fam]||r.fam,Klik:r.n}))]);
+    sh.push(["Søgninger",d.searches.map(r=>({Søgeord:r.term,Antal:r.n}))]);
+  } else {
+    const t=d.detail;
+    sh.push(["Skoler",kGroups(t.bySchool).map(r=>row(r,"Skole"))]);
+    sh.push(["Uddannelser",kGroups(t.byProgram).map(r=>row(r,"Uddannelse"))]);
+    sh.push(["Opslag",t.byJob.map(r=>Object.assign(row(r,"Job"),{Job:(r.label||r.key).split(" · ")[0]}))]);
+    sh.push(["Fravalg",t.reasons.map(r=>({Grund:r.reason,Antal:r.n}))]);
+    sh.push(["Søgninger",t.searches.map(r=>({Søgeord:r.term,Antal:r.n}))]);
+  }
+  sh.splice(I.co?3:1,0,["Pr. dag",fillDays(d.daily,d.days).map(r=>({Dato:r.day,Visninger:r.seen,Klik:r.clicks}))]);
+  return sh.map(([n,rows])=>[n,rows.length?rows:[{Info:"Ingen data endnu"}]]);
+}
+async function exportInsight(btn){
+  const I=st.ins, name=`studiematch-${(I.co||"virksomheder").toLowerCase().replace(/[^a-z0-9æøå]+/g,"-")}-${I.data.days}dage-${new Date().toISOString().slice(0,10)}`;
+  const sheets=insightSheets();
+  try{
+    const X=await loadXLSX(), wb=X.utils.book_new();
+    for(const [n,rows] of sheets){ const ws=X.utils.json_to_sheet(rows); ws["!cols"]=Object.keys(rows[0]).map(k=>({wch:Math.min(50,Math.max(k.length+2,...rows.map(r=>String(r[k]??"").length+2)))})); X.utils.book_append_sheet(wb,ws,n.slice(0,31)); }
+    X.writeFile(wb,name+".xlsx");
+  }catch(e){
+    const [n,rows]=sheets[0], keys=Object.keys(rows[0]), q=v=>`"${String(v??"").replace(/"/g,'""')}"`;
+    const csv="\ufeff"+[keys.map(q).join(";"),...rows.map(r=>keys.map(k=>q(r[k])).join(";"))].join("\r\n");
+    const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"})); a.download=name+".csv"; a.click();
+    if(btn) btn.textContent="Hentet som CSV";
+  }
+}
 function insightText(d){
   const t=d.detail, tot=t.bySchool.reduce((a,r)=>({seen:a.seen+r.seen,c:a.c+clicks(r),s:a.s+(r.save||0)}),{seen:0,c:0,s:0});
   const sch=kGroups(t.bySchool).filter(r=>clicks(r)).map(r=>`  ${r.key||"Ukendt"}: ${clicks(r)} klik (${pct(clicks(r),tot.c)})`).join("\n");
@@ -399,18 +489,28 @@ function vInsight(){
     <div class="row" style="gap:8px;align-items:center">
       <select class="input" id="ins-days" style="width:auto">${[30,90,365].map(n=>`<option value="${n}" ${I.days===n?"selected":""}>${n} dage</option>`).join("")}</select>
       <label class="small"><input type="checkbox" id="ins-report" ${I.report?"checked":""}> Rapportvisning</label>
+      ${d?`<button class="btn" data-ins-xlsx>Download Excel</button>`:""}
     </div></div>
     <p class="muted small">Visninger tælles, når et job har været på skærmen i et sekund. Klik, gem og fravalg har skole og uddannelse med fra ${"4. dec. 2026"}. ${I.report?`Rapportvisning lægger grupper med under ${MIN_GROUP} visninger sammen, så ingen kan genkendes. Brug den, når I deler tal med en virksomhed.`:"Slå Rapportvisning til, før du deler tal med en virksomhed."}</p>`;
   if(!d) return head+`<p class="muted">Henter…</p>`;
   if(!I.co){
     const rows=d.companies.map(c=>`<tr data-ins-co="${esc(c.company)}" style="cursor:pointer"><td><b>${esc(c.company)}</b><div class="small muted">${c.jobs||0} job vist</div></td>
       <td class="n">${fmt(c.seen)}</td><td class="n">${fmt(clicks(c))}</td><td class="n">${pct(clicks(c),c.seen)}</td><td class="n hide-s">${fmt(c.save||0)}</td><td class="n hide-s">${fmt(c.dismiss||0)}</td></tr>`).join("");
-    const sf={}; for(const r of d.schoolFam){ (sf[r.school]=sf[r.school]||[]).push(r); }
-    return head+`<section class="card"><h2>Virksomheder</h2><p class="muted small">Tryk på en virksomhed for at se, hvem der klikker på deres job.</p>
-      <div class="scroll"><table><thead><tr><th>Virksomhed</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n hide-s">Gemt</th><th class="n hide-s">Fravalgt</th></tr></thead><tbody>${rows||`<tr><td colspan="6" class="muted">Ingen data endnu. Det kommer, når folk bruger siden.</td></tr>`}</tbody></table></div></section>
+    const T=d.companies.reduce((a,c)=>({seen:a.seen+(c.seen||0),c:a.c+clicks(c),s:a.s+(c.save||0)}),{seen:0,c:0,s:0});
+    const top=[...d.companies].sort((a,b)=>clicks(b)-clicks(a)).slice(0,10);
+    return head+`<div class="kpis">
+      <div class="kpi"><div class="v">${fmt(T.seen)}</div><div class="l">Visninger</div></div>
+      <div class="kpi"><div class="v">${fmt(T.c)}</div><div class="l">Klik videre (${pct(T.c,T.seen)})</div></div>
+      <div class="kpi"><div class="v">${fmt(T.s)}</div><div class="l">Gemt</div></div>
+      <div class="kpi"><div class="v">${fmt(d.companies.length)}</div><div class="l">Virksomheder vist</div></div></div>
+      ${dayCharts(d.daily,d.days)}
       <div class="grid2">
-      <section class="card"><h2>Hvad klikker hver skole på</h2>${Object.keys(sf).length?Object.entries(sf).map(([k,v])=>`<p><b>${esc(k)}</b><br><span class="small">${v.slice(0,4).map(r=>`${esc(FAMS[r.fam]||r.fam)} (${r.n})`).join(", ")}</span></p>`).join(""):`<p class="muted">Ingen klik endnu.</p>`}</section>
-      <section class="card"><h2>Mest søgte ord</h2>${list(d.searches,[{f:r=>esc(r.term)},{n:1,f:r=>fmt(r.n)}],"Ingen søgninger endnu.")}</section></div>`;
+        <section class="card"><h2>Flest klik</h2>${hbars(top.map(c=>({label:c.company,value:clicks(c),sub:pct(clicks(c),c.seen)})),"Ingen klik endnu.")}</section>
+        <section class="card"><h2>Mest søgte ord</h2>${hbars(d.searches.slice(0,10).map(r=>({label:r.term,value:r.n,color:"var(--blue)"})),"Ingen søgninger endnu.")}</section></div>
+      <section class="card"><h2>Hvad klikker hver skole på</h2>${heatmap(d.schoolFam)}</section>
+      <section class="card"><h2>Virksomheder</h2><p class="muted small">Tryk på en virksomhed for at se, hvem der klikker på deres job.</p>
+      <div class="scroll"><table><thead><tr><th>Virksomhed</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n hide-s">Gemt</th><th class="n hide-s">Fravalgt</th></tr></thead><tbody>${rows||`<tr><td colspan="6" class="muted">Ingen data endnu. Det kommer, når folk bruger siden.</td></tr>`}</tbody></table></div></section>
+`;
   }
   const t=d.detail; if(!t) return head+`<p class="muted">Henter…</p>`;
   const tot=t.bySchool.reduce((a,r)=>({seen:a.seen+r.seen,c:a.c+clicks(r),s:a.s+(r.save||0),l:a.l+(r.like||0),x:a.x+(r.dismiss||0)}),{seen:0,c:0,s:0,l:0,x:0});
@@ -422,6 +522,11 @@ function vInsight(){
       <div class="kpi"><div class="v">${fmt(tot.c)}</div><div class="l">Klik videre (${pct(tot.c,tot.seen)})</div></div>
       <div class="kpi"><div class="v">${fmt(tot.s)}</div><div class="l">Gemt</div></div>
       <div class="kpi"><div class="v">${fmt(tot.x)}</div><div class="l">Fravalgt</div></div></div>
+    <section class="card"><h2>Fra visning til handling</h2>${funnel3(tot.seen,tot.c,tot.s)}</section>
+    ${dayCharts(d.daily,d.days)}
+    <div class="grid2">
+      <section class="card"><h2>Klik fordelt på skole</h2>${donut(schools.map(r=>({label:r.key||"Ukendt",value:clicks(r)})))}</section>
+      <section class="card"><h2>Klik fordelt på uddannelse</h2>${hbars(kGroups(t.byProgram).slice(0,10).map(r=>({label:r.key||"Ukendt",value:clicks(r),sub:pct(clicks(r),r.seen)})),"Ingen klik endnu.")}</section></div>
     ${others.length?`<section class="card" style="border-color:var(--accent)"><h2>Uopdaget talent</h2><p>Opslagene ${tg.only.length?`er kun for ${esc(tg.only.join("/"))}-studerende`:`nævner ${esc(tg.named.join(", "))}`}, men ${others.map(r=>`<b>${esc(r.key)}</b> står for ${pct(clicks(r),tot.c)} af klikkene`).join(" og ")}. Det er et godt argument for at åbne opslagene for flere skoler.</p></section>`:""}
     <section class="card"><h2>Hvem klikker: skole</h2>${tbl(schools,"Skole")}</section>
     <section class="card"><h2>Hvem klikker: uddannelse</h2>${tbl(kGroups(t.byProgram).slice(0,20),"Uddannelse")}</section>
@@ -475,8 +580,9 @@ let qTimer=null;
 document.addEventListener("change", e=>{ if(e.target.id==="ins-days"){ st.ins.days=Number(e.target.value); st.ins.data=null; render(); return loadInsight(); } if(e.target.id==="ins-report"){ st.ins.report=e.target.checked; return render(); } if(e.target.id==="act-day" && e.target.value){ st.actDay=e.target.value; st.open={}; loadActivity(); } });
 document.addEventListener("input", e=>{ if(e.target.id==="jq"){ st.jq=e.target.value; st.focusJ=true; render(); return; } if(e.target.id==="uq"){ st.q=e.target.value; st.focusQ=true; clearTimeout(qTimer); qTimer=setTimeout(loadUsers,250); } });
 document.addEventListener("click", async e=>{
-  const ic=e.target.closest("[data-ins-co],[data-ins-back],[data-ins-copy]");
+  const ic=e.target.closest("[data-ins-co],[data-ins-back],[data-ins-copy],[data-ins-xlsx]");
   if(ic){
+    if(ic.hasAttribute("data-ins-xlsx")) return exportInsight(ic);
     if(ic.hasAttribute("data-ins-copy")){ const t=$("#ins-text"); try{ await navigator.clipboard.writeText(t.value); ic.textContent="Kopieret"; }catch(_){ t.select(); } return; }
     st.ins.co=ic.hasAttribute("data-ins-back")?"":ic.dataset.insCo; st.ins.data=null; render(); window.scrollTo(0,0); return loadInsight();
   }

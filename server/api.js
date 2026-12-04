@@ -703,21 +703,27 @@ async function admin(ctx, path, method, me) {
     const co = (url.searchParams.get("company") || "").slice(0, 120);
     const q = (sql, ...a) => db.prepare(sql).bind(...a);
     const ACT = "('apply_click','save','like','dismiss','share','why')";
-    const [seenCo, actCo, searches, schoolFam] = await db.batch([
+    const [seenCo, actCo, searches, schoolFam, daySeen, dayClick] = await db.batch([
       q(`SELECT company, SUM(n) AS seen, COUNT(DISTINCT job_id) AS jobs FROM impressions WHERE day>=? AND company IS NOT NULL GROUP BY company`, since),
       q(`SELECT company, type, COUNT(*) AS n FROM events WHERE day>=? AND company IS NOT NULL AND type IN ${ACT} GROUP BY company, type`, since),
       q(`SELECT LOWER(TRIM(SUBSTR(meta, 10))) AS term, COUNT(*) AS n FROM events WHERE type='filter' AND meta LIKE 'Søgning:%' AND day>=? GROUP BY term ORDER BY n DESC LIMIT 25`, since),
-      q(`SELECT school, fam, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? AND school IS NOT NULL AND fam IS NOT NULL GROUP BY school, fam ORDER BY n DESC LIMIT 60`, since),
+      q(`SELECT school, fam, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? AND school IS NOT NULL AND fam IS NOT NULL GROUP BY school, fam ORDER BY n DESC LIMIT 200`, since),
+      q(`SELECT day, SUM(n) AS n FROM impressions WHERE day>=? ${co ? "AND company=?" : ""} GROUP BY day`, ...(co ? [since, co] : [since])),
+      q(`SELECT day, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? ${co ? "AND company=?" : "AND company IS NOT NULL"} GROUP BY day`, ...(co ? [since, co] : [since])),
     ]);
+    const dayMap = {};
+    for (const r of daySeen.results) (dayMap[r.day] = dayMap[r.day] || { day: r.day, seen: 0, clicks: 0 }).seen = r.n;
+    for (const r of dayClick.results) (dayMap[r.day] = dayMap[r.day] || { day: r.day, seen: 0, clicks: 0 }).clicks = r.n;
+    const daily = Object.values(dayMap).sort((a, b) => a.day.localeCompare(b.day));
     const map = new Map();
     const get = (c) => { if (!map.has(c)) map.set(c, { company: c, seen: 0, jobs: 0 }); return map.get(c); };
     for (const r of seenCo.results) Object.assign(get(r.company), { seen: r.seen, jobs: r.jobs });
     for (const r of actCo.results) get(r.company)[r.type] = r.n;
     const out = { days, companies: [...map.values()].sort((a, b) => (b.apply_click || 0) - (a.apply_click || 0) || b.seen - a.seen).slice(0, 200),
-      searches: searches.results, schoolFam: schoolFam.results };
+      searches: searches.results, schoolFam: schoolFam.results, daily };
     if (co) {
       const like = "%" + co.toLowerCase().replace(/[%_]/g, "") + "%";
-      const [sSchool, aSchool, sProg, aProg, sJob, aJob, reasons, coSearch, daily] = await db.batch([
+      const [sSchool, aSchool, sProg, aProg, sJob, aJob, reasons, coSearch] = await db.batch([
         q(`SELECT school, SUM(n) AS n FROM impressions WHERE company=? AND day>=? GROUP BY school`, co, since),
         q(`SELECT COALESCE(school,'') AS school, type, COUNT(*) AS n FROM events WHERE company=? AND day>=? AND type IN ${ACT} GROUP BY school, type`, co, since),
         q(`SELECT program, SUM(n) AS n FROM impressions WHERE company=? AND day>=? GROUP BY program`, co, since),
@@ -726,7 +732,6 @@ async function admin(ctx, path, method, me) {
         q(`SELECT job_id, MAX(label) AS label, type, COUNT(*) AS n FROM events WHERE company=? AND day>=? AND type IN ${ACT} GROUP BY job_id, type`, co, since),
         q(`SELECT COALESCE(meta,'(ingen grund)') AS reason, COUNT(*) AS n FROM events WHERE company=? AND type='dismiss' AND day>=? GROUP BY reason ORDER BY n DESC`, co, since),
         q(`SELECT LOWER(TRIM(SUBSTR(meta, 10))) AS term, COUNT(*) AS n FROM events WHERE type='filter' AND meta LIKE 'Søgning:%' AND LOWER(meta) LIKE ? AND day>=? GROUP BY term ORDER BY n DESC LIMIT 15`, like, since),
-        q(`SELECT day, SUM(n) AS seen FROM impressions WHERE company=? AND day>=? GROUP BY day ORDER BY day`, co, since),
       ]);
       const group = (seen, acts, key) => {
         const m = new Map();
@@ -736,7 +741,7 @@ async function admin(ctx, path, method, me) {
         return [...m.values()].sort((a, b) => (b.apply_click || 0) - (a.apply_click || 0) || b.seen - a.seen);
       };
       out.detail = { company: co, bySchool: group(sSchool, aSchool, "school"), byProgram: group(sProg, aProg, "program"),
-        byJob: group(sJob, aJob, "job_id"), reasons: reasons.results, searches: coSearch.results, daily: daily.results };
+        byJob: group(sJob, aJob, "job_id"), reasons: reasons.results, searches: coSearch.results };
     }
     return json(out);
   }
