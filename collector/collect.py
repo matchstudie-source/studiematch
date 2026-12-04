@@ -115,6 +115,8 @@ def manual_job(m: dict) -> dict:
         "skills": [s for s in m.get("skills", "").split("|") if s], "industry": m.get("industry") or "Andet",
         "postedAt": m.get("posted_at") or now().isoformat(), "deadlineAt": m.get("deadline") or None,
         "src": "Direkte opslag", "blurb": m.get("blurb", ""), "url": m.get("url", ""), "enrichedBy": "manuelt",
+        # Partnere ligger øverst hos de studerende, hvis uddannelse passer til jobbet
+        "partner": (m.get("partner") or "").strip().lower() in ("ja", "yes", "1", "x"),
     }
 
 

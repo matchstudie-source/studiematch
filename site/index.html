@@ -1252,12 +1252,16 @@ function hiddenWhy(job, ev, c){
 }
 function allEvals(){ return JOBS.map(j=>({job:j,ev:evaluate(j)})); }
 function fbOf(id){ return S.fb[id] || (S.fb[id]={}); }
+const PARTNER_MIN=.55;
 function feed(kind){
   kind=kind||S.kind||"studiejob";
   let items = allEvals().filter(x=>inKind(x.job,kind) && !x.ev.out && x.ev.level && !(S.fb[x.job.id]||{}).dismissed && !(S.fb[x.job.id]||{}).applied);
   items = items.filter(x=>!x.job.sponsored || x.ev.score>=.55);
   items.sort((a,b)=>b.ev.score-a.ev.score);
-  const out=[];
+  /* Partnere øverst, men kun når jobbet passer godt til ens uddannelse, og højst to ad gangen */
+  const top=items.filter(x=>x.job.partner && x.ev.score>=PARTNER_MIN).slice(0,2);
+  items=items.filter(x=>!top.includes(x));
+  const out=[...top];
   while(items.length){
     const recent=out.slice(-2).map(x=>x.job.fam);
     let idx=0;
@@ -1314,7 +1318,7 @@ function cardHTML(job, ev, opts){
     <div class="job-top">
       <div class="monogram" aria-hidden="true">${esc(initials(job.co))}</div>
       <div class="job-head">
-        <div class="job-co" data-notr><span class="co-name">${esc(job.co)}</span><span>${esc(job.city)}</span></div>${job.sponsored||job.direct?`<div class="job-badges">${job.sponsored?'<span class="sponsored">Sponsoreret</span>':''}${job.direct?'<span class="sponsored direct">Direkte opslag</span>':''}</div>`:""}
+        <div class="job-co" data-notr><span class="co-name">${esc(job.co)}</span><span>${esc(job.city)}</span></div>${job.sponsored||job.direct||job.partner?`<div class="job-badges">${job.sponsored?'<span class="sponsored">Sponsoreret</span>':''}${job.partner?`<span class="sponsored direct">${L("Partner","Partner")}</span>`:''}${job.direct?'<span class="sponsored direct">Direkte opslag</span>':''}</div>`:""}
         <h3 class="job-title" data-notr>${esc(jobTitle(job))}</h3>
       </div>
       <div class="lvl lvl-${ev.level}"><span class="lvl-pill">${levelLabel(ev.level)}</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span></div>
@@ -1834,8 +1838,17 @@ function postJobSheet(sh){
     </form></div></div>`;
 }
 /* "Søg" åbner opslaget i en ny fane. Når man kommer tilbage, spørger vi, om man søgte (idé fra StuderendeOnline.dk) */
+/* Links ud til virksomheden får utm_source, så de selv kan se i deres statistik, hvor mange vi sender videre. */
+function outUrl(url){
+  try{
+    if(!/^https?:/i.test(url)) return url;
+    const u=new URL(url);
+    if(!u.searchParams.has("utm_source")){ u.searchParams.set("utm_source","studiematch.dk"); u.searchParams.set("utm_medium","jobopslag"); }
+    return u.toString();
+  }catch(e){ return url; }
+}
 function applyLink(j, cls, label){
-  return `<a class="${cls}" href="${esc(j.url)}" target="_blank" rel="noopener" data-track="apply" data-id="${j.id}">${label}</a>`;
+  return `<a class="${cls}" href="${esc(outUrl(j.url))}" target="_blank" rel="noopener" data-track="apply" data-id="${j.id}">${label}</a>`;
 }
 let pendingApply=null;
 function askIfApplied(){
@@ -1879,7 +1892,7 @@ function sheetHTML(){
     <h2 id="sh-t">Søg hos ${esc(j.co)}</h2>
     <p>${j.url?`Du søger direkte hos ${esc(j.co)} på deres egen side.`:"I den rigtige version åbner dette det originale jobopslag på virksomhedens egen side."} Vi søger aldrig på dine vegne.</p>
     <p>${j.rolling?"Løbende optag, så du kan tilmelde dig når som helst.":j.deadline==null?"Fristen står i opslaget.":`Ansøgningsfrist: <b>${deadlineDate(j.deadline)}</b>.`} Markér jobbet som søgt for at holde styr på det under Gemt.</p>
-    <div class="sheet-actions">${j.url?`<a class="btn btn-ghost" href="${esc(j.url)}" target="_blank" rel="noopener" data-track="apply" data-id="${j.id}">${j.url.startsWith("mailto:")?"Skriv til virksomheden":"Åbn jobopslaget"}</a>`:`<button class="btn btn-ghost" data-act="close-sheet">Annuller</button>`}<button class="btn btn-primary" data-act="apply-go">Markér som søgt</button></div></div></div>`;
+    <div class="sheet-actions">${j.url?`<a class="btn btn-ghost" href="${esc(outUrl(j.url))}" target="_blank" rel="noopener" data-track="apply" data-id="${j.id}">${j.url.startsWith("mailto:")?"Skriv til virksomheden":"Åbn jobopslaget"}</a>`:`<button class="btn btn-ghost" data-act="close-sheet">Annuller</button>`}<button class="btn btn-primary" data-act="apply-go">Markér som søgt</button></div></div></div>`;
 }
 
 /* ============ TEGN ============ */

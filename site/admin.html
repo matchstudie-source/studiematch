@@ -375,7 +375,7 @@ const FAMS={supply:"Supply chain",procurement:"Indkøb",pmo:"Projektledelse",biz
 const SCHOOL_RE=/\b(DTU|CBS|KU|ITU|RUC|AU|AAU|SDU|Aarhus Universitet|Københavns Universitet|Copenhagen Business School|Danmarks Tekniske Universitet)\b/g;
 const SCHOOL_KEY={"aarhus universitet":"AU","københavns universitet":"KU","copenhagen business school":"CBS","danmarks tekniske universitet":"DTU"};
 const MIN_GROUP=10;
-st.ins={days:90,co:"",report:false,data:null};
+st.ins={days:90,co:"",job:"",from:"",jq:"",report:false,data:null};
 const pct=(a,b)=>!b?"–":!a?"0 %":`${(100*a/b).toFixed(a/b<.1?1:0).replace(".",",")} %`;
 const clicks=r=>r.apply_click||0;
 function kGroups(rows){
@@ -446,10 +446,16 @@ const rate=(a,b)=>b?Math.round(1000*a/b)/10:0;
 function insightSheets(){
   const I=st.ins, d=I.data, sh=[];
   const row=(r,name)=>({[name]:r.key||"Ukendt",Visninger:r.seen||0,Klik:r.apply_click||0,"Klikrate (%)":rate(r.apply_click||0,r.seen),Gemt:r.save||0,Interesseret:r.like||0,Fravalgt:r.dismiss||0,Delt:r.share||0});
-  if(!I.co){
+  if(I.job && d.job){
+    const t=d.job;
+    sh.push(["Skoler",kGroups(t.bySchool).map(r=>row(r,"Skole"))]);
+    sh.push(["Uddannelser",kGroups(t.byProgram).map(r=>row(r,"Uddannelse"))]);
+    sh.push(["Fravalg",t.reasons.map(r=>({Grund:r.reason,Antal:r.n}))]);
+  } else if(!I.co){
     sh.push(["Virksomheder",d.companies.map(c=>({Virksomhed:c.company,"Job vist":c.jobs||0,Visninger:c.seen||0,Klik:c.apply_click||0,"Klikrate (%)":rate(c.apply_click||0,c.seen),Gemt:c.save||0,Interesseret:c.like||0,Fravalgt:c.dismiss||0,Delt:c.share||0}))]);
     sh.push(["Skole og jobfelt",d.schoolFam.map(r=>({Skole:r.school,Jobfelt:FAMS[r.fam]||r.fam,Klik:r.n}))]);
     sh.push(["Søgninger",d.searches.map(r=>({Søgeord:r.term,Antal:r.n}))]);
+    sh.push(["Stillinger",d.jobs.map(j=>({Stilling:jobLabelTitle(j.label)||j.job_id,Virksomhed:j.company||"",Visninger:j.seen||0,Klik:j.apply_click||0,"Klikrate (%)":rate(j.apply_click||0,j.seen),Gemt:j.save||0,Fravalgt:j.dismiss||0,"Flest klik fra":j.topProgram||""}))]);
   } else {
     const t=d.detail;
     sh.push(["Skoler",kGroups(t.bySchool).map(r=>row(r,"Skole"))]);
@@ -458,11 +464,11 @@ function insightSheets(){
     sh.push(["Fravalg",t.reasons.map(r=>({Grund:r.reason,Antal:r.n}))]);
     sh.push(["Søgninger",t.searches.map(r=>({Søgeord:r.term,Antal:r.n}))]);
   }
-  sh.splice(I.co?3:1,0,["Pr. dag",fillDays(d.daily,d.days).map(r=>({Dato:r.day,Visninger:r.seen,Klik:r.clicks}))]);
+  sh.splice(I.job?2:I.co?3:1,0,["Pr. dag",fillDays(d.daily,d.days).map(r=>({Dato:r.day,Visninger:r.seen,Klik:r.clicks}))]);
   return sh.map(([n,rows])=>[n,rows.length?rows:[{Info:"Ingen data endnu"}]]);
 }
 async function exportInsight(btn){
-  const I=st.ins, name=`studiematch-${(I.co||"virksomheder").toLowerCase().replace(/[^a-z0-9æøå]+/g,"-")}-${I.data.days}dage-${new Date().toISOString().slice(0,10)}`;
+  const I=st.ins, name=`studiematch-${(I.job?jobTitleOf(I.data):I.co||"virksomheder").toLowerCase().replace(/[^a-z0-9æøå]+/g,"-")}-${I.data.days}dage-${new Date().toISOString().slice(0,10)}`;
   const sheets=insightSheets();
   try{
     const X=await loadXLSX(), wb=X.utils.book_new();
@@ -482,10 +488,40 @@ function insightText(d){
   const jobs=t.byJob.slice(0,8).map(r=>`  ${(r.label||r.key).split(" · ")[0]}: ${r.seen} visninger, ${clicks(r)} klik (${pct(clicks(r),r.seen)})`).join("\n");
   return `${t.company} på Studiematch, de seneste ${d.days} dage\n\nVisninger: ${tot.seen}\nKlik videre til opslaget: ${tot.c} (${pct(tot.c,tot.seen)} af visningerne)\nGemt: ${tot.s}\n\nHvem klikker (skole):\n${sch||"  Ingen klik endnu"}\n\nHvem klikker (uddannelse):\n${prg||"  Ingen klik endnu"}\n\nOpslag:\n${jobs||"  Ingen data endnu"}\n\nTallene er samlede og anonyme. Grupper med under ${MIN_GROUP} personer er lagt sammen.`;
 }
+const jobLabelTitle=l=>String(l||"").split(" · ")[0];
+function jobTitleOf(d){ const j=d&&d.job; if(j&&j.label) return jobLabelTitle(j.label); const a=(st.all||[]).find(x=>x.id===st.ins.job); return a?a.title:(st.ins.job||""); }
+function jobsTable(rows,showCo){
+  if(!rows.length) return `<p class="muted">Ingen data endnu.</p>`;
+  return `<div class="scroll"><table><thead><tr><th>Stilling</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n hide-s">Gemt</th><th class="hide-s">Flest klik fra</th></tr></thead><tbody>${rows.map(j=>{
+    const a=(st.all||[]).find(x=>x.id===j.job_id), title=jobLabelTitle(j.label)||(a&&a.title)||j.job_id;
+    return `<tr data-ins-job="${esc(j.job_id)}" style="cursor:pointer"><td><b>${esc(title)}</b>${showCo?`<div class="small muted">${esc(j.company||(a&&a.co)||"")}</div>`:""}</td><td class="n">${fmt(j.seen)}</td><td class="n">${fmt(clicks(j))}</td><td class="n">${pct(clicks(j),j.seen)}</td><td class="n hide-s">${fmt(j.save||0)}</td><td class="small hide-s">${esc(j.topProgram||"–")}</td></tr>`;}).join("")}</tbody></table></div>`;
+}
+function vJobInsight(d){
+  const t=d.job; if(!t) return `<p class="muted">Henter…</p>`;
+  const a=(st.all||[]).find(x=>x.id===st.ins.job);
+  const tot=t.bySchool.reduce((x,r)=>({seen:x.seen+r.seen,c:x.c+clicks(r),s:x.s+(r.save||0),l:x.l+(r.like||0),dm:x.dm+(r.dismiss||0)}),{seen:0,c:0,s:0,l:0,dm:0});
+  const schools=kGroups(t.bySchool), progs=kGroups(t.byProgram);
+  const tbl=(rows,label)=>`<div class="scroll"><table><thead><tr><th>${label}</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n">Andel af klik</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.key||"Ukendt / ikke valgt")}</td><td class="n">${fmt(r.seen)}</td><td class="n">${fmt(clicks(r))}</td><td class="n">${pct(clicks(r),r.seen)}</td><td class="n">${pct(clicks(r),tot.c)}</td></tr>`).join("")||`<tr><td colspan="5" class="muted">Ingen data endnu.</td></tr>`}</tbody></table></div>`;
+  return `<p class="muted">${esc(t.company||(a&&a.co)||"")}${a&&a.city?" · "+esc(a.city):""}${a&&a.url?` · <a href="${esc(a.url)}" target="_blank" rel="noopener">Åbn opslaget</a>`:""}${t.company?` · <a href="#" data-ins-co="${esc(t.company)}">Hele virksomheden</a>`:""}</p>
+    <div class="kpis">
+      <div class="kpi"><div class="v">${fmt(tot.seen)}</div><div class="l">Visninger</div></div>
+      <div class="kpi"><div class="v">${fmt(tot.c)}</div><div class="l">Klik videre (${pct(tot.c,tot.seen)})</div></div>
+      <div class="kpi"><div class="v">${fmt(tot.s)}</div><div class="l">Gemt</div></div>
+      <div class="kpi"><div class="v">${fmt(tot.dm)}</div><div class="l">Fravalgt</div></div></div>
+    <section class="card"><h2>Fra visning til handling</h2>${funnel3(tot.seen,tot.c,tot.s)}</section>
+    ${dayCharts(d.daily,d.days)}
+    <div class="grid2">
+      <section class="card"><h2>Klik fordelt på skole</h2>${donut(schools.map(r=>({label:r.key||"Ukendt",value:clicks(r)})))}</section>
+      <section class="card"><h2>Klik fordelt på uddannelse</h2>${hbars(progs.slice(0,10).map(r=>({label:r.key||"Ukendt",value:clicks(r),sub:pct(clicks(r),r.seen)})),"Ingen klik endnu.")}</section></div>
+    <section class="card"><h2>Hvem ser og klikker: uddannelse</h2>${tbl(progs.slice(0,25),"Uddannelse")}</section>
+    <div class="grid2">
+      <section class="card"><h2>Hvem ser og klikker: skole</h2>${tbl(schools,"Skole")}</section>
+      <section class="card"><h2>Hvorfor de fravælger</h2>${list(t.reasons,[{f:r=>esc(r.reason)},{n:1,f:r=>fmt(r.n)}],"Ingen fravalg.")}</section></div>`;
+}
 function vInsight(){
   const I=st.ins, d=I.data;
   const head=`<div class="row" style="justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-    <h1 style="margin:0">${I.co?`<button class="btn" data-ins-back style="font-size:14px;vertical-align:middle">← Alle</button> ${esc(I.co)}`:"Virksomhedsindsigt"}</h1>
+    <h1 style="margin:0">${I.job?`<button class="btn" data-ins-back style="font-size:14px;vertical-align:middle">← ${I.from?esc(I.from):"Alle"}</button> ${esc(jobTitleOf(d))}`:I.co?`<button class="btn" data-ins-back style="font-size:14px;vertical-align:middle">← Alle</button> ${esc(I.co)}`:"Virksomhedsindsigt"}</h1>
     <div class="row" style="gap:8px;align-items:center">
       <select class="input" id="ins-days" style="width:auto">${[30,90,365].map(n=>`<option value="${n}" ${I.days===n?"selected":""}>${n} dage</option>`).join("")}</select>
       <label class="small"><input type="checkbox" id="ins-report" ${I.report?"checked":""}> Rapportvisning</label>
@@ -493,6 +529,7 @@ function vInsight(){
     </div></div>
     <p class="muted small">Visninger tælles, når et job har været på skærmen i et sekund. Klik, gem og fravalg har skole og uddannelse med fra ${"4. dec. 2026"}. ${I.report?`Rapportvisning lægger grupper med under ${MIN_GROUP} visninger sammen, så ingen kan genkendes. Brug den, når I deler tal med en virksomhed.`:"Slå Rapportvisning til, før du deler tal med en virksomhed."}</p>`;
   if(!d) return head+`<p class="muted">Henter…</p>`;
+  if(I.job) return head+vJobInsight(d);
   if(!I.co){
     const rows=d.companies.map(c=>`<tr data-ins-co="${esc(c.company)}" style="cursor:pointer"><td><b>${esc(c.company)}</b><div class="small muted">${c.jobs||0} job vist</div></td>
       <td class="n">${fmt(c.seen)}</td><td class="n">${fmt(clicks(c))}</td><td class="n">${pct(clicks(c),c.seen)}</td><td class="n hide-s">${fmt(c.save||0)}</td><td class="n hide-s">${fmt(c.dismiss||0)}</td></tr>`).join("");
@@ -508,6 +545,9 @@ function vInsight(){
         <section class="card"><h2>Flest klik</h2>${hbars(top.map(c=>({label:c.company,value:clicks(c),sub:pct(clicks(c),c.seen)})),"Ingen klik endnu.")}</section>
         <section class="card"><h2>Mest søgte ord</h2>${hbars(d.searches.slice(0,10).map(r=>({label:r.term,value:r.n,color:"var(--blue)"})),"Ingen søgninger endnu.")}</section></div>
       <section class="card"><h2>Hvad klikker hver skole på</h2>${heatmap(d.schoolFam)}</section>
+      <section class="card"><h2>Stillinger</h2><p class="muted small">Tryk på en stilling for at se, hvem der klikker på den.</p>
+        <input class="input" id="ins-jq" placeholder="Søg på stilling eller virksomhed" value="${esc(I.jq)}" style="width:100%;margin-bottom:10px">
+        ${jobsTable(d.jobs.filter(j=>!I.jq||`${j.label||""} ${j.company||""}`.toLowerCase().includes(I.jq.toLowerCase())).slice(0,60),true)}</section>
       <section class="card"><h2>Virksomheder</h2><p class="muted small">Tryk på en virksomhed for at se, hvem der klikker på deres job.</p>
       <div class="scroll"><table><thead><tr><th>Virksomhed</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n hide-s">Gemt</th><th class="n hide-s">Fravalgt</th></tr></thead><tbody>${rows||`<tr><td colspan="6" class="muted">Ingen data endnu. Det kommer, når folk bruger siden.</td></tr>`}</tbody></table></div></section>
 `;
@@ -530,7 +570,7 @@ function vInsight(){
     ${others.length?`<section class="card" style="border-color:var(--accent)"><h2>Uopdaget talent</h2><p>Opslagene ${tg.only.length?`er kun for ${esc(tg.only.join("/"))}-studerende`:`nævner ${esc(tg.named.join(", "))}`}, men ${others.map(r=>`<b>${esc(r.key)}</b> står for ${pct(clicks(r),tot.c)} af klikkene`).join(" og ")}. Det er et godt argument for at åbne opslagene for flere skoler.</p></section>`:""}
     <section class="card"><h2>Hvem klikker: skole</h2>${tbl(schools,"Skole")}</section>
     <section class="card"><h2>Hvem klikker: uddannelse</h2>${tbl(kGroups(t.byProgram).slice(0,20),"Uddannelse")}</section>
-    <section class="card"><h2>Opslag</h2><div class="scroll"><table><thead><tr><th>Job</th><th class="n">Visninger</th><th class="n">Klik</th><th class="n">Klikrate</th><th class="n hide-s">Gemt</th></tr></thead><tbody>${t.byJob.map(r=>`<tr><td>${esc((r.label||r.key).split(" · ")[0])}</td><td class="n">${fmt(r.seen)}</td><td class="n">${fmt(clicks(r))}</td><td class="n">${pct(clicks(r),r.seen)}</td><td class="n hide-s">${fmt(r.save||0)}</td></tr>`).join("")||`<tr><td colspan="5" class="muted">Ingen data endnu.</td></tr>`}</tbody></table></div></section>
+    <section class="card"><h2>Opslag</h2><p class="muted small">Tryk på et opslag for at se, hvem der klikker på det.</p>${jobsTable(d.jobs.filter(j=>j.company===I.co),false)}</section>
     <div class="grid2">
       <section class="card"><h2>Hvorfor de fravælger</h2>${list(t.reasons,[{f:r=>esc(r.reason)},{n:1,f:r=>fmt(r.n)}],"Ingen fravalg.")}</section>
       <section class="card"><h2>Søgninger med navnet</h2>${list(t.searches,[{f:r=>esc(r.term)},{n:1,f:r=>fmt(r.n)}],"Ingen har søgt på dem endnu.")}</section></div>
@@ -541,7 +581,7 @@ function vInsight(){
 async function loadInsight(){
   const I=st.ins;
   if(!st.all) fetch("/data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(a=>{ st.all=st.all||a; if(st.tab==="insight") render(); }).catch(()=>{});
-  const r=await api(`admin/insight?days=${I.days}${I.co?"&company="+encodeURIComponent(I.co):""}`);
+  const r=await api(`admin/insight?days=${I.days}${I.co?"&company="+encodeURIComponent(I.co):""}${I.job?"&job="+encodeURIComponent(I.job):""}`);
   if(r.ok){ I.data=r.data; render(); }
 }
 
@@ -578,11 +618,15 @@ document.addEventListener("submit", async e=>{
 });
 let qTimer=null;
 document.addEventListener("change", e=>{ if(e.target.id==="ins-days"){ st.ins.days=Number(e.target.value); st.ins.data=null; render(); return loadInsight(); } if(e.target.id==="ins-report"){ st.ins.report=e.target.checked; return render(); } if(e.target.id==="act-day" && e.target.value){ st.actDay=e.target.value; st.open={}; loadActivity(); } });
-document.addEventListener("input", e=>{ if(e.target.id==="jq"){ st.jq=e.target.value; st.focusJ=true; render(); return; } if(e.target.id==="uq"){ st.q=e.target.value; st.focusQ=true; clearTimeout(qTimer); qTimer=setTimeout(loadUsers,250); } });
+document.addEventListener("input", e=>{ if(e.target.id==="ins-jq"){ st.ins.jq=e.target.value; render(); const i=$("#ins-jq"); if(i){ i.focus(); i.setSelectionRange(i.value.length,i.value.length); } return; } if(e.target.id==="jq"){ st.jq=e.target.value; st.focusJ=true; render(); return; } if(e.target.id==="uq"){ st.q=e.target.value; st.focusQ=true; clearTimeout(qTimer); qTimer=setTimeout(loadUsers,250); } });
 document.addEventListener("click", async e=>{
-  const ic=e.target.closest("[data-ins-co],[data-ins-back],[data-ins-copy],[data-ins-xlsx]");
+  const ic=e.target.closest("[data-ins-co],[data-ins-back],[data-ins-copy],[data-ins-xlsx],[data-ins-job]");
   if(ic){
     if(ic.hasAttribute("data-ins-xlsx")) return exportInsight(ic);
+    e.preventDefault();
+    if(ic.dataset.insJob){ st.ins.from=st.ins.co; st.ins.job=ic.dataset.insJob; st.ins.data=null; render(); window.scrollTo(0,0); return loadInsight(); }
+    if(ic.hasAttribute("data-ins-back") && st.ins.job){ st.ins.job=""; st.ins.co=st.ins.from; st.ins.from=""; st.ins.data=null; render(); window.scrollTo(0,0); return loadInsight(); }
+    st.ins.job="";
     if(ic.hasAttribute("data-ins-copy")){ const t=$("#ins-text"); try{ await navigator.clipboard.writeText(t.value); ic.textContent="Kopieret"; }catch(_){ t.select(); } return; }
     st.ins.co=ic.hasAttribute("data-ins-back")?"":ic.dataset.insCo; st.ins.data=null; render(); window.scrollTo(0,0); return loadInsight();
   }

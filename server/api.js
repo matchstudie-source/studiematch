@@ -701,16 +701,29 @@ async function admin(ctx, path, method, me) {
     const days = Math.min(365, Math.max(7, Number(url.searchParams.get("days")) || 90));
     const since = day(now() - (days - 1) * 864e5);
     const co = (url.searchParams.get("company") || "").slice(0, 120);
+    const jobId = (url.searchParams.get("job") || "").slice(0, 60);
     const q = (sql, ...a) => db.prepare(sql).bind(...a);
     const ACT = "('apply_click','save','like','dismiss','share','why')";
-    const [seenCo, actCo, searches, schoolFam, daySeen, dayClick] = await db.batch([
+    const [seenCo, actCo, searches, schoolFam, daySeen, dayClick, seenJob, actJob, progJob] = await db.batch([
       q(`SELECT company, SUM(n) AS seen, COUNT(DISTINCT job_id) AS jobs FROM impressions WHERE day>=? AND company IS NOT NULL GROUP BY company`, since),
       q(`SELECT company, type, COUNT(*) AS n FROM events WHERE day>=? AND company IS NOT NULL AND type IN ${ACT} GROUP BY company, type`, since),
       q(`SELECT LOWER(TRIM(SUBSTR(meta, 10))) AS term, COUNT(*) AS n FROM events WHERE type='filter' AND meta LIKE 'Søgning:%' AND day>=? GROUP BY term ORDER BY n DESC LIMIT 25`, since),
       q(`SELECT school, fam, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? AND school IS NOT NULL AND fam IS NOT NULL GROUP BY school, fam ORDER BY n DESC LIMIT 200`, since),
-      q(`SELECT day, SUM(n) AS n FROM impressions WHERE day>=? ${co ? "AND company=?" : ""} GROUP BY day`, ...(co ? [since, co] : [since])),
-      q(`SELECT day, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? ${co ? "AND company=?" : "AND company IS NOT NULL"} GROUP BY day`, ...(co ? [since, co] : [since])),
+      jobId ? q(`SELECT day, SUM(n) AS n FROM impressions WHERE day>=? AND job_id=? GROUP BY day`, since, jobId)
+        : q(`SELECT day, SUM(n) AS n FROM impressions WHERE day>=? ${co ? "AND company=?" : ""} GROUP BY day`, ...(co ? [since, co] : [since])),
+      jobId ? q(`SELECT day, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? AND job_id=? GROUP BY day`, since, jobId)
+        : q(`SELECT day, COUNT(*) AS n FROM events WHERE type='apply_click' AND day>=? ${co ? "AND company=?" : "AND company IS NOT NULL"} GROUP BY day`, ...(co ? [since, co] : [since])),
+      q(`SELECT job_id, MAX(company) AS company, SUM(n) AS seen FROM impressions WHERE day>=? GROUP BY job_id`, since),
+      q(`SELECT job_id, MAX(label) AS label, MAX(company) AS company, type, COUNT(*) AS n FROM events WHERE day>=? AND job_id IS NOT NULL AND type IN ${ACT} GROUP BY job_id, type`, since),
+      q(`SELECT job_id, program, COUNT(*) AS n FROM events WHERE day>=? AND type='apply_click' AND job_id IS NOT NULL AND program IS NOT NULL GROUP BY job_id, program`, since),
     ]);
+    /* alle stillinger: visninger, handlinger og den uddannelse, der klikker mest */
+    const jm = new Map();
+    const gj = (id) => { if (!jm.has(id)) jm.set(id, { job_id: id, seen: 0 }); return jm.get(id); };
+    for (const r of seenJob.results) Object.assign(gj(r.job_id), { seen: r.seen, company: r.company });
+    for (const r of actJob.results) { const x = gj(r.job_id); x[r.type] = r.n; if (r.label) x.label = r.label; if (r.company) x.company = r.company; }
+    for (const r of progJob.results) { const x = gj(r.job_id); if (!x.topN || r.n > x.topN) { x.topProgram = r.program; x.topN = r.n; } }
+    const jobs = [...jm.values()].sort((a, b) => (b.apply_click || 0) - (a.apply_click || 0) || b.seen - a.seen).slice(0, 300);
     const dayMap = {};
     for (const r of daySeen.results) (dayMap[r.day] = dayMap[r.day] || { day: r.day, seen: 0, clicks: 0 }).seen = r.n;
     for (const r of dayClick.results) (dayMap[r.day] = dayMap[r.day] || { day: r.day, seen: 0, clicks: 0 }).clicks = r.n;
@@ -720,7 +733,26 @@ async function admin(ctx, path, method, me) {
     for (const r of seenCo.results) Object.assign(get(r.company), { seen: r.seen, jobs: r.jobs });
     for (const r of actCo.results) get(r.company)[r.type] = r.n;
     const out = { days, companies: [...map.values()].sort((a, b) => (b.apply_click || 0) - (a.apply_click || 0) || b.seen - a.seen).slice(0, 200),
-      searches: searches.results, schoolFam: schoolFam.results, daily };
+      searches: searches.results, schoolFam: schoolFam.results, daily, jobs };
+    if (jobId) {
+      const [sS, aS, sP, aP, rs, info] = await db.batch([
+        q(`SELECT school, SUM(n) AS n FROM impressions WHERE job_id=? AND day>=? GROUP BY school`, jobId, since),
+        q(`SELECT COALESCE(school,'') AS school, type, COUNT(*) AS n FROM events WHERE job_id=? AND day>=? AND type IN ${ACT} GROUP BY school, type`, jobId, since),
+        q(`SELECT program, SUM(n) AS n FROM impressions WHERE job_id=? AND day>=? GROUP BY program`, jobId, since),
+        q(`SELECT COALESCE(program,'') AS program, type, COUNT(*) AS n FROM events WHERE job_id=? AND day>=? AND type IN ${ACT} GROUP BY program, type`, jobId, since),
+        q(`SELECT COALESCE(meta,'(ingen grund)') AS reason, COUNT(*) AS n FROM events WHERE job_id=? AND type='dismiss' AND day>=? GROUP BY reason ORDER BY n DESC`, jobId, since),
+        q(`SELECT MAX(label) AS label, MAX(company) AS company FROM events WHERE job_id=?`, jobId),
+      ]);
+      const grp = (seen, acts, key) => {
+        const m = new Map();
+        const g = (k) => { k = k || ""; if (!m.has(k)) m.set(k, { key: k, seen: 0 }); return m.get(k); };
+        for (const r of seen.results) g(r[key]).seen += r.n;
+        for (const r of acts.results) { const x = g(r[key]); x[r.type] = (x[r.type] || 0) + r.n; }
+        return [...m.values()].sort((a, b) => (b.apply_click || 0) - (a.apply_click || 0) || b.seen - a.seen);
+      };
+      const meta = info.results[0] || {}, row = jm.get(jobId) || {};
+      out.job = { id: jobId, label: meta.label || row.label || "", company: meta.company || row.company || "", bySchool: grp(sS, aS, "school"), byProgram: grp(sP, aP, "program"), reasons: rs.results };
+    }
     if (co) {
       const like = "%" + co.toLowerCase().replace(/[%_]/g, "") + "%";
       const [sSchool, aSchool, sProg, aProg, sJob, aJob, reasons, coSearch] = await db.batch([
