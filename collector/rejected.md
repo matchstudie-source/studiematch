@@ -10,6 +10,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | SEB | Information Security Consultant (Internal role) / SEB, Vilnius | udlandet: Vilnius |
 | SEB | IT Security Professional to Internal Audit / SEB, Stockholm | ikke et studiejob |
 | SEB | Serviceinriktade Studenter till vår Telefonbank / SEB Göteborg | udlandet: Göteborg |
+| SEB | Working student (m/f/d) FICC Markets - Risk Advisory (Solutions) | ikke et studiejob |
 | Region Syddanmark | Bliv pædagogisk assistent i regionens interne vikarordning - og få værdifuld erfaring fra socialområdet | ikke et studiejob |
 | Region Syddanmark | Forsker til registerstudie om opportunisk screening for osteoporotiske frakturer ved Rygcenter Syddanmark | ikke et studiejob |
 | Region Syddanmark | Introduktionsstilling, intern medicin, Geriatrisk Afdeling G, Odense | ikke et studiejob |
@@ -42,4 +43,5 @@ Bruges til at tjekke, om filteret er for strengt.
 | StuderendeOnline.dk | Studentermedhjælpere til Teknisk Afdeling på Esbjerg og Grindsted Sygehus | ikke et studiejob |
 | StuderendeOnline.dk | To studentermedhjælpere til AU Summer University | ikke et studiejob |
 | StuderendeOnline.dk | Rådet for Sikker Trafik søger: ung-til-ung underviser til meningsfuldt studiejob | ikke et studiejob |
+| StuderendeOnline.dk | Teilzeit - Sales Advisor Werkstudent (M/W/D) | ikke et studiejob |
 | StuderendeOnline.dk | Praktikplats hos ECIT! | ikke et studiejob |

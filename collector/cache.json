@@ -85499,5 +85499,150 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
   "openToAll": false
+ },
+ "c4ed3bd68f0f24e248ffe3deeee5463b624ce4f3": {
+  "fam": "software",
+  "sec": [
+   "datasci",
+   "product"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Du arbejder på at bygge AI-systemet, der følger spillere og bolden i kampvideo og omsætter det til data og analyser. Det er en ulønnet praktik på kontoret i København for studerende, hvor praktikken er en obligatorisk del af studiet, og CV'er gemmes til kommende praktikpladser på tværs af teams.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "softwareudvikling",
+   "it",
+   "kunstig intelligens",
+   "datavidenskab",
+   "matematik",
+   "elektronik",
+   "produktudvikling"
+  ],
+  "why": "Systemet bygger på computer vision, dataanalyse og softwareudvikling, som disse uddannelser dækker.",
+  "openToAll": false
+ },
+ "95135cac348ed6c809e2d1713763717771b1bafb": {
+  "fam": "marketing",
+  "sec": [
+   "software",
+   "bizdev"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "AI-værktøjer",
+   "automatisering",
+   "partnermarketing",
+   "test af løsninger",
+   "eksperimenterende tilgang"
+  ],
+  "blurb": "Du designer, ttester og implementerer AI-baserede løsninger, der automatiserer manuelle processer og understøtter partnermarketing i Veos Partner-team i København. Arbejdet er praktisk og handler om at gøre samarbejdet med partnere mere effektivt.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføringsøkonomi",
+   "erhvervsøkonomi",
+   "cand.merc",
+   "datalogi",
+   "informatik",
+   "it-produktudvikling"
+  ],
+  "why": "Jobbet kræver både markedsføringsfaglig forståelse og teknisk indsigt i AI og automatisering, hvilket passer til økonomi- og it-uddannelser.",
+  "openToAll": false
+ },
+ "a11dda3330af417062f907030eb77b6b707ab7e8": {
+  "fam": "legal",
+  "sec": [
+   "public",
+   "software"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "juridisk analyse",
+   "forvaltningsret",
+   "databeskyttelsesret",
+   "skriftlig formidling",
+   "samarbejde på tværs af fag"
+  ],
+  "blurb": "Du behandler aktindsigtssager og indsigtsanmodninger og hjælper med at besvare juridiske spørgsmål fra borgere og virksomheder om Digital Post. Du bistår også kontorets jurister med juridiske analyser og lovarbejde.",
+  "deadlineAt": "2027-01-03T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "samfundsvidenskabelig jura",
+   "erhvervsjura"
+  ],
+  "why": "Jobbet kræver juridiske kompetencer inden for forvaltnings-, databeskyttelses- og IT-ret, som jurauddannelserne dækker direkte.",
+  "openToAll": false
+ },
+ "dc62ddd0f4b23296eed99361a51852a87c16050f": {
+  "fam": "social",
+  "sec": [
+   "health",
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "datahåndtering",
+   "kvantitativ analyse",
+   "kvalitativ analyse",
+   "administrativt arbejde",
+   "formidling"
+  ],
+  "blurb": "Du understøtter UngAalborgs seksualundervisning og ung-til-ung-formidling, bl.a. ved at udvikle undervisningstilbud og oprette hold i udbudsportaler. Du laver også dataindsamling, administrative opgaver og hjemmesidearbejde.",
+  "deadlineAt": "2026-12-18T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "sociologi",
+   "psykologi",
+   "folkesundhed",
+   "sundhedsvidenskab",
+   "pædagogik",
+   "statskundskab",
+   "socialt arbejde"
+  ],
+  "why": "Jobbet kræver samfunds- eller sundhedsvidenskabelig baggrund og kombinerer seksuel sundhed, ungeformidling og datahåndtering.",
+  "openToAll": false
+ },
+ "d269624b7c15aa70c5e6cb7ffc9d95f68065e60b": {
+  "fam": "software",
+  "sec": [
+   "legal",
+   "pmo"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "cyber security",
+   "risikostyring",
+   "compliance",
+   "projektkoordinering",
+   "dokumentation"
+  ],
+  "blurb": "Du hjælper med GRC-projekter som cyberrisikostyring, IT-beredskab og NIS2-forberedelse, og du står for dokumentation og opfølgning på aftalte handlinger. Du støtter også kontrolopgaver, opfølgning på mindre sikkerhedshændelser og awareness-kampagner.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "it-sikkerhed",
+   "it",
+   "erhvervsøkonomi",
+   "jura",
+   "cand.merc",
+   "ingeniør"
+  ],
+  "why": "GRC-arbejdet kræver forståelse for it-systemer, risici og regler, som både tekniske og forretningsorienterede uddannelser dækker.",
+  "openToAll": false
  }
 }
