@@ -499,6 +499,8 @@ class RmkAbroadTest(unittest.TestCase):
         self.assertFalse(rmk_url_in_denmark("https://jobs.everllence.com/job/Hamburg-Working-Student-in-Drive-Systems-20457/1426903033/"))
         self.assertTrue(rmk_url_in_denmark("https://jobs.everllence.com/job/Copenhagen-SV-Student-Worker-2450/1400000000/"))
         self.assertTrue(rmk_url_in_denmark("https://jobs.everllence.com/job/Frederikshavn-Student-Worker-9900/1400000001/"))
+        self.assertFalse(rmk_url_in_denmark("https://jobs.everllence.com/job/Z%C3%BCrich-Working-Student-in-Drive-Systems-&-AI-8005/1460147833/"))
+        self.assertTrue(rmk_url_in_denmark("https://jobs.everllence.com/job/K%C3%B8benhavn-SV-Student-Worker-Dani-2450/1463301833/?feedId=null"))
 
     def test_german_title_rejected(self):
         from enrich import enrich_rules

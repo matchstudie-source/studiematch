@@ -50,7 +50,9 @@ DK_PLACE = re.compile(
     r"denmark|danmark|\bdk\b|københavn|copenhagen|kobenhavn|aarhus|århus|odense|aalborg|esbjerg|kolding|vejle|"
     r"horsens|randers|roskilde|herning|silkeborg|næstved|lyngby|ballerup|søborg|bagsværd|måløv|kalundborg|"
     r"hillerød|helsingør|frederiksberg|glostrup|taastrup|brøndby|hvidovre|hellerup|ørestad|billund|sønderborg|"
-    r"fredericia|viborg|holstebro|skive|hørsholm|birkerød|nordborg|bjerringbro|hedehusene|køge|slagelse|remote",
+    r"fredericia|viborg|holstebro|skive|hørsholm|birkerød|nordborg|bjerringbro|hedehusene|køge|slagelse|frederikshavn|"
+    r"hjørring|svendborg|nyborg|middelfart|haderslev|aabenraa|tønder|ribe|varde|grenaa|hobro|thisted|nakskov|holbæk|ringsted|"
+    r"helsingor|ishøj|albertslund|rødovre|gentofte|lyngby|valby|kastrup|tårnby|remote",
     re.I)
 
 
@@ -62,7 +64,8 @@ ABROAD = re.compile(
     r"\b(norway|norge|oslo|bergen|sweden|sverige|stockholm|göteborg|gothenburg|malmö|malmo|finland|helsinki|germany|"
     r"deutschland|berlin|hamburg|munich|münchen|united kingdom|london|poland|warsaw|kraków|krakow|india|bangalore|"
     r"united states|usa|new york|chicago|china|shanghai|singapore|netherlands|amsterdam|spain|madrid|barcelona|"
-    r"france|paris|lithuania|vilnius|portugal|lisbon|ireland|dublin)\b", re.I)
+    r"france|paris|lithuania|vilnius|portugal|lisbon|ireland|dublin|switzerland|schweiz|zürich|zurich|basel|bern|geneva|genève|"
+    r"winterthur|austria|österreich|wien|vienna|augsburg|frankfurt|stuttgart|köln|cologne|düsseldorf|bremen|kiel|flensburg)\b", re.I)
 
 
 def clearly_abroad(location: str) -> bool:
@@ -724,13 +727,15 @@ def fetch_rmk(site_url: str, company: str, source_label: str) -> list[dict]:
                 except (requests.RequestException, ET.ParseError):
                     found = []
                 for j in found:
-                    if j["url"] not in seen and in_denmark(j["location"]):
-                        seen.add(j["url"])
+                    key = j["url"].split("?")[0]
+                    if key not in seen and in_denmark(j["location"]) and rmk_url_in_denmark(j["url"]):
+                        seen.add(key)
                         jobs.append(j)
     # Feedet viser ofte kun de nyeste opslag, så sitemap læses også
     for j in fetch_sitemap(base, company, source_label):
-        if j["url"] not in seen and rmk_url_in_denmark(j["url"]):
-            seen.add(j["url"])
+        key = j["url"].split("?")[0]
+        if key not in seen and rmk_url_in_denmark(j["url"]):
+            seen.add(key)
             jobs.append(j)
     return jobs
 
