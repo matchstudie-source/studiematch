@@ -491,3 +491,17 @@ class SchoolOnlyTest(unittest.TestCase):
         self.assertEqual(f("Vi søger studerende på en videregående uddannelse"), [])
         self.assertEqual(f("Vi søger studerende på pædagoguddannelsen, socialrådgiveruddannelsen eller lignende uddannelse"), [])
 
+
+class RmkAbroadTest(unittest.TestCase):
+    def test_url_decides_country(self):
+        from sources import rmk_url_in_denmark
+        self.assertFalse(rmk_url_in_denmark("https://jobs.everllence.com/job/Augsburg-Werkstudent-im-Bereich-Sales-%28mwd%29-86153/1408319633/"))
+        self.assertFalse(rmk_url_in_denmark("https://jobs.everllence.com/job/Hamburg-Working-Student-in-Drive-Systems-20457/1426903033/"))
+        self.assertTrue(rmk_url_in_denmark("https://jobs.everllence.com/job/Copenhagen-SV-Student-Worker-2450/1400000000/"))
+        self.assertTrue(rmk_url_in_denmark("https://jobs.everllence.com/job/Frederikshavn-Student-Worker-9900/1400000001/"))
+
+    def test_german_title_rejected(self):
+        from enrich import enrich_rules
+        raw = {"title": "Werkstudent im Bereich Sales (m/w/d)", "description": "Studierende", "url": "x"}
+        self.assertIsNone(enrich_rules(raw, {"name": "Everllence"}))
+

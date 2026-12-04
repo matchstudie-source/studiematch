@@ -17,7 +17,7 @@ import urllib.robotparser
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import urljoin, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -694,6 +694,23 @@ def parse_rmk_rss(xml_text: str, company: str, source_label: str) -> list[dict]:
     return [j for j in jobs if j["title"]]
 
 
+RMK_JOB_PATH = re.compile(r"/job/([^/]+)/\d+/?$")
+GERMAN_TITLE = re.compile(r"\(\s*[mwfd]\s*/\s*[mwfd]\s*/\s*[mwfdx]\s*\)|\bwerkstudent", re.I)
+
+
+def rmk_url_in_denmark(url: str) -> bool:
+    """SuccessFactors-links ser ud som /job/<By>-<Titel>-<postnr>/<id>/. Danske postnumre har fire cifre,
+    tyske fem. Sitemap-opslag mangler tit land, så linket afgør det."""
+    m = RMK_JOB_PATH.search(urlparse(url).path)
+    if not m:
+        return True
+    slug = unquote(m.group(1))
+    if re.search(r"-\d{5}$", slug) or GERMAN_TITLE.search(slug):
+        return False
+    city = slug.split("-")[0]
+    return not clearly_abroad(city)
+
+
 def fetch_rmk(site_url: str, company: str, source_label: str) -> list[dict]:
     """Søger i karrierestedets RSS-feed efter studiejob. Virker feedet ikke, læses sitemap."""
     base = "{0.scheme}://{0.netloc}".format(urlparse(site_url if "://" in site_url else "https://" + site_url))
@@ -712,7 +729,7 @@ def fetch_rmk(site_url: str, company: str, source_label: str) -> list[dict]:
                         jobs.append(j)
     # Feedet viser ofte kun de nyeste opslag, så sitemap læses også
     for j in fetch_sitemap(base, company, source_label):
-        if j["url"] not in seen:
+        if j["url"] not in seen and rmk_url_in_denmark(j["url"]):
             seen.add(j["url"])
             jobs.append(j)
     return jobs

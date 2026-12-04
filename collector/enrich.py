@@ -376,9 +376,14 @@ def detect_school_only(text: str) -> list:
     return sorted(found)
 
 
+GERMAN_JOB_RE = re.compile(r"\(\s*[mwfd]\s*/\s*[mwfd]\s*/\s*[mwfdx]\s*\)|\bwerkstudent", re.I)
+
+
 def enrich_rules(raw: dict, employer: dict) -> dict | None:
     title, text = raw["title"], raw.get("description", "")
     if not title or not is_student_job(title, text, raw.get("commitment", "")):
+        return None
+    if GERMAN_JOB_RE.search(title):  # tyske opslag ("Werkstudent (m/w/d)") er aldrig danske job
         return None
     fam, sec = classify_families(title, text)
     hint = [f for f in raw.get("fam_hint") or [] if f in FAMILIES]
