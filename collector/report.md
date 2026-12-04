@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-04 16:26 UTC
+# Jobindsamling 2026-12-04 17:05 UTC
 
-928 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
+930 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@
 | Gjensidige | rmk | 1 | 0 |  |
 | LB Forsikring | emply | 0 | 0 | ingen jobliste fundet |
 | KPMG Danmark | hrmanager | 9 | 0 |  |
-| BDO Danmark | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
+| BDO Danmark | emply | 0 | 0 | 12 opslag på joblisten, 0 ligner studiejob |
 | twoday | teamtailor | 6 | 0 |  |
 | Columbus | teamtailor | 57 | 0 |  |
 | Templafy | teamtailor | 2 | 0 |  |
@@ -79,7 +79,7 @@
 | 3 Danmark | teamtailor | 15 | 0 |  |
 | ISS | rmk | 1 | 0 |  |
 | HK | hrmanager | 8 | 0 |  |
-| Aarhus Kommune | hrmanager | 249 | 5 |  |
+| Aarhus Kommune | hrmanager | 250 | 5 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
 | Aalborg Kommune | emply | 4 | 4 | 146 opslag på joblisten, 4 ligner studiejob |
 | Frederiksberg Kommune | emply | 3 | 3 | 70 opslag på joblisten, 3 ligner studiejob |

@@ -47853,5 +47853,66 @@
   "live": true,
   "blurbEn": "You carry out feasibility studies, technical expertise, owner's advisory work, and supervision during construction on railway projects. You can write a final-year project in collaboration with the company and use its data.",
   "whyEn": "The job requires technical insight into electrical installations and railway systems, which are the core of these engineering programmes."
+ },
+ {
+  "title": "Praktikant til sociale medier og content",
+  "kind": "praktik",
+  "co": "Studio404",
+  "city": "København V",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "required",
+  "fam": "marketing",
+  "sec": [
+   "product"
+  ],
+  "skills": [
+   "Sociale medier",
+   "Videoredigering",
+   "Content"
+  ],
+  "industry": "Marketing og bureau",
+  "postedAt": "2026-12-04",
+  "deadlineAt": null,
+  "src": "Direkte opslag",
+  "blurb": "Du hjælper et digitalt bureau i Kødbyen med content og sociale medier for restauranter og hoteller. Du er med til idéudvikling, optagelser, redigering af videoer og strategi for sociale medier. Mindst 3 måneder på deltid med fleksible tider.",
+  "url": "https://thehub.io/jobs/6b06ba39c986383e32b92b5e",
+  "enrichedBy": "manuelt",
+  "partner": true,
+  "id": "x6e0335eae9c6",
+  "live": true,
+  "blurbEn": "You will support a digital agency in Kødbyen (Copenhagen) with content and social media for restaurants and hotels. You will help with idea development, filming, video editing, and social media strategy. At least 3 months, part-time with flexible hours."
+ },
+ {
+  "title": "Marketing Intern",
+  "kind": "praktik",
+  "co": "Tracked Biotechnologies",
+  "city": "Remote",
+  "region": "remote",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "no",
+  "fam": "marketing",
+  "sec": [
+   "bizdev"
+  ],
+  "skills": [
+   "Sociale medier",
+   "Skriftlig formidling",
+   "AI-værktøjer",
+   "Design"
+  ],
+  "industry": "Biotek og sundhed",
+  "postedAt": "2026-12-04",
+  "deadlineAt": null,
+  "src": "Direkte opslag",
+  "blurb": "Du arbejder direkte med CEO og President og former, hvordan biotek-startuppen præsenterer TrackedGait. Du styrer Instagram og X, laver indhold med AI-værktøjer, hjælper med LinkedIn og hjemmesiden og laver materiale til partnere og konferencer. Remote og fleksible timer.",
+  "url": "https://thehub.io/jobs/6b0716fb34ab955cef5f47bc",
+  "enrichedBy": "manuelt",
+  "partner": true,
+  "id": "xf259632cd369",
+  "live": true,
+  "blurbEn": "You will work directly with the CEO and President, shaping how the biotech startup presents TrackedGait. You will manage Instagram and X, create content using AI tools, help with LinkedIn and the website, and produce materials for partners and conferences. Remote with flexible hours."
  }
 ]
