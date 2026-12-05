@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-05 16:36 UTC
+# Jobindsamling 2026-12-05 23:31 UTC
 
-927 studiejob gemt. AI-kald i denne kørsel: 2, oversættelser: 1.
+936 studiejob gemt. AI-kald i denne kørsel: 2, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@
 | Danish Crown | rmk | 2 | 2 |  |
 | Royal Unibrew | sitemap | 0 | 0 |  |
 | Grundfos | sitemap | 0 | 0 |  |
-| FLSmidth | workday | 0 | 0 |  |
+| FLSmidth | workday | 0 | 0 | fejl: HTTPError |
 | NKT | sitemap | 0 | 0 |  |
 | Velux | workday | 0 | 0 | fejl: HTTPError |
 | Bang & Olufsen | sitemap | 0 | 0 |  |
@@ -81,7 +81,7 @@
 | HK | hrmanager | 8 | 0 |  |
 | Aarhus Kommune | hrmanager | 237 | 5 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
-| Aalborg Kommune | emply | 4 | 4 | 145 opslag på joblisten, 4 ligner studiejob |
+| Aalborg Kommune | emply | 4 | 4 | 144 opslag på joblisten, 4 ligner studiejob |
 | Frederiksberg Kommune | emply | 3 | 3 | 69 opslag på joblisten, 3 ligner studiejob |
 | Hvidovre Kommune | hrmanager | 35 | 1 |  |
 | Brøndby Kommune | emply | 0 | 0 | 31 opslag på joblisten, 0 ligner studiejob |
@@ -93,7 +93,7 @@
 | Roskilde Universitet | hrmanager | 4 | 1 |  |
 | IT-Universitetet | hrmanager | 8 | 0 |  |
 | Københavns Professionshøjskole | emply | 6 | 6 | 12 opslag på joblisten, 6 ligner studiejob |
-| Statslige arbejdsgivere | hrmanager | 0 | 0 | fejl: HTTPError |
+| Statslige arbejdsgivere | hrmanager | 62 | 7 |  |
 | VIA University College | emply | 4 | 3 | 31 opslag på joblisten, 4 ligner studiejob |
 | UCN | emply | 1 | 1 | 2 opslag på joblisten, 1 ligner studiejob |
 | Erhvervsakademi København | emply | 2 | 2 | 6 opslag på joblisten, 2 ligner studiejob |
@@ -108,7 +108,7 @@
 | Coloplast | rmk | 2 | 1 |  |
 | Everllence | rmk | 5 | 5 |  |
 | Ascendis Pharma | workable | 21 | 1 |  |
-| Ballerup Kommune | emply | 0 | 0 | 50 opslag på joblisten, 0 ligner studiejob |
+| Ballerup Kommune | emply | 0 | 0 | 49 opslag på joblisten, 0 ligner studiejob |
 | Novo Nordisk Fonden | workable | 5 | 0 |  |
 | Albertslund Kommune | emply | 1 | 1 | 26 opslag på joblisten, 1 ligner studiejob |
 | Billund Kommune | hrmanager | 14 | 0 |  |
@@ -146,7 +146,7 @@
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 14 | 0 |  |
 | Danske Spil | teamtailor | 2 | 0 |  |
-| Topdanmark | workday | 2 | 0 |  |
+| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 1 | 1 | 8 opslag på joblisten, 1 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |

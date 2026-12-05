@@ -87133,5 +87133,73 @@
   ],
   "why": "Jobbet kræver markedsførings- og analysekompetencer kombineret med interesse for sundhed og patientperspektivet.",
   "openToAll": false
+ },
+ "a237311230c9801f9067692879fbf67908b86fd4": {
+  "fam": "legal",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "tysk",
+   "oversættelse",
+   "dansk skriftsprog",
+   "researchfærdigheder",
+   "korrektur"
+  ],
+  "blurb": "Du oversætter og kvalitetssikrer emballagetekster fra tysk til dansk på nonfoodprodukter. Du researcher tekniske termer og sikrer, at sikkerhedsanvisninger og lovpligtige mærkninger er korrekte.",
+  "deadlineAt": "2026-12-20T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "60fff6feba2eb62f8399415dc3b9efd1125c2efa": {
+  "fam": "operations",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 30,
+  "hMax": 30,
+  "skills": [
+   "Officepakken",
+   "kunstfaglig indsigt",
+   "eventproduktion",
+   "skriftlig kommunikation",
+   "struktureret arbejde"
+  ],
+  "blurb": "Du arbejder med research, udstillingsproduktion som låneanmodninger, forsikringer og billedbestillinger, registrering og bevaring af samlingen samt planlægning og afvikling af events. Opgaverne er alsidige, og du har typisk flere projekter kørende samtidig.",
+  "deadlineAt": "2027-01-02T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kunsthistorie",
+   "visuel kultur",
+   "moderne kultur",
+   "konservering",
+   "museologi"
+  ],
+  "why": "Stillingen kræver indsigt i kunst og kultur samt kendskab til museumsarbejde, og det passer direkte til kunstfaglige uddannelser.",
+  "openToAll": false
  }
 }
