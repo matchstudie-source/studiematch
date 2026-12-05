@@ -87073,5 +87073,65 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
   "openToAll": false
+ },
+ "be0f31485ee79cfff9df7c1c1c29905c27b50c51": {
+  "fam": "operations",
+  "sec": [
+   "marketing",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 30,
+  "hMax": 30,
+  "skills": [
+   "kunstfaglig indsigt",
+   "officepakken",
+   "udstillingsproduktion",
+   "eventplanlægning",
+   "skriftlig kommunikation"
+  ],
+  "blurb": "Du hjælper med administration, research og planlægning af særudstillinger, fx låneanmodninger, forsikringer, billedbestillinger og registrering af samlingen. Du deltager også i formidling, kommunikation og den praktiske afvikling af events.",
+  "deadlineAt": "2027-01-03T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kunsthistorie",
+   "visuel kultur",
+   "moderne kultur",
+   "konservator",
+   "kommunikation"
+  ],
+  "why": "Jobbet kræver viden om kunst og kultur og kendskab til museumsarbejde, hvilket de nævnte uddannelser giver.",
+  "openToAll": false
+ },
+ "f0909a8a6e4a9171f4339f09b340e587a0e281dc": {
+  "fam": "marketing",
+  "sec": [
+   "pmo",
+   "research"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "customer segmentation",
+   "market research",
+   "customer journey mapping",
+   "PowerPoint",
+   "Excel"
+  ],
+  "blurb": "Du hjælper med at forstå patienters, pårørendes og sundhedsprofessionelles behov ved hovedhals-kræft, blandt andet ved at udarbejde patientmateriale og journeykort. Du analyserer markedsdata og litteratur og deltager i et afsluttende projekt.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføring",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "farmaci",
+   "sundhedsvidenskab",
+   "psykologi"
+  ],
+  "why": "Jobbet kræver markedsførings- og analysekompetencer kombineret med interesse for sundhed og patientperspektivet.",
+  "openToAll": false
  }
 }

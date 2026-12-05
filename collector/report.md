@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-05 00:12 UTC
+# Jobindsamling 2026-12-05 16:36 UTC
 
-937 studiejob gemt. AI-kald i denne kørsel: 38, oversættelser: 2.
+927 studiejob gemt. AI-kald i denne kørsel: 2, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | AutoProff | greenhouse | 14 | 1 |  |
 | Worksome | greenhouse | 0 | 0 | fejl: ConnectionError |
 | Veo | lever | 22 | 2 |  |
-| SEB | lever | 150 | 0 |  |
+| SEB | lever | 139 | 0 |  |
 | Devoteam | smartrecruiters | 100 | 0 |  |
 | Københavns Universitet | careerpage | 0 | 0 |  |
 | Danske Regioner | emply | 0 | 0 | 2 opslag på joblisten, 0 ligner studiejob |
@@ -32,7 +32,7 @@
 | Carelink | evergreen | 1 | 1 |  |
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 13 | 1 |  |
-| Region Syddanmark | hrmanager | 249 | 5 |  |
+| Region Syddanmark | hrmanager | 248 | 5 |  |
 | Novo Nordisk | rmk | 6 | 4 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
@@ -41,7 +41,7 @@
 | Bavarian Nordic | workday | 0 | 0 | fejl: HTTPError |
 | ALK | teamtailor | 25 | 0 |  |
 | Vestas | rmk | 4 | 2 |  |
-| Energinet | hrmanager | 22 | 0 |  |
+| Energinet | hrmanager | 23 | 0 |  |
 | Norlys | sitemap | 1 | 1 |  |
 | Andel | hrmanager | 19 | 1 |  |
 | HOFOR | hrmanager | 12 | 0 |  |
@@ -49,13 +49,13 @@
 | Danish Crown | rmk | 2 | 2 |  |
 | Royal Unibrew | sitemap | 0 | 0 |  |
 | Grundfos | sitemap | 0 | 0 |  |
-| FLSmidth | workday | 0 | 0 | fejl: HTTPError |
+| FLSmidth | workday | 0 | 0 |  |
 | NKT | sitemap | 0 | 0 |  |
 | Velux | workday | 0 | 0 | fejl: HTTPError |
 | Bang & Olufsen | sitemap | 0 | 0 |  |
-| Matas | emply | 2 | 2 | 20 opslag på joblisten, 2 ligner studiejob |
+| Matas | emply | 2 | 2 | 21 opslag på joblisten, 2 ligner studiejob |
 | Nationalbanken | workday | 0 | 0 | fejl: HTTPError |
-| Statslige arbejdsgivere | hrmanager | 329 | 38 |  |
+| Statslige arbejdsgivere | hrmanager | 329 | 39 |  |
 | Saxo Bank | workday | 0 | 0 | fejl: HTTPError |
 | Lunar | teamtailor | 25 | 0 |  |
 | Pleo | ashby | 19 | 0 |  |
@@ -75,11 +75,11 @@
 | Sweco Danmark | hrmanager | 59 | 4 |  |
 | Per Aarsleff | hrmanager | 8 | 1 |  |
 | DSB | sitemap | 0 | 0 |  |
-| DR | sitemap | 0 | 0 |  |
+| DR | sitemap | 1 | 1 |  |
 | 3 Danmark | teamtailor | 15 | 0 |  |
 | ISS | rmk | 1 | 0 |  |
 | HK | hrmanager | 8 | 0 |  |
-| Aarhus Kommune | hrmanager | 238 | 5 |  |
+| Aarhus Kommune | hrmanager | 237 | 5 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
 | Aalborg Kommune | emply | 4 | 4 | 145 opslag på joblisten, 4 ligner studiejob |
 | Frederiksberg Kommune | emply | 3 | 3 | 69 opslag på joblisten, 3 ligner studiejob |
@@ -93,7 +93,7 @@
 | Roskilde Universitet | hrmanager | 4 | 1 |  |
 | IT-Universitetet | hrmanager | 8 | 0 |  |
 | Københavns Professionshøjskole | emply | 6 | 6 | 12 opslag på joblisten, 6 ligner studiejob |
-| Statslige arbejdsgivere | hrmanager | 62 | 7 |  |
+| Statslige arbejdsgivere | hrmanager | 0 | 0 | fejl: HTTPError |
 | VIA University College | emply | 4 | 3 | 31 opslag på joblisten, 4 ligner studiejob |
 | UCN | emply | 1 | 1 | 2 opslag på joblisten, 1 ligner studiejob |
 | Erhvervsakademi København | emply | 2 | 2 | 6 opslag på joblisten, 2 ligner studiejob |
@@ -108,18 +108,18 @@
 | Coloplast | rmk | 2 | 1 |  |
 | Everllence | rmk | 5 | 5 |  |
 | Ascendis Pharma | workable | 21 | 1 |  |
-| Ballerup Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
+| Ballerup Kommune | emply | 0 | 0 | 50 opslag på joblisten, 0 ligner studiejob |
 | Novo Nordisk Fonden | workable | 5 | 0 |  |
 | Albertslund Kommune | emply | 1 | 1 | 26 opslag på joblisten, 1 ligner studiejob |
 | Billund Kommune | hrmanager | 14 | 0 |  |
-| Faxe Kommune | hrmanager | 30 | 0 |  |
+| Faxe Kommune | hrmanager | 32 | 0 |  |
 | Fredericia Kommune | emply | 0 | 0 | 33 opslag på joblisten, 0 ligner studiejob |
 | Frederikshavn Kommune | emply | 0 | 0 | 34 opslag på joblisten, 0 ligner studiejob |
 | Faaborg-Midtfyn Kommune | hrmanager | 34 | 0 |  |
-| Glostrup Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
+| Glostrup Kommune | emply | 0 | 0 | 30 opslag på joblisten, 0 ligner studiejob |
 | Greve Kommune | hrmanager | 0 | 0 |  |
-| Guldborgsund Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Haderslev Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
+| Guldborgsund Kommune | emply | 0 | 0 | 36 opslag på joblisten, 0 ligner studiejob |
+| Haderslev Kommune | emply | 0 | 0 | 35 opslag på joblisten, 0 ligner studiejob |
 | Halsnæs Kommune | emply | 0 | 0 | 14 opslag på joblisten, 0 ligner studiejob |
 | Hedensted Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
 | Hjørring Kommune | hrmanager | 0 | 0 |  |
@@ -127,15 +127,15 @@
 | Lemvig Kommune | emply | 0 | 0 | 19 opslag på joblisten, 0 ligner studiejob |
 | Mariagerfjord Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Morsø Kommune | emply | 1 | 1 | 12 opslag på joblisten, 1 ligner studiejob |
-| Nordfyns Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Nyborg Kommune | emply | 0 | 0 | 10 opslag på joblisten, 0 ligner studiejob |
+| Nordfyns Kommune | emply | 0 | 0 | 16 opslag på joblisten, 0 ligner studiejob |
+| Nyborg Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
 | Odder Kommune | hrmanager | 20 | 0 |  |
 | Ringkøbing-Skjern Kommune | emply | 1 | 1 | 45 opslag på joblisten, 1 ligner studiejob |
-| Solrød Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
+| Solrød Kommune | emply | 0 | 0 | 16 opslag på joblisten, 0 ligner studiejob |
 | Stevns Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 20 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Tønder Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
+| Tønder Kommune | emply | 0 | 0 | 31 opslag på joblisten, 0 ligner studiejob |
 | Varde Kommune | emply | 2 | 2 | 35 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 11 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 8 opslag på joblisten, 0 ligner studiejob |
@@ -146,11 +146,11 @@
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 14 | 0 |  |
 | Danske Spil | teamtailor | 2 | 0 |  |
-| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
+| Topdanmark | workday | 2 | 0 |  |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 1 | 1 | 8 opslag på joblisten, 1 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
-| Accura | hrmanager | 5 | 2 |  |
-| StuderendeOnline.dk | studerendeonline | 900 | 843 | 974 af 974 opslag hentet, 900 er studiejob eller praktik i Danmark |
+| Accura | hrmanager | 5 | 1 |  |
+| StuderendeOnline.dk | studerendeonline | 890 | 831 | 964 af 964 opslag hentet, 890 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 8 | 0 |  |
 | Carlsbergfondet | teamtailor | 14 | 0 |  |
