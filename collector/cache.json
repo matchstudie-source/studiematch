@@ -87201,5 +87201,67 @@
   ],
   "why": "Stillingen kræver indsigt i kunst og kultur samt kendskab til museumsarbejde, og det passer direkte til kunstfaglige uddannelser.",
   "openToAll": false
+ },
+ "44e2e02c7c88fa75acc9daa5d716f1a96050c228": {
+  "fam": "software",
+  "sec": [
+   "engineering",
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "audiometri",
+   "Excel",
+   "PowerPoint",
+   "dansk og engelsk kommunikation",
+   "analytiske færdigheder"
+  ],
+  "blurb": "Du finder og kontakter frivillige testpersoner til audiologiske studier, holder indledende samtaler og vedligeholder testpersondatabasen. Du måler audiogrammer, laver otoskopi, udfører mindre forsøg selvstændigt og varetager arkivering.",
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi.",
+  "openToAll": false
+ },
+ "5aedf9dbe64fddefc8b4a5d053fd21f701b35164": {
+  "fam": "public",
+  "sec": [
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "organisationsudvikling",
+   "planlægning af arrangementer",
+   "skriftlig kommunikation",
+   "mundtlig kommunikation",
+   "beslutningsnotater"
+  ],
+  "blurb": "Du hjælper med at planlægge møder, konferencer og debatarrangementer for medlemmer og tillidsvalgte, herunder partiets deltagelse på Folkemødet. Du udarbejder indstillinger og beslutningsnotater og får en vejleder på partikontoret på Christiansborg.",
+  "deadlineAt": "2026-12-14T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": false
  }
 }
