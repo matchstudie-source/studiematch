@@ -34,9 +34,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | Næstved Kommune | Social- og sundhedsassistenter til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Sygeplejersker til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Værksteds- og praktikvejleder til Næstved Ungdomsskoles heltidsundervisning | ikke et studiejob |
-| IT-Universitetet | Postdoc in Secure and Verifiable Computation for Internet Voting | ikke et studiejob |
-| Statslige arbejdsgivere | Kvalitetskonsulent til studiejura og kvalitetsarbejde | ikke et studiejob |
-| Statslige arbejdsgivere | Studieadministrativ medarbejder til processer og optag | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
 | Billund Kommune | Konsulent til international arbejdskraft, netværk og virksomhedssamarbejde | ikke et studiejob |
 | StuderendeOnline.dk | Ung-til-ung underviser til meningsfuldt studiejob (Region Syddanmark, Sjælland eller Hovedstadsområdet) | ikke et studiejob |
