@@ -16,16 +16,16 @@ Bruges til at tjekke, om filteret er for strengt.
 | Region Syddanmark | Introduktionsstilling, intern medicin, Geriatrisk Afdeling G, Odense | ikke et studiejob |
 | Region Syddanmark | Studentermedhjælper til Bygningsdrift og -service | ikke et studiejob |
 | Region Syddanmark | Studentermedhjælpere til Teknisk Afdeling på Esbjerg og Grindsted Sygehus | ikke et studiejob |
-| ALK | Senior Director, Key Account, International Markets | ikke et studiejob |
 | Vestas | Lead / Assistant Lead Engineer - Power System Studies | ikke et studiejob |
 | Energinet | Kommunikationskonsulent til intern kommunikation – barselsvikariat | ikke et studiejob |
 | Statslige arbejdsgivere | Engagerede medarbejdere til politikudvikling for landdistrikter og internationale opgaver i By-, Land- og Transportministeriets departement | ikke et studiejob |
 | Statslige arbejdsgivere | Fra tvivl til retning. Bliv studie- og karrierevejleder | ikke et studiejob |
-| Statslige arbejdsgivere | Jurist med erfaring indenfor moms til intern rådgivningsfunktion | ikke et studiejob |
 | Statslige arbejdsgivere | Kontorchef som vil sætte retning for Danmarks internationale skattepolitik | ikke et studiejob |
 | Statslige arbejdsgivere | Praktikkoordinator til SIMAC | ikke et studiejob |
 | Statslige arbejdsgivere | Specialist i el-systemer til internationale partnerskaber | ikke et studiejob |
 | Statslige arbejdsgivere | Specialist i økonomisk regulering og elmarkeder til internationale partnerskaber | ikke et studiejob |
+| Statslige arbejdsgivere | Teamleder til det internationale team i kontoret for cybersikkerhed i Styrelsen for Samfundssikkerhed | ikke et studiejob |
+| Statslige arbejdsgivere | Vil du arbejde med beredskab og informationssikkerhed i Styrelsen for International Rekruttering og Integration? | ikke et studiejob |
 | Statslige arbejdsgivere | Virksomhedspraktik i en af Skatteforvaltningens styrelser - uopfordret ansøgning | ikke et studiejob |
 | NIRAS | Unsolicited intern applications | ikke et studiejob |
 | Sweco Danmark | Interns for Sweco’s International Department | ikke et studiejob |
@@ -34,6 +34,9 @@ Bruges til at tjekke, om filteret er for strengt.
 | Næstved Kommune | Social- og sundhedsassistenter til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Sygeplejersker til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Værksteds- og praktikvejleder til Næstved Ungdomsskoles heltidsundervisning | ikke et studiejob |
+| IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |
+| IT-Universitetet | PhD student in Software Analysis for Data Science at IT University of Copenhagen | ikke et studiejob |
+| Københavns Professionshøjskole | Studieadministrativ koordinator til Studieservice for Videreuddannelse | ikke et studiejob |
 | Statslige arbejdsgivere | Kvalitetskonsulent til studiejura og kvalitetsarbejde | ikke et studiejob |
 | Statslige arbejdsgivere | Studieadministrativ medarbejder til processer og optag | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
