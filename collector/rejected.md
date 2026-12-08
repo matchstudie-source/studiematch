@@ -31,6 +31,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Sweco Danmark | Interns for Sweco’s International Department | ikke et studiejob |
 | Aarhus Kommune | Praktikforløb: Madvaner, fællesskaber og grøn omstilling i Aarhus | ikke et studiejob |
 | Aarhus Kommune | The International Day Nursery – Aarhus søger to engagerede og eventyrlystne pædagoger | ikke et studiejob |
+| Frederiksberg Kommune | Studie- eller seniorjob i børnehavekøkken | ikke et studiejob |
 | Næstved Kommune | Social- og sundhedsassistenter til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Sygeplejersker til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Værksteds- og praktikvejleder til Næstved Ungdomsskoles heltidsundervisning | ikke et studiejob |
@@ -39,6 +40,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Københavns Professionshøjskole | Studieadministrativ koordinator til Studieservice for Videreuddannelse | ikke et studiejob |
 | Statslige arbejdsgivere | Kvalitetskonsulent til studiejura og kvalitetsarbejde | ikke et studiejob |
 | Statslige arbejdsgivere | Studieadministrativ medarbejder til processer og optag | ikke et studiejob |
+| UCN | Vil du stå i spidsen for UCN`s hidtil største internationale forsknings- og udviklingsprojekt? | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
 | Billund Kommune | Konsulent til international arbejdskraft, netværk og virksomhedssamarbejde | ikke et studiejob |
 | StuderendeOnline.dk | Ung-til-ung underviser til meningsfuldt studiejob (Region Syddanmark, Sjælland eller Hovedstadsområdet) | ikke et studiejob |
