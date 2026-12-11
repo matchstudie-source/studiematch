@@ -14,12 +14,10 @@ Bruges til at tjekke, om filteret er for strengt.
 | Devoteam | Business Development Intern | udlandet: Stockholm |
 | Region Syddanmark | Bliv pædagogisk assistent i regionens interne vikarordning - og få værdifuld erfaring fra socialområdet | ikke et studiejob |
 | Region Syddanmark | Forsker til registerstudie om opportunisk screening for osteoporotiske frakturer ved Rygcenter Syddanmark | ikke et studiejob |
-| Region Syddanmark | Introduktionsstilling, intern medicin, Geriatrisk Afdeling G, Odense | ikke et studiejob |
 | Region Syddanmark | Studentermedhjælper til Bygningsdrift og -service | ikke et studiejob |
 | Region Syddanmark | Studentermedhjælpere til Teknisk Afdeling på Esbjerg og Grindsted Sygehus | ikke et studiejob |
 | Vestas | Lead / Assistant Lead Engineer - Power System Studies | ikke et studiejob |
 | Energinet | Kommunikationskonsulent til intern kommunikation – barselsvikariat | ikke et studiejob |
-| Statslige arbejdsgivere | Engagerede medarbejdere til politikudvikling for landdistrikter og internationale opgaver i By-, Land- og Transportministeriets departement | ikke et studiejob |
 | Statslige arbejdsgivere | Fra tvivl til retning. Bliv studie- og karrierevejleder | ikke et studiejob |
 | Statslige arbejdsgivere | French-speaking Project Controller for international projects (1-year maternity cover) | ikke et studiejob |
 | Statslige arbejdsgivere | Kontorchef som vil sætte retning for Danmarks internationale skattepolitik | ikke et studiejob |
@@ -42,14 +40,11 @@ Bruges til at tjekke, om filteret er for strengt.
 | IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |
 | IT-Universitetet | PhD student in Software Analysis for Data Science at IT University of Copenhagen | ikke et studiejob |
 | Københavns Professionshøjskole | Studieadministrativ koordinator til Studieservice for Videreuddannelse | ikke et studiejob |
-| Statslige arbejdsgivere | Kvalitetskonsulent til studiejura og kvalitetsarbejde | ikke et studiejob |
 | Statslige arbejdsgivere | Studieadministrativ medarbejder til processer og optag | ikke et studiejob |
 | UCN | Vil du stå i spidsen for UCN`s hidtil største internationale forsknings- og udviklingsprojekt? | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
-| Billund Kommune | Konsulent til international arbejdskraft, netværk og virksomhedssamarbejde | ikke et studiejob |
 | StuderendeOnline.dk | Ung-til-ung underviser til meningsfuldt studiejob (Region Syddanmark, Sjælland eller Hovedstadsområdet) | ikke et studiejob |
 | StuderendeOnline.dk | Studentermedhjælpere til Teknisk Afdeling på Esbjerg og Grindsted Sygehus | ikke et studiejob |
-| StuderendeOnline.dk | To studentermedhjælpere til AU Summer University | ikke et studiejob |
 | StuderendeOnline.dk | Rådet for Sikker Trafik søger: ung-til-ung underviser til meningsfuldt studiejob | ikke et studiejob |
 | StuderendeOnline.dk | Teilzeit - Sales Advisor Werkstudent (M/W/D) | ikke et studiejob |
 | StuderendeOnline.dk | Praktikplats hos ECIT! | ikke et studiejob |
