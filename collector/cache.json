@@ -97354,5 +97354,156 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for administration.",
   "openToAll": false
+ },
+ "a1e77dbeaf77c946e7f186065b9e180fa2e3f672": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "engelsk kommunikation",
+   "PowerPoint",
+   "Excel",
+   "sociale medier",
+   "indholdsproduktion"
+  ],
+  "blurb": "Du laver marketingkommunikation for høreapparatmærket Rexton, bl.a. distribution af indhold til produktlanceringer, B2B- og B2C-indhold og produktuddannelsesmateriale. Du står også for community management på sociale medier, laver præsentationer og løser mindre opgaver for brandteamet.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "95ed2a8f32fb86199f81c91e1fae71ebb358b0b9": {
+  "fam": "pmo",
+  "sec": [
+   "operations",
+   "finance"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Power BI",
+   "finansiel rapportering",
+   "projektstyring",
+   "dataanalyse",
+   "budgetkontrol"
+  ],
+  "blurb": "Du hjælper PMO-teamet med projektstatusrapporter, budgetoversigter og Power BI-dashboards for projektporteføljen. Du samarbejder med Finance og Supply Chain om at indsamle data og foreslå forbedringer af rapporteringen.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "økonomi",
+   "ha",
+   "cand.merc",
+   "finansiøkonomi",
+   "supply chain management",
+   "business analytics",
+   "datavidenskab"
+  ],
+  "why": "Jobbet kræver analytisk sans, økonomisk forståelse og projektkoordinering, hvilket matcher økonomiske og erhvervsøkonomiske uddannelser.",
+  "openToAll": false
+ },
+ "888585977270c1f4de50d40978c330d9c361ae85": {
+  "fam": "finance",
+  "sec": [
+   "hr",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "R",
+   "dataanalyse",
+   "statistik",
+   "formidling"
+  ],
+  "blurb": "Du henter, bearbejder og opdaterer data til ledelsen i Midt- og Vestsjællands Politi, bl.a. til aktindsigter og faste dataprodukter. Du bidrager til statistiske analyser, fx af kriminalitetsudviklingen, og skriver resultaterne op i et let forståeligt sprog.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "87c3c079f3439e4f57e1d80547d2a378dcb0a43a": {
+  "fam": "public",
+  "sec": [
+   "operations",
+   "legal"
+  ],
+  "danish": "plus",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "byggesagsbehandling",
+   "QGIS",
+   "dataregistrering",
+   "kvalitetssikring",
+   "lovgivningsforståelse"
+  ],
+  "blurb": "Du hjælper med administrativ behandling af byggesager, herunder færdigmeldinger, udsendelse af høringer og dataregistrering. Du støtter også planlæggerne med lokalplaner og laver kortmateriale i QGIS.",
+  "deadlineAt": "2027-01-04T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "byggeri",
+   "bygning",
+   "anlæg",
+   "konstruktør",
+   "byggeteknologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for byggeri og konstruktion.",
+  "openToAll": false
  }
 }

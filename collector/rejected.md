@@ -30,7 +30,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | HK | Studieorganiser til barselsvikariat | ikke et studiejob |
 | Aarhus Kommune | Praktikforløb: Madvaner, fællesskaber og grøn omstilling i Aarhus | ikke et studiejob |
 | Aalborg Kommune | Social- og sundhedsassistent med fagligt ansvar søges til fast stilling på Studievej 19, Ungdomshøjskolen og Bo- aflastningstilbuddet Violen | ikke et studiejob |
-| Frederiksberg Kommune | Studie- eller seniorjob i børnehavekøkken | ikke et studiejob |
 | Næstved Kommune | Social- og sundhedsassistenter til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Sygeplejersker til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |

@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-12 00:46 UTC
+# Jobindsamling 2026-12-12 23:33 UTC
 
-921 studiejob gemt. AI-kald i denne kørsel: 60, oversættelser: 3.
+927 studiejob gemt. AI-kald i denne kørsel: 4, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@
 | Carelink | evergreen | 1 | 1 |  |
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 11 | 1 |  |
-| Region Syddanmark | hrmanager | 245 | 4 |  |
+| Region Syddanmark | hrmanager | 246 | 4 |  |
 | Novo Nordisk | rmk | 5 | 3 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
@@ -79,12 +79,12 @@
 | 3 Danmark | teamtailor | 22 | 1 |  |
 | ISS | rmk | 1 | 0 |  |
 | HK | hrmanager | 6 | 0 |  |
-| Aarhus Kommune | hrmanager | 216 | 5 |  |
+| Aarhus Kommune | hrmanager | 215 | 5 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
 | Aalborg Kommune | emply | 7 | 6 | 136 opslag på joblisten, 7 ligner studiejob |
-| Frederiksberg Kommune | emply | 4 | 3 | 76 opslag på joblisten, 4 ligner studiejob |
-| Hvidovre Kommune | hrmanager | 33 | 1 |  |
-| Brøndby Kommune | emply | 0 | 0 | 31 opslag på joblisten, 0 ligner studiejob |
+| Frederiksberg Kommune | emply | 0 | 0 | 60 opslag på joblisten, 0 ligner studiejob |
+| Hvidovre Kommune | hrmanager | 31 | 1 |  |
+| Brøndby Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Næstved Kommune | emply | 2 | 0 | 52 opslag på joblisten, 2 ligner studiejob |
 | Holbæk Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Svendborg Kommune | emply | 0 | 0 | 25 opslag på joblisten, 0 ligner studiejob |
@@ -108,11 +108,11 @@
 | Coloplast | rmk | 2 | 1 |  |
 | Everllence | rmk | 4 | 4 |  |
 | Ascendis Pharma | workable | 25 | 1 |  |
-| Ballerup Kommune | emply | 1 | 1 | 48 opslag på joblisten, 1 ligner studiejob |
+| Ballerup Kommune | emply | 1 | 1 | 47 opslag på joblisten, 1 ligner studiejob |
 | Novo Nordisk Fonden | workable | 6 | 0 |  |
 | Albertslund Kommune | emply | 1 | 1 | 26 opslag på joblisten, 1 ligner studiejob |
 | Billund Kommune | hrmanager | 18 | 0 |  |
-| Faxe Kommune | hrmanager | 30 | 0 |  |
+| Faxe Kommune | hrmanager | 32 | 0 |  |
 | Fredericia Kommune | emply | 0 | 0 | 31 opslag på joblisten, 0 ligner studiejob |
 | Frederikshavn Kommune | emply | 1 | 1 | 29 opslag på joblisten, 1 ligner studiejob |
 | Faaborg-Midtfyn Kommune | hrmanager | 28 | 0 |  |
@@ -121,7 +121,7 @@
 | Guldborgsund Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Haderslev Kommune | emply | 0 | 0 | 33 opslag på joblisten, 0 ligner studiejob |
 | Halsnæs Kommune | emply | 0 | 0 | 17 opslag på joblisten, 0 ligner studiejob |
-| Hedensted Kommune | emply | 0 | 0 | 13 opslag på joblisten, 0 ligner studiejob |
+| Hedensted Kommune | emply | 0 | 0 | 12 opslag på joblisten, 0 ligner studiejob |
 | Hjørring Kommune | hrmanager | 0 | 0 |  |
 | Ikast-Brande Kommune | emply | 0 | 0 | 45 opslag på joblisten, 0 ligner studiejob |
 | Lemvig Kommune | emply | 0 | 0 | 15 opslag på joblisten, 0 ligner studiejob |
@@ -129,7 +129,7 @@
 | Morsø Kommune | emply | 0 | 0 | 9 opslag på joblisten, 0 ligner studiejob |
 | Nordfyns Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
 | Nyborg Kommune | emply | 0 | 0 | 17 opslag på joblisten, 0 ligner studiejob |
-| Odder Kommune | hrmanager | 18 | 0 |  |
+| Odder Kommune | hrmanager | 17 | 0 |  |
 | Ringkøbing-Skjern Kommune | emply | 1 | 1 | 49 opslag på joblisten, 1 ligner studiejob |
 | Solrød Kommune | emply | 0 | 0 | 13 opslag på joblisten, 0 ligner studiejob |
 | Stevns Kommune | emply | 0 | 0 | 21 opslag på joblisten, 0 ligner studiejob |
@@ -151,6 +151,6 @@
 | Kammeradvokaten | emply | 1 | 1 | 7 opslag på joblisten, 1 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 6 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 882 | 821 | 952 af 952 opslag hentet, 882 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 887 | 821 | 957 af 957 opslag hentet, 887 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 9 | 0 |  |
 | Carlsbergfondet | teamtailor | 17 | 0 |  |
