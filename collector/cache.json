@@ -97505,5 +97505,252 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for byggeri og konstruktion.",
   "openToAll": false
+ },
+ "23b730d60942f31076781bca40943e3b3395dd36": {
+  "fam": "health",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "prøvetagning",
+   "patientkontakt",
+   "hygiejne"
+  ],
+  "blurb": "Du indgår i et prøvetagningshold og tager prøver fra patienter hos Region Syddanmark i Odense. Opslagets brødtekst mangler, så arbejdsopgaverne er udledt af titlen.",
+  "deadlineAt": "2026-12-13T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "biomedicin",
+   "sygepleje",
+   "sundhedsvidenskab"
+  ],
+  "why": "Prøvetagning og patientkontakt kræver sundhedsfaglig og anatomisk viden, som medicin- og sundhedsstuderende har.",
+  "openToAll": false
+ },
+ "d253a875e260400e72357fa22a600cfcad62de39": {
+  "fam": "health",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Du arbejder som lægevikar i skadestuen på Ortopædkirurgisk Afdeling, OUH, sammen med studenterholdet. Opslaget indeholder ikke en nærmere beskrivelse af arbejdsopgaverne.",
+  "deadlineAt": "2026-12-13T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "cand.med."
+  ],
+  "why": "Jobbet kræver lægefaglig viden og klinisk uddannelse i medicin.",
+  "openToAll": false
+ },
+ "e298b2e6bdcc97f7d9b478280a2d46a2bbc5876f": {
+  "fam": "legal",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Juridisk arbejde i et ministeriums departement på området samfundssikkerhed og beredskab. De konkrete opgaver fremgår ikke af den tilgængelige tekst i opslaget.",
+  "deadlineAt": "2026-12-13T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "statskundskab"
+  ],
+  "why": "Jurastudiet giver de juridiske kompetencer, som arbejdet i et ministerium kræver.",
+  "openToAll": false
+ },
+ "9a055d1a7ca2e1d3140334b13be2974c6a3bad45": {
+  "fam": "marketing",
+  "sec": [
+   "education",
+   "hr"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kommunikation",
+   "rekruttering",
+   "sociale medier"
+  ],
+  "blurb": "Praktikanten arbejder med kommunikation og rekruttering af studerende til skolens uddannelser. Opgaverne er udledt af titlen, da opslagets brødtekst mangler.",
+  "deadlineAt": "2026-12-13T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "medievidenskab",
+   "markedsføring",
+   "teatervidenskab",
+   "dramaturgi",
+   "pædagogik"
+  ],
+  "why": "Jobbet kræver kommunikationsfaglig forståelse og kendskab til scenekunst og undervisning.",
+  "openToAll": false
+ },
+ "9d5484489ead937ce2871ad84925328562627d65": {
+  "fam": "education",
+  "sec": [
+   "social",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Praktikanten støtter arbejdet i et videnscenter, der skal forebygge skolefravær. Opslaget beskriver ikke de konkrete arbejdsopgaver.",
+  "deadlineAt": "2026-12-13T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagogik",
+   "psykologi",
+   "socialt arbejde",
+   "statskundskab"
+  ],
+  "why": "Videnscentret arbejder med skolefravær, som kræver viden om undervisning, trivsel og sociale forhold.",
+  "openToAll": false
+ },
+ "f67a84c90bd181dac421ae70de6bd7ae2d06aaf9": {
+  "fam": "public",
+  "sec": [
+   "finance"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Studiejob i departementet med arbejde om de store velfærdsområder. De konkrete opgaver fremgår ikke af det opslag, der er givet.",
+  "deadlineAt": "2026-12-13T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "statskundskab",
+   "samfundsvidenskab",
+   "jura",
+   "erhvervsøkonomi"
+  ],
+  "why": "Arbejdet handler om offentlig økonomi og velfærdspolitik, som falder inden for samfundsfag, økonomi og jura.",
+  "openToAll": false
+ },
+ "06af5a444e099c96b878421ff65fc02e2a24881d": {
+  "fam": "engineering",
+  "sec": [
+   "customer",
+   "salesops"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Python"
+  ],
+  "blurb": "Few operations jobs let you say that your work keeps the physical world running. Security is not a side topic here, it is our business.",
+  "deadlineAt": null,
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations",
+   "maskin",
+   "mekanik",
+   "produktudvikling"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, teknik og teknologi, produktion og logistik."
+ },
+ "edf19b7a3942f77fc7778a56cb8b3aa529254ed4": {
+  "fam": "operations",
+  "sec": [
+   "software"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "MRP",
+   "Lean værktøjer",
+   "ERP-systemer",
+   "Excel",
+   "VBA"
+  ],
+  "blurb": "Du bliver tilknyttet en produktionsafdeling i Brønshøj og arbejder tæt sammen med planlæggerne. Du følger op på leverandørleverancer, sikrer komponenttilgængelighed, optimerer kanban-flow og arbejder med lagerreduktion og implementering af Standard Work.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for naturvidenskab, teknik og teknologi, produktion og logistik.",
+  "openToAll": false
+ },
+ "73be6145ba9ad1a987fc263f6d07856bc78b400b": {
+  "fam": "marketing",
+  "sec": [
+   "salesops",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "markedsanalyse",
+   "konkurrentanalyse",
+   "engelsk"
+  ],
+  "blurb": "Du hjælper produktmarketingteamet med research, konkurrentanalyse og prisanalyse. Du laver også præsentationer og lanceringsmateriale og forbereder briefinger til analytikere.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, teknik og teknologi.",
+  "openToAll": false
  }
 }
