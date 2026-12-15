@@ -15,6 +15,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Region Syddanmark | Studierelevant sommerferiejob for medicinstuderende på Onkologisk Ambulatorium, Afd. R | ikke et studiejob |
 | Vestas | Lead / Assistant Lead Engineer - Power System Studies | ikke et studiejob |
 | Energinet | Kommunikationskonsulent til intern kommunikation – barselsvikariat | ikke et studiejob |
+| Statslige arbejdsgivere | Datadrevet skattespecialist til national og international selskabsskat i Store Selskaber | ikke et studiejob |
 | Statslige arbejdsgivere | Fra tvivl til retning. Bliv studie- og karrierevejleder | ikke et studiejob |
 | Statslige arbejdsgivere | French-speaking Project Controller for international projects (1-year maternity cover) | ikke et studiejob |
 | Statslige arbejdsgivere | Kontorchef som vil sætte retning for Danmarks internationale skattepolitik | ikke et studiejob |
@@ -36,7 +37,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |
 | IT-Universitetet | PhD student in Software Analysis for Data Science at IT University of Copenhagen | ikke et studiejob |
 | Københavns Professionshøjskole | Studieadministrativ koordinator til Studieservice for Videreuddannelse | ikke et studiejob |
-| Statslige arbejdsgivere | Studieadministrativ medarbejder til processer og optag | ikke et studiejob |
+| Københavns Professionshøjskole | Praktikkoordinator til Institut for Socialrådgiveruddannelse | ikke et studiejob |
 | UCN | Vil du stå i spidsen for UCN`s hidtil største internationale forsknings- og udviklingsprojekt? | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
 | StuderendeOnline.dk | Studentermedhjælpere til Teknisk Afdeling på Esbjerg og Grindsted Sygehus | ikke et studiejob |
