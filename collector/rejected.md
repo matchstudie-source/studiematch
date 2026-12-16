@@ -19,6 +19,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Energinet | Kommunikationskonsulent til intern kommunikation – barselsvikariat | ikke et studiejob |
 | Energinet | Kommunikationskonsulent til intern kommunikation og ledelsesunderstøttelse i Eltransmission | ikke et studiejob |
 | Statslige arbejdsgivere | Datadrevet skattespecialist til national og international selskabsskat i Store Selskaber | ikke et studiejob |
+| Statslige arbejdsgivere | Engageret underviser i international økonomi søges til Frederikssund Handelsgymnasium | ikke et studiejob |
 | Statslige arbejdsgivere | Fra tvivl til retning. Bliv studie- og karrierevejleder | ikke et studiejob |
 | Statslige arbejdsgivere | French-speaking Project Controller for international projects (1-year maternity cover) | ikke et studiejob |
 | Statslige arbejdsgivere | Specialist i el-systemer til internationale partnerskaber | ikke et studiejob |
@@ -40,8 +41,8 @@ Bruges til at tjekke, om filteret er for strengt.
 | IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |
 | IT-Universitetet | PhD student in Software Analysis for Data Science at IT University of Copenhagen | ikke et studiejob |
 | Københavns Professionshøjskole | Studieadministrativ koordinator til Studieservice for Videreuddannelse | ikke et studiejob |
-| Københavns Professionshøjskole | Praktikkoordinator til Institut for Socialrådgiveruddannelse | ikke et studiejob |
 | UCN | Vil du stå i spidsen for UCN`s hidtil største internationale forsknings- og udviklingsprojekt? | ikke et studiejob |
+| Erhvervsakademi København | Studieadministrativ medarbejder til Skema- og Kapacitetsplanlægning på EK (Erhvervsakademi København) | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
 | Mariagerfjord Kommune | Har du overskud i dit arbejds- eller studieliv, så har vi måske jobbet for dig i Hobro Nord Hjemmepleje! | ikke et studiejob |
 | StuderendeOnline.dk | Studentermedhjælpere til Teknisk Afdeling på Esbjerg og Grindsted Sygehus | ikke et studiejob |
