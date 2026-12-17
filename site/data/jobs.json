@@ -812,6 +812,53 @@
   "whyEn": "The job requires programming skills and an understanding of software development, as provided by programmes in computer science and software development."
  },
  {
+  "title": "Administrativ studentermedhjælper til OPEN – hele Region Syddanmarks forskerstøtteenhed",
+  "kind": "studiejob",
+  "co": "Region Syddanmark",
+  "city": "Odense",
+  "region": "fyn",
+  "hMin": 12,
+  "hMax": 15,
+  "danish": "plus",
+  "fam": "operations",
+  "sec": [
+   "marketing",
+   "pmo"
+  ],
+  "famConf": "title",
+  "skills": [
+   "skriftlig kommunikation",
+   "selvstændighed",
+   "struktureret arbejde",
+   "serviceindstilling",
+   "projektkoordinering"
+  ],
+  "industry": "Sundhed og region",
+  "postedAt": "2026-12-17T21:08:10+00:00",
+  "deadlineAt": "2027-01-03T23:59:59+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du varetager løbende administrative driftsopgaver, fx indkøb, pasning af projektpostkasser og opdatering af enhedens LinkedIn, hjemmeside og tavler. Du hjælper også kolleger med ad hoc-opgaver som klargøring af møder, manuskripter og præsentationsmateriale.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=198&ProjectId=238321&DepartmentId=21872&MediaId=5",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "erhvervsøkonomi",
+   "kommunikation",
+   "sundhedsvidenskab",
+   "it",
+   "statskundskab"
+  ],
+  "why": "Opgaverne kræver administrativ forståelse, skriftlig kommunikation og projektkoordinering i en sundhedsvidenskabelig forskningsenhed.",
+  "openToAll": false,
+  "id": "x62499af997be",
+  "live": true,
+  "blurbEn": "You handle ongoing administrative tasks, such as purchasing, managing project mailboxes, and updating the unit's LinkedIn, website, and noticeboards. You also help colleagues with ad hoc tasks like preparing meetings, manuscripts, and presentation materials.",
+  "whyEn": "The role requires administrative understanding, written communication, and project coordination in a health science research unit."
+ },
+ {
   "title": "FynBus søger Content creator og ungeambassadør",
   "kind": "studiejob",
   "co": "Region Syddanmark",
@@ -3198,6 +3245,53 @@
   "whyEn": "The job requires an understanding of political decision-making, public administration, and social science analysis, as provided by social science and legal programmes."
  },
  {
+  "title": "Studentermedhjælper til Sundhedsstyrelsens sekretariat",
+  "kind": "studiejob",
+  "co": "Sundhedsstyrelsen",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "public",
+  "sec": [
+   "health",
+   "research"
+  ],
+  "famConf": "title",
+  "skills": [
+   "faglig research",
+   "informationssøgning",
+   "skriftlig formidling",
+   "planlægning af møder",
+   "samarbejde på tværs"
+  ],
+  "industry": "Offentlig",
+  "postedAt": "2026-12-17T16:18:11+00:00",
+  "deadlineAt": "2027-01-04T23:59:59+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du laver faglig research og informationssøgning og bidrager til notater, oplæg og præsentationer om Sundhedsstyrelsens internationale sundhedssamarbejde. Du hjælper også med at planlægge møder og besøg med nationale og internationale partnere og med løbende administrative opgaver i teamet.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=175898&DepartmentId=19038&MediaId=5",
+  "enrichedBy": "ai",
+  "studies": [
+   "folkesundhedsvidenskab",
+   "statskundskab",
+   "global sundhed",
+   "international udvikling",
+   "samfundsvidenskab",
+   "sundhedsvidenskab"
+  ],
+  "why": "Jobbet kræver samfundsfaglig eller sundhedsfaglig indsigt i internationalt sundhedssamarbejde og statslig forvaltning.",
+  "openToAll": false,
+  "id": "xc5309cfe42ce",
+  "live": true,
+  "blurbEn": "You conduct professional research and information searches and contribute to notes, talks, and presentations on the Danish Health Authority's (Sundhedsstyrelsen) international health cooperation. You also help plan meetings and visits with national and international partners, and handle ongoing administrative tasks in the team.",
+  "whyEn": "The job requires social science or health science insight into international health cooperation and public administration."
+ },
+ {
   "title": "Studentermedhjælper til Trafiksikkerhed og Cykling",
   "kind": "studiejob",
   "co": "Planlægning og Analyse",
@@ -3370,6 +3464,54 @@
   "live": true,
   "blurbEn": "You collect, structure and follow up on environmental and energy data, and help develop green initiatives and small behaviour-change campaigns at SSI Campus. You also make posters and signs and assist with coordination and documentation in daily campus operations.",
   "whyEn": "The job requires subject knowledge in environment, energy and buildings, as well as the ability to work with data, which the mentioned programmes provide."
+ },
+ {
+  "title": "Studentermedhjælpere til myndighedsarbejde, aktindsigter og digitalisering i Slots- og Kulturstyrelsen",
+  "kind": "studiejob",
+  "co": "Slots- og Kulturstyrelsen",
+  "city": "Nykøbing Falster",
+  "region": "ssj",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "public",
+  "sec": [
+   "legal",
+   "operations"
+  ],
+  "famConf": "title",
+  "skills": [
+   "aktindsigt",
+   "sagsbehandling",
+   "journalisering",
+   "digitalisering",
+   "automatisering"
+  ],
+  "industry": "Offentlig",
+  "postedAt": "2026-12-17T16:33:01+00:00",
+  "deadlineAt": "2027-01-06T23:59:59+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du behandler anmodninger om aktindsigt, opretter og journaliserer sager og besvarer henvendelser fra ejere af fredede bygninger, rådgivere og museer. Du hjælper også med at forbedre administrative arbejdsgange gennem digitalisering og automatisering.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=175897&DepartmentId=19817&MediaId=5",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "statskundskab",
+   "samfundsvidenskab",
+   "it",
+   "arkitektur",
+   "arkæologi",
+   "historie"
+  ],
+  "why": "Jobbet kræver interesse for offentlig forvaltning, jura og sagsbehandling samt for digitalisering, hvilket passer til samfundsfaglige, juridiske og it-uddannelser.",
+  "openToAll": false,
+  "id": "x64ccbc2eecf0",
+  "live": true,
+  "blurbEn": "You process requests for access to public records, create and file cases, and respond to inquiries from owners of protected buildings, consultants, and museums. You also help improve administrative workflows through digitalisation and automation.",
+  "whyEn": "The job requires an interest in public administration, law, and case processing, as well as digitalisation, making it a good fit for social science, law, and IT programmes."
  },
  {
   "title": "Studentermedhjælpere til spændende juridiske opgaver i Jura i Uddannelses- og Forskningsstyrelsen",
@@ -3623,6 +3765,98 @@
   "live": true,
   "blurbEn": "You analyze data and business questions to determine where and how AI can be used across the Tryg Group, and you prepare recommendations and PowerPoint materials for management. You also create learning materials and tips on using Microsoft Copilot.",
   "whyEn": "The job requires analytical work, business understanding, and presentations, which fits well with economics, IT, and data-oriented studies."
+ },
+ {
+  "title": "Financial Outsourcing Praktikant 2027",
+  "kind": "praktik",
+  "co": "BDO Danmark",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 37,
+  "hMax": 37,
+  "danish": "plus",
+  "fam": "finance",
+  "sec": [
+   "customer"
+  ],
+  "famConf": "title",
+  "skills": [
+   "regnskab",
+   "debitor- og kreditorstyring",
+   "afstemninger",
+   "lønbehandling",
+   "analytisk tilgang"
+  ],
+  "industry": "Revision og rådgivning",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "Virksomhedens karriereside",
+  "blurb": "Du arbejder med regnskab, debitor- og kreditorstyring, afstemninger og skat for BDO's kunder i et team sammen med erfarne kolleger. Opgaverne kan også omfatte løn og rådgivning.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://bdo.career.emply.com/ad/financial-outsourcing-praktikant-2027/o5ksyr",
+  "enrichedBy": "ai",
+  "studies": [
+   "finansøkonomi",
+   "finansbachelor",
+   "financial controller",
+   "erhvervsøkonomi",
+   "ha",
+   "revision"
+  ],
+  "why": "Opgaverne kræver regnskabs- og finanskendskab, som de nævnte uddannelser giver.",
+  "openToAll": false,
+  "id": "x5e77473a7a23",
+  "live": true,
+  "blurbEn": "You work with accounting, accounts receivable and accounts payable management, reconciliations, and tax for BDO's clients, in a team with experienced colleagues. Tasks may also include payroll and advisory work.",
+  "whyEn": "The tasks require accounting and finance knowledge, which the mentioned degrees provide."
+ },
+ {
+  "title": "Audit & Assurance Praktikant 2027",
+  "kind": "praktik",
+  "co": "BDO Danmark",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 37,
+  "hMax": 37,
+  "danish": "plus",
+  "fam": "finance",
+  "sec": [
+   "customer"
+  ],
+  "famConf": "title",
+  "skills": [
+   "revision",
+   "regnskab",
+   "skat",
+   "analytisk tænkning",
+   "kundedialog"
+  ],
+  "industry": "Revision og rådgivning",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "Virksomhedens karriereside",
+  "blurb": "Du arbejder med revision, regnskab og skat, og dine opgaver udvides efterhånden som du får erfaring. Du er del af et team, der hjælper virksomheder med at forstå deres tal.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://bdo.career.emply.com/ad/audit-assurance-praktikant-2027/gwnh3i",
+  "enrichedBy": "ai",
+  "studies": [
+   "finansøkonomi",
+   "finansbachelor",
+   "financial controller",
+   "erhvervsøkonomi",
+   "cand.merc. revision",
+   "cand.merc. accounting & auditing"
+  ],
+  "why": "Revision, regnskab og skat kræver økonomisk faglighed, som finans- og erhvervsøkonomiske uddannelser giver.",
+  "openToAll": false,
+  "id": "xca1a8d4ee87b",
+  "live": true,
+  "blurbEn": "You work with audit, accounting, and tax, and your tasks expand as you gain experience. You are part of a team that helps companies understand their numbers.",
+  "whyEn": "Audit, accounting, and tax require economic expertise, which finance and business economics degrees provide."
  },
  {
   "title": "2 studentermedhjælpere til Group Finance",
@@ -5005,237 +5239,6 @@
   "whyEn": "Freedom of information and restraining order cases require legal understanding, so the job is directly relevant for law students."
  },
  {
-  "title": "Studenterundervisere til laborantuddannelsen",
-  "kind": "studiejob",
-  "co": "Københavns Professionshøjskole",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "required",
-  "fam": "education",
-  "sec": [
-   "health"
-  ],
-  "famConf": "title",
-  "skills": [
-   "undervisningsplanlægning",
-   "formidling",
-   "Excel",
-   "faglige beregninger",
-   "samarbejde"
-  ],
-  "industry": "Uddannelse og forskning",
-  "postedAt": null,
-  "deadlineAt": "2027-01-13T23:59:00+00:00",
-  "src": "Virksomhedens karriereside",
-  "blurb": "Du planlægger og underviser på 1. semester på laborantuddannelsen, primært korte faglige oplæg og regnetimer for hold på ca. 25 studerende. Du hjælper også med opgaveløsning, beregninger, lommeregner og Excel samt brobygningsaktiviteter.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://kp.career.emply.com/en/ad/studenterundervisere-til-laborantuddannelsen/4m3ki9",
-  "enrichedBy": "ai",
-  "studies": [
-   "laborant",
-   "kemi",
-   "biokemi",
-   "bioanalytiker",
-   "farmaci",
-   "biomedicin"
-  ],
-  "why": "Jobbet kræver faglig viden om laboratoriearbejde, beregninger og Excel, som studerende på laborant-, kemi- og biokemiuddannelser typisk har.",
-  "openToAll": false,
-  "id": "xe4b4f2ec838a",
-  "live": true,
-  "blurbEn": "You plan and teach in the first semester of the laboratory technician programme, mainly short subject lectures and maths classes for groups of about 25 students. You also help with problem solving, calculations, calculators and Excel, as well as outreach activities.",
-  "whyEn": "The job requires subject knowledge of laboratory work, calculations and Excel, which students in laboratory technician, chemistry and biochemistry programmes typically have."
- },
- {
-  "title": "Studenterundervisere til humanfysiologi på fysioterapeutuddannelsen",
-  "kind": "studiejob",
-  "co": "Københavns Professionshøjskole",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 20,
-  "hMax": 25,
-  "danish": "required",
-  "fam": "education",
-  "sec": [
-   "health"
-  ],
-  "famConf": "title",
-  "skills": [
-   "undervisning",
-   "formidling",
-   "humanfysiologi",
-   "planlægning af undervisning",
-   "samarbejde"
-  ],
-  "industry": "Uddannelse og forskning",
-  "postedAt": null,
-  "deadlineAt": "2027-01-28T23:59:00+00:00",
-  "src": "Virksomhedens karriereside",
-  "blurb": "Du planlægger og underviser selvstændigt og sammen med andre i humanfysiologi på de tre første semestre af fysioterapeutuddannelsen. Du har en erfaren mentor og arbejder i et team af studenterundervisere.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://kp.career.emply.com/en/ad/studenterundervisere-til-humanfysiologi-pa-fysioterapeutuddannelsen/ywburx",
-  "enrichedBy": "ai",
-  "studies": [
-   "fysioterapi",
-   "ergoterapi",
-   "idrætsvidenskab",
-   "bevægelsesvidenskab",
-   "biomedicin",
-   "sundhedsvidenskab"
-  ],
-  "why": "Jobbet kræver faglig viden om menneskets fysiologi og bevægeapparat, som uddannelser inden for bevægelse og sundhed giver.",
-  "openToAll": false,
-  "id": "x83f729cf6610",
-  "live": true,
-  "blurbEn": "You plan and teach independently and together with others in human physiology in the first three semesters of the physiotherapy program. You have an experienced mentor and work in a team of student teaching assistants.",
-  "whyEn": "The job requires subject knowledge of human physiology and the musculoskeletal system, which degrees in movement and health provide."
- },
- {
-  "title": "Studentermedhjælpere til kommunikationsafdelingen",
-  "kind": "studiejob",
-  "co": "Københavns Professionshøjskole",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 15,
-  "hMax": 15,
-  "danish": "required",
-  "fam": "marketing",
-  "sec": [
-   "software",
-   "bi"
-  ],
-  "famConf": "title",
-  "skills": [
-   "WordPress",
-   "SEO",
-   "HTML og CSS",
-   "Meta Ads Manager",
-   "indholdsproduktion til sociale"
-  ],
-  "industry": "Uddannelse og forskning",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "Virksomhedens karriereside",
-  "blurb": "Du vedligeholder og udvikler kp.dk og subsites i WordPress, følger op på webstatistik og korrekturlæser web-tekster, eller du idéudvikler, producerer og koordinerer indhold til KP's Instagram og opsætter annoncer i Meta Ads Manager.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://kp.career.emply.com/en/ad/studentermedhjaelpere-til-kommunikationsafdelingen/8eelw7",
-  "enrichedBy": "ai",
-  "studies": [
-   "kommunikation",
-   "journalistik",
-   "medievidenskab",
-   "multimediedesign",
-   "datalogi"
-  ],
-  "why": "Opgaverne kræver kendskab til digital formidling, sociale medier og web, hvilket passer til kommunikations-, medie- og it-uddannelser.",
-  "openToAll": false,
-  "id": "x61f70f6c3b54",
-  "live": true,
-  "blurbEn": "You maintain and develop kp.dk and its subsites in WordPress, follow up on web statistics and proofread web texts. Alternatively, you develop ideas, produce and coordinate content for KP's Instagram and set up ads in Meta Ads Manager.",
-  "whyEn": "The tasks require knowledge of digital communication, social media and the web, which suits communication, media and IT programmes."
- },
- {
-  "title": "Studentermedhjælpere til Frontservice",
-  "kind": "studiejob",
-  "co": "Københavns Professionshøjskole",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 10,
-  "hMax": 10,
-  "danish": "required",
-  "fam": "customer",
-  "sec": [
-   "education",
-   "software"
-  ],
-  "famConf": "title",
-  "skills": [
-   "kundeservice",
-   "kommunikation",
-   "it-support",
-   "sagshåndtering",
-   "samarbejde"
-  ],
-  "industry": "Uddannelse og forskning",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "Virksomhedens karriereside",
-  "blurb": "Du besvarer telefoniske og personlige henvendelser fra studerende og medarbejdere om uddannelser, faciliteter og simple IT-problemer, og hjælper dem videre til den rette support. Du vejleder også i at oprette sager i sagshåndteringssystemet og vedligeholder information fra KP's afdelinger.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://kp.career.emply.com/en/ad/studentermedhjaelpere-til-frontservice/hkdoq3",
-  "enrichedBy": "ai",
-  "studies": [
-   "kommunikation",
-   "it-videnskab",
-   "datalogi",
-   "pædagogik",
-   "bibliotekskundskab"
-  ],
-  "why": "Jobbet kræver god kommunikation og lyst til at lære IT-systemer, og det er åbent for studerende på alle studieretninger.",
-  "openToAll": true,
-  "id": "x883e49c57943",
-  "live": true,
-  "blurbEn": "You answer phone and in-person enquiries from students and staff about programmes, facilities and simple IT issues, and refer them to the right support. You also guide them in creating cases in the case management system and maintain information from KP's departments.",
-  "whyEn": "The job requires good communication skills and a willingness to learn IT systems, and it is open to students from all fields of study."
- },
- {
-  "title": "Studentermedhjælper til forsknings- og udviklingsmiljøet på Institut for Terapeut- og Jordemoderuddannelser",
-  "kind": "studiejob",
-  "co": "Københavns Professionshøjskole",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 15,
-  "hMax": 15,
-  "danish": "plus",
-  "fam": "datasci",
-  "sec": [
-   "research",
-   "health"
-  ],
-  "famConf": "title",
-  "skills": [
-   "R eller Python",
-   "statistiske analyser",
-   "regressionsmodeller",
-   "datarensning",
-   "Excel"
-  ],
-  "industry": "Uddannelse og forskning",
-  "postedAt": null,
-  "deadlineAt": "2027-01-08T23:59:00+00:00",
-  "src": "Virksomhedens karriereside",
-  "blurb": "Du renser og klargør sundhedsdata og laver statistiske analyser, fx lineære regressionsmodeller, samt visualiserer resultaterne i R eller Python. Du samarbejder med forskere og datamanager og hjælper med dataudtræk og visualiseringsopgaver i afdelingen.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://kp.career.emply.com/en/ad/studentermedhjaelper-til-forsknings-og-udviklingsmiljoet-pa-institut-for-terapeut/ysxvv1",
-  "enrichedBy": "ai",
-  "studies": [
-   "statistik",
-   "biostatistik",
-   "matematik",
-   "datalogi",
-   "datavidenskab",
-   "sundhedsvidenskab"
-  ],
-  "why": "Jobbet kræver kvantitative metoder, dataanalyse og programmering, som især studerende på statistik-, data- og matematikuddannelser har.",
-  "openToAll": false,
-  "id": "x1d96d790ec56",
-  "live": true,
-  "blurbEn": "You clean and prepare health data, run statistical analyses such as linear regression models, and visualise the results in R or Python. You collaborate with researchers and the data manager and help with data extraction and visualisation tasks in the department.",
-  "whyEn": "The job requires quantitative methods, data analysis and programming, which students in statistics, data science and mathematics programmes especially have."
- },
- {
   "title": "Studentermedhjælper som content creator til læreruddannelsens Instagram",
   "kind": "studiejob",
   "co": "Professionshøjskolen Absalon",
@@ -5994,6 +5997,53 @@
   "id": "x8f839e9f8473",
   "live": true,
   "blurbEn": "Are you passionate about fashion, styling and visual communication?"
+ },
+ {
+  "title": "Studentermedhjælper til IT Architecture",
+  "kind": "studiejob",
+  "co": "If P&C Insurance Ltd (publ), Branch Denmark",
+  "city": "København, Denmark",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "strategy",
+  "sec": [
+   "software",
+   "pmo"
+  ],
+  "famConf": "text",
+  "skills": [
+   "PowerPoint",
+   "Excel",
+   "analytisk tilgang",
+   "kommunikation på tværs af afde",
+   "dansk og engelsk"
+  ],
+  "industry": "Pension og forsikring",
+  "postedAt": "2026-12-16T00:00:00+00:00",
+  "deadlineAt": "2026-12-25T00:00:00+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du laver præsentationer og analytiske ad hoc-opgaver for IT-arkitekturteamet i Technology Transformation. Du arbejder med transformation roadmaps og bidrager til forståelsen af IT-forandringer.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://if.wd502.myworkdayjobs.com/Careers/job/Kbenhavn/Studentermedhjlper-til-IT-Architecture_JobReqID11901",
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "it",
+   "erhvervsøkonomi",
+   "cand.merc",
+   "informatik",
+   "global business engineering"
+  ],
+  "why": "Jobbet kræver IT-forståelse, analyse og strategisk præsentation, som disse uddannelser dækker.",
+  "openToAll": false,
+  "id": "xb80159232b99",
+  "live": true,
+  "blurbEn": "You create presentations and carry out analytical ad hoc tasks for the IT Architecture team in Technology Transformation. You work with transformation roadmaps and contribute to understanding IT changes.",
+  "whyEn": "The job requires IT understanding, analysis, and strategic presentation skills, which these programmes cover."
  },
  {
   "title": "Uopfordret ansøgning til Aarhus (Alle stillinger)",
@@ -7244,8 +7294,8 @@
   "openToAll": false,
   "id": "xac50875d31ab",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You help the Global Brand Manager and the marketing team coordinate the marketing of 007 First Light and create materials and presentations. You collaborate with internal and external brand stakeholders on campaigns in an international environment."
+  "blurbEn": "You help the Global Brand Manager and the marketing team coordinate the marketing of 007 First Light and create materials and presentations. You collaborate with internal and external brand stakeholders on campaigns in an international environment.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "openToAll": false,
@@ -7870,8 +7920,8 @@
   "openToAll": false,
   "id": "x36362996409a",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science, mathematics and physics.",
-  "blurbEn": "You help with research projects on career paths to top management positions and on career consequences of childbirth and parental leave. You work with register data from Statistics Denmark, estimate econometric models, and create tables and figures for reporting."
+  "blurbEn": "You help with research projects on career paths to top management positions and on career consequences of childbirth and parental leave. You work with register data from Statistics Denmark, estimate econometric models, and create tables and figures for reporting.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science, mathematics and physics."
  },
  {
   "studies": [
@@ -7916,8 +7966,8 @@
   "openToAll": true,
   "id": "xe1e3eadcd64b",
   "live": true,
-  "whyEn": "The employer is looking for students in IT.",
-  "blurbEn": "You take on tasks from colleagues and partners, prioritise them and keep track of who is doing what, and lead a short weekly status meeting. You also keep the campaign calendar, the annual wheel and the collection of approved texts up to date, and help with the internship at your own events."
+  "blurbEn": "You take on tasks from colleagues and partners, prioritise them and keep track of who is doing what, and lead a short weekly status meeting. You also keep the campaign calendar, the annual wheel and the collection of approved texts up to date, and help with the internship at your own events.",
+  "whyEn": "The employer is looking for students in IT."
  },
  {
   "studies": [
@@ -7979,8 +8029,8 @@
   "openToAll": false,
   "id": "x142ea08b82d6",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You set up ActiveCampaign with lists, email sequences and follow-ups, and you create landing pages and texts for the website and LinkedIn. You also call companies, book meetings and send invitations."
+  "blurbEn": "You set up ActiveCampaign with lists, email sequences and follow-ups, and you create landing pages and texts for the website and LinkedIn. You also call companies, book meetings and send invitations.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -8037,8 +8087,128 @@
   "openToAll": false,
   "id": "x53de4d8699c6",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, social science.",
-  "blurbEn": "You write posts for Facebook, newsletters and contributions to annual reports, and you record, edit and develop videos for the website and social media. You also answer emails in the shared inbox and help update ekm.dk and the quality network platform."
+  "blurbEn": "You write posts for Facebook, newsletters and contributions to annual reports, and you record, edit and develop videos for the website and social media. You also answer emails in the shared inbox and help update ekm.dk and the quality network platform.",
+  "whyEn": "The employer is looking for students in language and communication, social science."
+ },
+ {
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, sprog og kommunikation, teknik og teknologi.",
+  "catFam": true,
+  "title": "Marketing intern (Social Media & Artist Relations)",
+  "kind": "praktik",
+  "co": "Torso Electronics ApS",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "no",
+  "fam": "marketing",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "Figma",
+   "sociale medier",
+   "tekstskrivning",
+   "videoredigering",
+   "organisering"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du er med til at planlægge og producere indhold til virksomhedens sociale medier, nyhedsbreve og hjemmeside, herunder opslag, tekster og grafik i Figma. Du researcher musikere, hjælper med kontakt og opfølgning og holder styr på de løbende samarbejder.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3182187/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x25dad30f8980",
+  "live": true,
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication, engineering and technology.",
+  "blurbEn": "You help plan and produce content for the company's social media, newsletters, and website, including posts, texts, and graphics in Figma. You research musicians, assist with outreach and follow-up, and keep track of ongoing collaborations."
+ },
+ {
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab.",
+  "catFam": true,
+  "title": "Studentermedhjælper søges",
+  "kind": "studiejob",
+  "co": "Dansk Vejforening",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 10,
+  "hMax": 12,
+  "danish": "required",
+  "fam": "marketing",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "skriftlig formulering",
+   "SoMe",
+   "artikelskrivning",
+   "referatskrivning",
+   "informationssøgning"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du skriver artikler og debatindlæg og laver indhold til foreningens LinkedIn- og Facebook-profiler samt profilen Vejbyggerne. Du hjælper også med medlemsarrangementer, referatskrivning og research til foreningens politiske arbejde.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3182188/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x420bbed21fc4",
+  "live": true,
+  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences.",
+  "blurbEn": "You write articles and opinion pieces and create content for the association's LinkedIn and Facebook profiles, as well as the Vejbyggerne profile. You also help with member events, minute-taking, and research for the association's political work."
  },
  {
   "studies": [
@@ -8095,8 +8265,8 @@
   "openToAll": false,
   "id": "xcf43f5181a4d",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design.",
-  "blurbEn": "You assist the stylist and photo coordinator by collecting and returning clothing and beauty products, preparing looks and helping at photo shoots. You also create style collages and moodboards and help with recordings for social media and campaigns."
+  "blurbEn": "You assist the stylist and photo coordinator by collecting and returning clothing and beauty products, preparing looks and helping at photo shoots. You also create style collages and moodboards and help with recordings for social media and campaigns.",
+  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design."
  },
  {
   "studies": [
@@ -8208,8 +8378,8 @@
   "openToAll": false,
   "id": "xab3008eeb795",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You update and maintain the library's catalogue, catalogue materials and sort the collection. You also help plan the library's move and develop new ways to present the Grundtvig collection."
+  "blurbEn": "You update and maintain the library's catalogue, catalogue materials and sort the collection. You also help plan the library's move and develop new ways to present the Grundtvig collection.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -8556,8 +8726,8 @@
   "openToAll": false,
   "id": "x1d3afebd959f",
   "live": true,
-  "whyEn": "The employer is looking for students in pedagogy and education, medicine and health.",
-  "blurbEn": "You contact parents, plan and conduct semi-structured interviews about parent groups in FBT for children and young people with eating disorders. You transcribe, anonymise and systematise the interview material, and may take part in coding and analysis."
+  "blurbEn": "You contact parents, plan and conduct semi-structured interviews about parent groups in FBT for children and young people with eating disorders. You transcribe, anonymise and systematise the interview material, and may take part in coding and analysis.",
+  "whyEn": "The employer is looking for students in pedagogy and education, medicine and health."
  },
  {
   "studies": [
@@ -8649,8 +8819,8 @@
   "openToAll": false,
   "id": "x700590a03fb7",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology.",
-  "blurbEn": "You help colleagues at TDC NET get started with digital platforms and write guides and FAQs. You also create simple reports in Excel or Snowflake and run smaller initiatives, such as rolling out a new feature, in collaboration with colleagues across the company."
+  "blurbEn": "You help colleagues at TDC NET get started with digital platforms and write guides and FAQs. You also create simple reports in Excel or Snowflake and run smaller initiatives, such as rolling out a new feature, in collaboration with colleagues across the company.",
+  "whyEn": "The employer is looking for students in engineering and technology."
  },
  {
   "openToAll": false,
@@ -8840,8 +9010,8 @@
   "openToAll": false,
   "id": "xe8124e0aa057",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, organization, and management.",
-  "blurbEn": "You support department teams with planning activities, answering inquiries, and administrative tasks, such as maintaining the office website. You assist the project management team, mainly in Team Industrikapacitet, with reporting, planning travel and meetings, presentation materials, and meeting notes."
+  "blurbEn": "You support department teams with planning activities, answering inquiries, and administrative tasks, such as maintaining the office website. You assist the project management team, mainly in Team Industrikapacitet, with reporting, planning travel and meetings, presentation materials, and meeting notes.",
+  "whyEn": "The employer is looking for students in administration, organization, and management."
  },
  {
   "studies": [
@@ -8909,8 +9079,8 @@
   "openToAll": false,
   "id": "xbcc0d31ef427",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences.",
-  "blurbEn": "You collect, structure, and visualize data, especially in Excel, and follow policy and regulation from the EU and government authorities. You create presentations and decision-making materials, update key figures, and help with newsletters and LinkedIn content."
+  "blurbEn": "You collect, structure, and visualize data, especially in Excel, and follow policy and regulation from the EU and government authorities. You create presentations and decision-making materials, update key figures, and help with newsletters and LinkedIn content.",
+  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences."
  },
  {
   "studies": [
@@ -8956,8 +9126,8 @@
   "openToAll": false,
   "id": "xb1de4be9a1e9",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing.",
-  "blurbEn": "You help with parts of companies' finance functions, such as bookkeeping, controlling, payroll administration, and VAT reporting, and take part in real client projects. You also have client contact and learn how digital solutions can streamline clients' processes."
+  "blurbEn": "You help with parts of companies' finance functions, such as bookkeeping, controlling, payroll administration, and VAT reporting, and take part in real client projects. You also have client contact and learn how digital solutions can streamline clients' processes.",
+  "whyEn": "The employer is looking for students in economics and auditing."
  },
  {
   "studies": [
@@ -9010,8 +9180,8 @@
   "openToAll": false,
   "id": "x87f30a4f42f3",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science.",
-  "blurbEn": "You work with bookkeeping, reconciliation, and VAT settlement, and you plan and carry out tasks for smaller companies and individuals. You also prepare financial statements and join client visits while learning the accounting profession from experienced colleagues."
+  "blurbEn": "You work with bookkeeping, reconciliation, and VAT settlement, and you plan and carry out tasks for smaller companies and individuals. You also prepare financial statements and join client visits while learning the accounting profession from experienced colleagues.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science."
  },
  {
   "studies": [
@@ -9063,8 +9233,8 @@
   "openToAll": false,
   "id": "x4a0c8627f82e",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You handle digital marketing and post weekly updates on Facebook, Instagram, and LinkedIn for the University Library in Fiolstræde. You also help with texts for the website and newsletter, as well as the library's weekly activities."
+  "blurbEn": "You handle digital marketing and post weekly updates on Facebook, Instagram, and LinkedIn for the University Library in Fiolstræde. You also help with texts for the website and newsletter, as well as the library's weekly activities.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -9270,8 +9440,8 @@
   "openToAll": false,
   "id": "xcc18d8d1eeb4",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You develop statistical methods to analyze changes in tissue architecture over time and space in spatial transcriptomics data. You also contribute to an evaluation platform and implement new methods in Python."
+  "blurbEn": "You develop statistical methods to analyze changes in tissue architecture over time and space in spatial transcriptomics data. You also contribute to an evaluation platform and implement new methods in Python.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -9440,8 +9610,8 @@
   "openToAll": false,
   "id": "x7dc2a2363e06",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science.",
-  "blurbEn": "You analyze business cycles and companies' financial statements and draw statistics from internal and external sources. You also help introduce AI and streamline workflows at the Chairman's Secretariat."
+  "blurbEn": "You analyze business cycles and companies' financial statements and draw statistics from internal and external sources. You also help introduce AI and streamline workflows at the Chairman's Secretariat.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science."
  },
  {
   "studies": [
@@ -9487,8 +9657,8 @@
   "openToAll": false,
   "id": "xc10ac3d38282",
   "live": true,
-  "whyEn": "The employer is looking for students in social sciences.",
-  "blurbEn": "You plan and run co-creation workshops and democratic community events at university colleges and help analyze collected empirical data. You also contribute to the project report and an inspiration catalog."
+  "blurbEn": "You plan and run co-creation workshops and democratic community events at university colleges and help analyze collected empirical data. You also contribute to the project report and an inspiration catalog.",
+  "whyEn": "The employer is looking for students in social sciences."
  },
  {
   "studies": [
@@ -9534,8 +9704,8 @@
   "openToAll": false,
   "id": "x3cdba8ff89f9",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You research companies with relevant signals and collect data that sales and marketing can use. You contact potential clients via LinkedIn, email, and phone, book meetings for the sales team, and may carry out analyses."
+  "blurbEn": "You research companies with relevant signals and collect data that sales and marketing can use. You contact potential clients via LinkedIn, email, and phone, book meetings for the sales team, and may carry out analyses.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "studies": [
@@ -9696,8 +9866,8 @@
   "openToAll": false,
   "id": "x30622f0833e4",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, economics and auditing, social science.",
-  "blurbEn": "You prepare budget forecasts and student projections for the Finance Act and analyze the finances and governance conditions of educational institutions. You also help draft replies to the Danish Parliament and prepare political negotiations."
+  "blurbEn": "You prepare budget forecasts and student projections for the Finance Act and analyze the finances and governance conditions of educational institutions. You also help draft replies to the Danish Parliament and prepare political negotiations.",
+  "whyEn": "The employer is looking for students in administration, economics and auditing, social science."
  },
  {
   "studies": [
@@ -9749,8 +9919,8 @@
   "openToAll": false,
   "id": "xe2b592188ccf",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, law, languages, and communication.",
-  "blurbEn": "You answer inquiries from citizens and land surveyors about property registration and property data, and you register and process cases, including those concerning access to documents. You also do simpler GIS tasks."
+  "blurbEn": "You answer inquiries from citizens and land surveyors about property registration and property data, and you register and process cases, including those concerning access to documents. You also do simpler GIS tasks.",
+  "whyEn": "The employer is looking for students in administration, law, languages, and communication."
  },
  {
   "studies": [
@@ -9807,8 +9977,8 @@
   "openToAll": true,
   "id": "x98a24b0a30bb",
   "live": true,
-  "whyEn": "The employer is looking for students in pedagogy and education, medicine and health.",
-  "blurbEn": "You answer phone and in-person inquiries from students and staff about programs, facilities, and practical matters. You help with simple IT issues, guide people in creating cases, and update information from KP's departments."
+  "blurbEn": "You answer phone and in-person inquiries from students and staff about programs, facilities, and practical matters. You help with simple IT issues, guide people in creating cases, and update information from KP's departments.",
+  "whyEn": "The employer is looking for students in pedagogy and education, medicine and health."
  },
  {
   "studies": [
@@ -9856,8 +10026,8 @@
   "openToAll": false,
   "id": "xcdcac2f0eba7",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication.",
-  "blurbEn": "You create presentations and analytical ad hoc tasks for the IT architecture team in the Technology Transformation department in Ballerup. The tasks cover transformation roadmaps, communication platforms, and managing information flows and processes."
+  "blurbEn": "You create presentations and analytical ad hoc tasks for the IT architecture team in the Technology Transformation department in Ballerup. The tasks cover transformation roadmaps, communication platforms, and managing information flows and processes.",
+  "whyEn": "The employer is looking for students in language and communication."
  },
  {
   "openToAll": false,
@@ -9957,8 +10127,8 @@
   "openToAll": false,
   "id": "x6afaabb851ab",
   "live": true,
-  "whyEn": "The employer is looking for students in medicine and health.",
-  "blurbEn": "You answer emergency calls and the municipality's 24-hour home care line and assess whether a staff member needs to be sent to the citizen. You also carry out scheduled virtual visits with care, practical help, and training over screen."
+  "blurbEn": "You answer emergency calls and the municipality's 24-hour home care line and assess whether a staff member needs to be sent to the citizen. You also carry out scheduled virtual visits with care, practical help, and training over screen.",
+  "whyEn": "The employer is looking for students in medicine and health."
  },
  {
   "title": "Marketing Associate (studentermedhjælper) (Danmark)",
@@ -10059,8 +10229,8 @@
   "openToAll": false,
   "id": "x4fcaa904e018",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication, architecture, art and design.",
-  "blurbEn": "You work on website projects, upload and add subtitles to videos on YouTube and Kaltura, and help with social media and customer stories. The job is at the head office in Middelfart and is 10–15 hours per week."
+  "blurbEn": "You work on website projects, upload and add subtitles to videos on YouTube and Kaltura, and help with social media and customer stories. The job is at the head office in Middelfart and is 10–15 hours per week.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication, architecture, art and design."
  },
  {
   "studies": [
@@ -10211,8 +10381,8 @@
   "openToAll": false,
   "id": "x8614dbc053cd",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You help with knowledge sharing for DRC's new global sector for shelter, WASH, and infrastructure, for example by updating databases and intranet pages. You also create presentations and communication materials and help plan meetings and webinars."
+  "blurbEn": "You help with knowledge sharing for DRC's new global sector for shelter, WASH, and infrastructure, for example by updating databases and intranet pages. You also create presentations and communication materials and help plan meetings and webinars.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -10269,8 +10439,8 @@
   "openToAll": false,
   "id": "x0642755fcc87",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, law and social sciences.",
-  "blurbEn": "You help the HR team with recruitment, onboarding, and updating information in HR systems. You also assist with processing freedom of information requests and planning courses and meetings."
+  "blurbEn": "You help the HR team with recruitment, onboarding, and updating information in HR systems. You also assist with processing freedom of information requests and planning courses and meetings.",
+  "whyEn": "The employer is looking for students in administration, law and social sciences."
  },
  {
   "studies": [
@@ -11325,6 +11495,64 @@
   "live": true,
   "blurbEn": "You handle complaints about SU grant decisions from educational institutions and screen applications for approval of foreign qualifications, including filing, drafting decisions, and answering citizen inquiries. In the second position, you assist the secretariat of Nævnet for Videnskabelig Uredelighed (the Danish Committee on Research Misconduct).",
   "whyEn": "The employer is looking for students in administration, law, languages, and communication."
+ },
+ {
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, medicin og sundhed.",
+  "catFam": true,
+  "title": "Studenterundervisere til humanfysiologi på fysioterapeutuddannelsen",
+  "kind": "studiejob",
+  "co": "Københavns Professionshøjskole",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 20,
+  "hMax": 25,
+  "danish": "required",
+  "fam": "education",
+  "sec": [
+   "social",
+   "health"
+  ],
+  "famConf": "title",
+  "skills": [
+   "humanfysiologi",
+   "undervisning",
+   "formidling",
+   "samarbejde",
+   "planlægning af undervisning"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-28T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du planlægger og underviser selvstændigt og sammen med andre i humanfysiologi på de tre første semestre af fysioterapeutuddannelsen. Du får en mentor og arbejder i et team, der udvikler undervisningen.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3180473/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x1316bfdd9137",
+  "live": true,
+  "whyEn": "The employer is looking for students in pedagogy and education, medicine and health.",
+  "blurbEn": "You plan and teach independently and together with others in human physiology during the first three semesters of the physiotherapy programme. You will have a mentor and work in a team that develops the teaching."
  },
  {
   "title": "Få løn for at formidle din faglighed",
@@ -25536,6 +25764,122 @@
   "live": true,
   "blurbEn": "You write and produce content for social media, newsletters and websites, and create graphics and edit videos. You help plan and track digital content and the content plan for 2027.",
   "whyEn": "The employer is looking for students in language and communication, humanities and social sciences."
+ },
+ {
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, medicin og sundhed.",
+  "catFam": true,
+  "title": "Studenterundervisere til laborantuddannelsen",
+  "kind": "studiejob",
+  "co": "Københavns Professionshøjskole",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "required",
+  "fam": "education",
+  "sec": [
+   "social",
+   "health"
+  ],
+  "famConf": "title",
+  "skills": [
+   "formidling",
+   "undervisningsplanlægning",
+   "Excel",
+   "samarbejde",
+   "laboranterfaglighed"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du planlægger og underviser på 1. semester på laborantuddannelsen sammen med andre studenterundervisere, typisk med korte faglige oplæg og regnetimer for hold på ca. 25 studerende. Du hjælper desuden med opgaveløsning, beregninger, lommeregner og Excel samt brobygningsaktiviteter.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3172537/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x725341766346",
+  "live": true,
+  "whyEn": "The employer is looking for students in pedagogy and education, medicine and health.",
+  "blurbEn": "You plan and teach in the first semester of the laboratory technician programme together with other student teachers, typically giving short lectures and maths sessions for classes of about 25 students. You also help with problem solving, calculations, calculators, and Excel, as well as outreach activities."
+ },
+ {
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "matematik",
+   "fysik",
+   "nano",
+   "statistik"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed, matematik og fysik.",
+  "catFam": true,
+  "title": "Studentermedhjælper til forsknings- og udviklingsmiljøet på Institut for Terapeut- og Jordemoderuddannelser",
+  "kind": "studiejob",
+  "co": "Københavns Professionshøjskole",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "plus",
+  "fam": "research",
+  "sec": [
+   "health",
+   "education"
+  ],
+  "famConf": "title",
+  "skills": [
+   "R",
+   "Python",
+   "statistiske analyser",
+   "datarensning",
+   "Excel"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du renser og klargør sundhedsdata og laver statistiske analyser, herunder lineære regressionsmodeller. Du visualiserer og formidler resultaterne i R eller Python og samarbejder med forskere og datamanager.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3172538/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x96ea8fb05a29",
+  "live": true,
+  "blurbEn": "You clean and prepare health data and carry out statistical analyses, including linear regression models. You visualize and communicate results in R or Python and collaborate with researchers and data managers.",
+  "whyEn": "The employer is looking for students in medicine and health, mathematics and physics."
  },
  {
   "openToAll": false,

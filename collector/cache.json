@@ -104112,5 +104112,210 @@
   ],
   "why": "Jobbet kræver god kommunikation, overbevisningsevne og interesse for dyrevelfærd, som især studerende på kommunikation, markedsføring og psykologi har med sig.",
   "openToAll": true
+ },
+ "c37da996251642e19fde12df06477b370aa2cd18": {
+  "fam": "operations",
+  "sec": [
+   "marketing",
+   "pmo"
+  ],
+  "danish": "plus",
+  "hMin": 12,
+  "hMax": 15,
+  "skills": [
+   "skriftlig kommunikation",
+   "selvstændighed",
+   "struktureret arbejde",
+   "serviceindstilling",
+   "projektkoordinering"
+  ],
+  "blurb": "Du varetager løbende administrative driftsopgaver, fx indkøb, pasning af projektpostkasser og opdatering af enhedens LinkedIn, hjemmeside og tavler. Du hjælper også kolleger med ad hoc-opgaver som klargøring af møder, manuskripter og præsentationsmateriale.",
+  "deadlineAt": "2027-01-03T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "erhvervsøkonomi",
+   "kommunikation",
+   "sundhedsvidenskab",
+   "it",
+   "statskundskab"
+  ],
+  "why": "Opgaverne kræver administrativ forståelse, skriftlig kommunikation og projektkoordinering i en sundhedsvidenskabelig forskningsenhed.",
+  "openToAll": false
+ },
+ "585d35bc9b731934352d6f486625da247d8e7cb9": {
+  "fam": "public",
+  "sec": [
+   "health",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "faglig research",
+   "informationssøgning",
+   "skriftlig formidling",
+   "planlægning af møder",
+   "samarbejde på tværs"
+  ],
+  "blurb": "Du laver faglig research og informationssøgning og bidrager til notater, oplæg og præsentationer om Sundhedsstyrelsens internationale sundhedssamarbejde. Du hjælper også med at planlægge møder og besøg med nationale og internationale partnere og med løbende administrative opgaver i teamet.",
+  "deadlineAt": "2027-01-04T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "folkesundhedsvidenskab",
+   "statskundskab",
+   "global sundhed",
+   "international udvikling",
+   "samfundsvidenskab",
+   "sundhedsvidenskab"
+  ],
+  "why": "Jobbet kræver samfundsfaglig eller sundhedsfaglig indsigt i internationalt sundhedssamarbejde og statslig forvaltning.",
+  "openToAll": false
+ },
+ "110b6aa58877d49232ee70b5c22d284aef2ed83c": {
+  "fam": "public",
+  "sec": [
+   "legal",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "aktindsigt",
+   "sagsbehandling",
+   "journalisering",
+   "digitalisering",
+   "automatisering"
+  ],
+  "blurb": "Du behandler anmodninger om aktindsigt, opretter og journaliserer sager og besvarer henvendelser fra ejere af fredede bygninger, rådgivere og museer. Du hjælper også med at forbedre administrative arbejdsgange gennem digitalisering og automatisering.",
+  "deadlineAt": "2027-01-06T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "statskundskab",
+   "samfundsvidenskab",
+   "it",
+   "arkitektur",
+   "arkæologi",
+   "historie"
+  ],
+  "why": "Jobbet kræver interesse for offentlig forvaltning, jura og sagsbehandling samt for digitalisering, hvilket passer til samfundsfaglige, juridiske og it-uddannelser.",
+  "openToAll": false
+ },
+ "0cf6a97418442e6a4bb95aaf20f161349df0fb5f": {
+  "fam": "strategy",
+  "sec": [
+   "software",
+   "pmo"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "PowerPoint",
+   "Excel",
+   "analytisk tilgang",
+   "kommunikation på tværs af afde",
+   "dansk og engelsk"
+  ],
+  "blurb": "Du laver præsentationer og analytiske ad hoc-opgaver for IT-arkitekturteamet i Technology Transformation. Du arbejder med transformation roadmaps og bidrager til forståelsen af IT-forandringer.",
+  "deadlineAt": "2026-12-25T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "it",
+   "erhvervsøkonomi",
+   "cand.merc",
+   "informatik",
+   "global business engineering"
+  ],
+  "why": "Jobbet kræver IT-forståelse, analyse og strategisk præsentation, som disse uddannelser dækker.",
+  "openToAll": false
+ },
+ "b6bed29464a4e37db3c45e4ee933bc848e28224b": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Figma",
+   "sociale medier",
+   "tekstskrivning",
+   "videoredigering",
+   "organisering"
+  ],
+  "blurb": "Du er med til at planlægge og producere indhold til virksomhedens sociale medier, nyhedsbreve og hjemmeside, herunder opslag, tekster og grafik i Figma. Du researcher musikere, hjælper med kontakt og opfølgning og holder styr på de løbende samarbejder.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, sprog og kommunikation, teknik og teknologi.",
+  "openToAll": false
+ },
+ "1bd47fe2457aa920fe181f652c19e410a09f4344": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 12,
+  "skills": [
+   "skriftlig formulering",
+   "SoMe",
+   "artikelskrivning",
+   "referatskrivning",
+   "informationssøgning"
+  ],
+  "blurb": "Du skriver artikler og debatindlæg og laver indhold til foreningens LinkedIn- og Facebook-profiler samt profilen Vejbyggerne. Du hjælper også med medlemsarrangementer, referatskrivning og research til foreningens politiske arbejde.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab.",
+  "openToAll": false
  }
 }

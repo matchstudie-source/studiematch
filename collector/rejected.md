@@ -22,7 +22,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | Statslige arbejdsgivere | Specialist i el-systemer til internationale partnerskaber | ikke et studiejob |
 | Statslige arbejdsgivere | Studenterrådgivningen søger en psykolog eller socialrådgiver med terapeutisk efteruddannelse til Esbjerg | ikke et studiejob |
 | Statslige arbejdsgivere | Teamleder til det internationale team i kontoret for cybersikkerhed i Styrelsen for Samfundssikkerhed | ikke et studiejob |
-| Statslige arbejdsgivere | Vil du arbejde med beredskab og informationssikkerhed i Styrelsen for International Rekruttering og Integration? | ikke et studiejob |
 | Lunar | Legal Counsel, AI Governance & Internal Controls | ikke et studiejob |
 | Lunar | Junior Account Executive - Student Worker | udlandet: Stockholm |
 | NIRAS | Unsolicited intern applications | ikke et studiejob |
@@ -36,8 +35,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | Næstved Kommune | Sygeplejersker til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |
 | IT-Universitetet | PhD student in Software Analysis for Data Science at IT University of Copenhagen | ikke et studiejob |
-| Københavns Professionshøjskole | Studieadministrativ koordinator til Studieservice for Videreuddannelse | ikke et studiejob |
-| Københavns Professionshøjskole | Praktikkoordinator til Institut for Socialrådgiveruddannelse | ikke et studiejob |
 | UCN | Vil du stå i spidsen for UCN`s hidtil største internationale forsknings- og udviklingsprojekt? | ikke et studiejob |
 | Erhvervsakademi København | Studieadministrativ medarbejder til Skema- og Kapacitetsplanlægning på EK (Erhvervsakademi København) | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
