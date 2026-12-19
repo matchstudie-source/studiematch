@@ -1468,6 +1468,55 @@
   "whyEn": "Lightning protection calculations and high-voltage substations require knowledge of electrical power and power systems, taught in electrical and energy engineering programmes."
  },
  {
+  "title": "Studentermedarbejder til bæredygtighed",
+  "kind": "studiejob",
+  "co": "HOFOR",
+  "city": "Hovedkontoret, Ørestads Boulevard 35, 2300 København",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "sustain",
+  "sec": [
+   "supply",
+   "bi"
+  ],
+  "famConf": "title",
+  "skills": [
+   "Excel",
+   "GIS",
+   "datakvalitet",
+   "dataanalyse",
+   "PowerPoint"
+  ],
+  "industry": "Forsyning",
+  "postedAt": "2026-12-18T11:00:20+00:00",
+  "deadlineAt": "2027-01-11T23:59:59+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du opdaterer og kvalitetssikrer leverance- og bæredygtighedsdata i et kontraktstyringssystem og analyserer CSR-forhold hos lande og leverandører. Du laver rapporter, visualiseringer og GIS-analyser til projekter om biomassens klimaaftryk og biodiversitet.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=174&ProjectId=184502&DepartmentId=21882&MediaId=5",
+  "enrichedBy": "ai",
+  "studies": [
+   "miljøvidenskab",
+   "skovbrug",
+   "geografi",
+   "biologi",
+   "miljøteknologi",
+   "energiteknologi",
+   "erhvervsøkonomi",
+   "global business engineering"
+  ],
+  "why": "Jobbet kræver dataarbejde, GIS og viden om bæredygtighed, som passer til naturvidenskab, skovbrug og ingeniørfag.",
+  "openToAll": false,
+  "id": "x01f6ee6428d5",
+  "live": true,
+  "blurbEn": "You update and quality-assure supply and sustainability data in a contract management system and analyse CSR conditions in countries and with suppliers. You produce reports, visualisations and GIS analyses for projects on the climate footprint and biodiversity of biomass.",
+  "whyEn": "The job requires data work, GIS and knowledge of sustainability, fitting natural science, forestry and engineering."
+ },
+ {
   "title": "Studentermedhjælper, QEHS, Randers",
   "kind": "studiejob",
   "co": "Danish Crown",
@@ -8770,8 +8819,8 @@
   "openToAll": false,
   "id": "xa545d563c14f",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science.",
-  "blurbEn": "You learn about home financing, everyday finances, and insurance, and help customers with digital solutions. You build customer relationships and take part in conversations that give customers financial security."
+  "blurbEn": "You learn about home financing, everyday finances, and insurance, and help customers with digital solutions. You build customer relationships and take part in conversations that give customers financial security.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science."
  },
  {
   "openToAll": false,
@@ -8949,8 +8998,8 @@
   "openToAll": false,
   "id": "x1c44a6d98195",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, languages and communication, and humanities.",
-  "blurbEn": "You set up and edit news and texts on the institute's employee portal and in the internal newsletter in Campaign Monitor. You translate website texts from Danish to English and help with administrative tasks in the research area."
+  "blurbEn": "You set up and edit news and texts on the institute's employee portal and in the internal newsletter in Campaign Monitor. You translate website texts from Danish to English and help with administrative tasks in the research area.",
+  "whyEn": "The employer is looking for students in administration, languages and communication, and humanities."
  },
  {
   "openToAll": false,
@@ -9050,8 +9099,8 @@
   "openToAll": false,
   "id": "x709b4ac9e47b",
   "live": true,
-  "whyEn": "The employer is looking for students in pedagogy and teaching, and natural science.",
-  "blurbEn": "You run workshops for pupils from preschool to upper secondary school and lead guided tours, star shows, and planetarium shows for visitors. You host guests and help them explore and ask questions."
+  "blurbEn": "You run workshops for pupils from preschool to upper secondary school and lead guided tours, star shows, and planetarium shows for visitors. You host guests and help them explore and ask questions.",
+  "whyEn": "The employer is looking for students in pedagogy and teaching, and natural science."
  },
  {
   "studies": [
@@ -9118,8 +9167,8 @@
   "openToAll": false,
   "id": "x09b16af0a70c",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, economics and auditing, languages and communication.",
-  "blurbEn": "You coordinate meetings, events, and onboarding, follow up on administrative tasks, and prepare internal news and presentations for management at Daily Banking. The work is about keeping track of tasks, documentation, and processes in daily operations."
+  "blurbEn": "You coordinate meetings, events, and onboarding, follow up on administrative tasks, and prepare internal news and presentations for management at Daily Banking. The work is about keeping track of tasks, documentation, and processes in daily operations.",
+  "whyEn": "The employer is looking for students in administration, economics and auditing, languages and communication."
  },
  {
   "studies": [
@@ -9160,8 +9209,8 @@
   "openToAll": false,
   "id": "x1053b7639f94",
   "live": true,
-  "whyEn": "The employer is looking for students in administration.",
-  "blurbEn": "You coordinate planning, communication, and practical tasks in the Cartridge-based Delivery Solutions department, including preparing presentations, workshops, and meetings. You follow up on agreed actions and deadlines and may help improve simple processes and tools."
+  "blurbEn": "You coordinate planning, communication, and practical tasks in the Cartridge-based Delivery Solutions department, including preparing presentations, workshops, and meetings. You follow up on agreed actions and deadlines and may help improve simple processes and tools.",
+  "whyEn": "The employer is looking for students in administration."
  },
  {
   "studies": [
@@ -9222,8 +9271,8 @@
   "openToAll": false,
   "id": "x6131417da6b2",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication, production and logistics.",
-  "blurbEn": "You create, edit, and publish news, employee stories, and company updates for Nilfisk's intranet. You also help with internal campaigns, employee engagement, and drafts of management communication."
+  "blurbEn": "You create, edit, and publish news, employee stories, and company updates for Nilfisk's intranet. You also help with internal campaigns, employee engagement, and drafts of management communication.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication, production and logistics."
  },
  {
   "studies": [
@@ -9274,8 +9323,8 @@
   "openToAll": false,
   "id": "x8462e16361cd",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, languages and communication.",
-  "blurbEn": "You call candidates to hear about their experience and wishes, review applications, and conduct interviews. You also help companies find employees and may create content for social media."
+  "blurbEn": "You call candidates to hear about their experience and wishes, review applications, and conduct interviews. You also help companies find employees and may create content for social media.",
+  "whyEn": "The employer is looking for students in administration, languages and communication."
  },
  {
   "openToAll": false,
@@ -9547,8 +9596,8 @@
   "openToAll": false,
   "id": "xe2e3983dd99d",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You help develop content for campaigns, websites, and newsletters, and with planning and running webinars, trade fairs, and events. You take part in projects from planning to evaluation."
+  "blurbEn": "You help develop content for campaigns, websites, and newsletters, and with planning and running webinars, trade fairs, and events. You take part in projects from planning to evaluation.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -9591,8 +9640,8 @@
   "openToAll": false,
   "id": "xc226b40dfb9e",
   "live": true,
-  "whyEn": "The employer is looking for students in law.",
-  "blurbEn": "You review and assess data processing agreements and regularly follow up with data processors. You help with GDPR documentation, risk assessments, and impact assessments in a small legal team."
+  "blurbEn": "You review and assess data processing agreements and regularly follow up with data processors. You help with GDPR documentation, risk assessments, and impact assessments in a small legal team.",
+  "whyEn": "The employer is looking for students in law."
  },
  {
   "studies": [
@@ -9800,8 +9849,8 @@
   "openToAll": false,
   "id": "x383deaaa47ff",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You plan, host and evaluate webinars, member meetings, conferences and courses for DM's members. You also help with communications, member services and smaller analyses and presentations."
+  "blurbEn": "You plan, host and evaluate webinars, member meetings, conferences and courses for DM's members. You also help with communications, member services and smaller analyses and presentations.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -10034,8 +10083,8 @@
   "openToAll": false,
   "id": "xb16fc3268650",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences.",
-  "blurbEn": "You create content for social media, write op-eds for the media and organise climate events. You also research relevant legislation and support DI's Head of Climate with communications tasks."
+  "blurbEn": "You create content for social media, write op-eds for the media and organise climate events. You also research relevant legislation and support DI's Head of Climate with communications tasks.",
+  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences."
  },
  {
   "studies": [
@@ -10090,8 +10139,8 @@
   "openToAll": false,
   "id": "x5a812d45c15b",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, law and social sciences.",
-  "blurbEn": "You prepare legal background memos, find and systematise case law and other legal material, and assist with case handling in specific decision cases. You work across the department's five offices and gain insight into the political decision-making process."
+  "blurbEn": "You prepare legal background memos, find and systematise case law and other legal material, and assist with case handling in specific decision cases. You work across the department's five offices and gain insight into the political decision-making process.",
+  "whyEn": "The employer is looking for students in administration, law and social sciences."
  },
  {
   "studies": [
@@ -10148,8 +10197,8 @@
   "openToAll": false,
   "id": "x324f0482b73f",
   "live": true,
-  "whyEn": "The employer is looking for students in law, languages and communication, and social sciences.",
-  "blurbEn": "You assist the centre's researchers with administrative tasks for articles, lectures and publications, and you search for information in Danish and English. You update news on the website, liaise with academics and institutions, and help with the centre's events."
+  "blurbEn": "You assist the centre's researchers with administrative tasks for articles, lectures and publications, and you search for information in Danish and English. You update news on the website, liaise with academics and institutions, and help with the centre's events.",
+  "whyEn": "The employer is looking for students in law, languages and communication, and social sciences."
  },
  {
   "studies": [
@@ -10215,8 +10264,8 @@
   "openToAll": false,
   "id": "x0779ad9aab78",
   "live": true,
-  "whyEn": "The employer is looking for students in natural science, medicine and health, food and veterinary science.",
-  "blurbEn": "You look after and care for laboratory animals such as miniature pigs, dogs, mice, rats and rabbits, and carry out clinical observations of their welfare. You dose, collect samples and record data for preclinical research."
+  "blurbEn": "You look after and care for laboratory animals such as miniature pigs, dogs, mice, rats and rabbits, and carry out clinical observations of their welfare. You dose, collect samples and record data for preclinical research.",
+  "whyEn": "The employer is looking for students in natural science, medicine and health, food and veterinary science."
  },
  {
   "catFam": true,
@@ -10319,8 +10368,8 @@
   "openToAll": false,
   "id": "x4bfaf0f7d4a1",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design.",
-  "blurbEn": "You prepare podcast studios with cameras, lighting, microphones and backdrops, and assist during recordings. You edit and subtitle videos for social media and handle video and audio files."
+  "blurbEn": "You prepare podcast studios with cameras, lighting, microphones and backdrops, and assist during recordings. You edit and subtitle videos for social media and handle video and audio files.",
+  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design."
  },
  {
   "openToAll": false,
@@ -10478,8 +10527,8 @@
   "openToAll": false,
   "id": "xcc7359bddf2e",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, engineering and technology, climate, environment and energy.",
-  "blurbEn": "You write and quality-check project references for sales and marketing materials and help with bids, pre-qualifications and updating presentations. You also handle ad hoc tasks in the CRM system."
+  "blurbEn": "You write and quality-check project references for sales and marketing materials and help with bids, pre-qualifications and updating presentations. You also handle ad hoc tasks in the CRM system.",
+  "whyEn": "The employer is looking for students in marketing and business, engineering and technology, climate, environment and energy."
  },
  {
   "catFam": true,
@@ -10586,8 +10635,8 @@
   "openToAll": false,
   "id": "xfd314a7774c2",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You update and quality-assure delivery and sustainability data in a contract management system, and analyse data on CSR conditions in countries and with suppliers. You produce reports, visualisations and GIS analyses for projects on the climate footprint and biodiversity of biomass."
+  "blurbEn": "You update and quality-assure delivery and sustainability data in a contract management system, and analyse data on CSR conditions in countries and with suppliers. You produce reports, visualisations and GIS analyses for projects on the climate footprint and biodiversity of biomass.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -10639,8 +10688,8 @@
   "openToAll": false,
   "id": "x26bd4d5d9ef8",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You identify and handle duplicates in the CRM system, maintain and quality-assure master data, and anonymise or delete data according to applicable rules. You also help with data extraction, import and export, and testing of data and processes."
+  "blurbEn": "You identify and handle duplicates in the CRM system, maintain and quality-assure master data, and anonymise or delete data according to applicable rules. You also help with data extraction, import and export, and testing of data and processes.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -10692,8 +10741,8 @@
   "openToAll": false,
   "id": "x4e5615f2af6b",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, languages and communication.",
-  "blurbEn": "You market courses to volunteers on the volunteer portal and write posts and articles. You help develop teaching materials, administer courses and write minutes, and you help plan a larger course for volunteer leaders."
+  "blurbEn": "You market courses to volunteers on the volunteer portal and write posts and articles. You help develop teaching materials, administer courses and write minutes, and you help plan a larger course for volunteer leaders.",
+  "whyEn": "The employer is looking for students in administration, languages and communication."
  },
  {
   "studies": [
@@ -10756,8 +10805,8 @@
   "openToAll": false,
   "id": "x882423e9ed62",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, IT, medicine and health.",
-  "blurbEn": "You work with referral, booking and summoning of patients according to guidelines and patient rights, and you quality-assure data and DRG coding. You may also take part in developing patient registration, booking schedules and RPA robot solutions."
+  "blurbEn": "You work with referral, booking and summoning of patients according to guidelines and patient rights, and you quality-assure data and DRG coding. You may also take part in developing patient registration, booking schedules and RPA robot solutions.",
+  "whyEn": "The employer is looking for students in administration, IT, medicine and health."
  },
  {
   "studies": [
@@ -10829,8 +10878,8 @@
   "openToAll": false,
   "id": "x020577a7c630",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, languages and communication, and medicine and health.",
-  "blurbEn": "You prepare presentations, notes and decision papers for the director of social services and the management team, and you research and analyse data for decision-making. You also handle enquiries from politicians, citizens and journalists, and content for social media and the intranet."
+  "blurbEn": "You prepare presentations, notes and decision papers for the director of social services and the management team, and you research and analyse data for decision-making. You also handle enquiries from politicians, citizens and journalists, and content for social media and the intranet.",
+  "whyEn": "The employer is looking for students in administration, languages and communication, and medicine and health."
  },
  {
   "studies": [
@@ -10884,8 +10933,8 @@
   "openToAll": false,
   "id": "x47fd42c78ce6",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, law and social sciences.",
-  "blurbEn": "You work on legal cases concerning the purchase and sale of real estate, boundaries, tenancy law, compensation and access to records for the Danish Nature Agency's local units. You receive professional guidance from experienced lawyers and help turn legal assessments into concrete solutions in the work on new nature."
+  "blurbEn": "You work on legal cases concerning the purchase and sale of real estate, boundaries, tenancy law, compensation and access to records for the Danish Nature Agency's local units. You receive professional guidance from experienced lawyers and help turn legal assessments into concrete solutions in the work on new nature.",
+  "whyEn": "The employer is looking for students in administration, law and social sciences."
  },
  {
   "studies": [
@@ -10931,8 +10980,8 @@
   "openToAll": true,
   "id": "x7e954c8d8d9d",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication.",
-  "blurbEn": "You close Roskilde Library in the evening, including closing windows and doors, clearing users out and setting the alarm. You also handle returned materials and reservations in the sorting room and operate the sorting system on Sunday shifts."
+  "blurbEn": "You close Roskilde Library in the evening, including closing windows and doors, clearing users out and setting the alarm. You also handle returned materials and reservations in the sorting room and operate the sorting system on Sunday shifts.",
+  "whyEn": "The employer is looking for students in language and communication."
  },
  {
   "openToAll": false,
@@ -11081,8 +11130,8 @@
   "openToAll": false,
   "id": "xfdecaffcb97c",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You help with daily knowledge management, keeping practices, templates and documentation up to date in Cortex. You also take part in developing and testing AI-based solutions and automating manual workflows."
+  "blurbEn": "You help with daily knowledge management, keeping practices, templates and documentation up to date in Cortex. You also take part in developing and testing AI-based solutions and automating manual workflows.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -11134,8 +11183,8 @@
   "openToAll": false,
   "id": "xd5a510373ffe",
   "live": true,
-  "whyEn": "The employer is looking for students in administration and social science.",
-  "blurbEn": "You handle cases on reduced sickness benefits, calculate and pay out sickness benefits, and register in the municipality's case systems. You answer citizen inquiries and help implement new workflows in the employment reform."
+  "blurbEn": "You handle cases on reduced sickness benefits, calculate and pay out sickness benefits, and register in the municipality's case systems. You answer citizen inquiries and help implement new workflows in the employment reform.",
+  "whyEn": "The employer is looking for students in administration and social science."
  },
  {
   "studies": [
@@ -11182,8 +11231,8 @@
   "openToAll": false,
   "id": "x57cfad434aa6",
   "live": true,
-  "whyEn": "The employer is looking for students in IT.",
-  "blurbEn": "You map master data, data flows, systems and data ownership, and document data definitions and business rules. You prepare workshops, document requirements and decisions, and contribute to roles and responsibilities for data in a transformation project."
+  "blurbEn": "You map master data, data flows, systems and data ownership, and document data definitions and business rules. You prepare workshops, document requirements and decisions, and contribute to roles and responsibilities for data in a transformation project.",
+  "whyEn": "The employer is looking for students in IT."
  },
  {
   "catFam": true,
@@ -11336,8 +11385,8 @@
   "openToAll": false,
   "id": "x66e085fc69de",
   "live": true,
-  "whyEn": "The employer is looking for students in medicine and health, engineering and technology, and chemistry and biotech.",
-  "blurbEn": "You handle training coordination and other daily tasks in the QC department, and assist technicians and researchers. The work consists of concrete support tasks in a biopharmaceutical company."
+  "blurbEn": "You handle training coordination and other daily tasks in the QC department, and assist technicians and researchers. The work consists of concrete support tasks in a biopharmaceutical company.",
+  "whyEn": "The employer is looking for students in medicine and health, engineering and technology, and chemistry and biotech."
  },
  {
   "studies": [
@@ -11455,8 +11504,8 @@
   "openToAll": false,
   "id": "xd7f9e49cd185",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, IT, and engineering and technology.",
-  "blurbEn": "You create and update Veeva user accounts and answer support requests from colleagues in R&D and Quality. Later you help with simple configuration changes and routine data transfers from SAP to Veeva."
+  "blurbEn": "You create and update Veeva user accounts and answer support requests from colleagues in R&D and Quality. Later you help with simple configuration changes and routine data transfers from SAP to Veeva.",
+  "whyEn": "The employer is looking for students in marketing and business, IT, and engineering and technology."
  },
  {
   "studies": [
@@ -11522,8 +11571,8 @@
   "openToAll": false,
   "id": "x127ee505cf78",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, IT, engineering, and technology.",
-  "blurbEn": "You monitor and quality-assure market, counterparty and liquidity risks in the Nykredit Group and help with reporting to the executive board and board of directors. You investigate data errors and analyse risk developments."
+  "blurbEn": "You monitor and quality-assure market, counterparty and liquidity risks in the Nykredit Group and help with reporting to the executive board and board of directors. You investigate data errors and analyse risk developments.",
+  "whyEn": "The employer is looking for students in economics and auditing, IT, engineering, and technology."
  },
  {
   "openToAll": false,
@@ -11675,8 +11724,8 @@
   "openToAll": false,
   "id": "xa16561736abc",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication.",
-  "blurbEn": "You publish and maintain content on Krifa's website in Umbraco and set up campaigns on Meta and other social media. You track results in Google Analytics and Meta Ads Manager and suggest improvements."
+  "blurbEn": "You publish and maintain content on Krifa's website in Umbraco and set up campaigns on Meta and other social media. You track results in Google Analytics and Meta Ads Manager and suggest improvements.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication."
  },
  {
   "studies": [
@@ -11731,8 +11780,8 @@
   "openToAll": false,
   "id": "x077b0c9bf57b",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, medicine, and health.",
-  "blurbEn": "You enter and register data in a research database, coordinate project activities and prepare project materials. Some tasks may also include data collection and questionnaires in citizens' homes together with a healthcare professional."
+  "blurbEn": "You enter and register data in a research database, coordinate project activities and prepare project materials. Some tasks may also include data collection and questionnaires in citizens' homes together with a healthcare professional.",
+  "whyEn": "The employer is looking for students in administration, medicine, and health."
  },
  {
   "studies": [
@@ -11783,8 +11832,8 @@
   "openToAll": false,
   "id": "x995cc448b394",
   "live": true,
-  "whyEn": "The employer is looking for students in administration and social science.",
-  "blurbEn": "You keep track of data in case systems, ensure data quality, and produce management information and analyses on the specialist area in BUF. You also help with registrations and administrative work."
+  "blurbEn": "You keep track of data in case systems, ensure data quality, and produce management information and analyses on the specialist area in BUF. You also help with registrations and administrative work.",
+  "whyEn": "The employer is looking for students in administration and social science."
  },
  {
   "studies": [
@@ -11850,8 +11899,8 @@
   "openToAll": false,
   "id": "xbbe26cee1a38",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, languages and communication, and humanities.",
-  "blurbEn": "You produce content for the Senior Council's Facebook page, website and e-newsletter, and monitor the press and the council's agendas. You also handle proactive press efforts and prepare the annual New Year's greeting in e-Boks."
+  "blurbEn": "You produce content for the Senior Council's Facebook page, website and e-newsletter, and monitor the press and the council's agendas. You also handle proactive press efforts and prepare the annual New Year's greeting in e-Boks.",
+  "whyEn": "The employer is looking for students in administration, languages and communication, and humanities."
  },
  {
   "studies": [
@@ -11903,8 +11952,8 @@
   "openToAll": false,
   "id": "xb0e08278452e",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You run lending duty shifts and host visitors in the children's and adults' departments at Valby and Vigerslev Libraries. You also help run local events and promote literature to children and adults."
+  "blurbEn": "You run lending duty shifts and host visitors in the children's and adults' departments at Valby and Vigerslev Libraries. You also help run local events and promote literature to children and adults.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -11966,8 +12015,8 @@
   "openToAll": false,
   "id": "x9fa94f49d578",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences.",
-  "blurbEn": "You manage statistics, broken links and SEO in Siteimprove and ensure web accessibility for both pages and files. You update the municipality's websites in Drupal and help local editors with web support."
+  "blurbEn": "You manage statistics, broken links and SEO in Siteimprove and ensure web accessibility for both pages and files. You update the municipality's websites in Drupal and help local editors with web support.",
+  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences."
  },
  {
   "studies": [
@@ -12021,8 +12070,8 @@
   "openToAll": false,
   "id": "x6140a0e11661",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication.",
-  "blurbEn": "You write texts, stories and campaigns for the bank's various brands and channels, from consumer marketing to B2B communication. The work takes place in the bank's internal creative team in Helsingborg."
+  "blurbEn": "You write texts, stories and campaigns for the bank's various brands and channels, from consumer marketing to B2B communication. The work takes place in the bank's internal creative team in Helsingborg.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication."
  },
  {
   "studies": [
@@ -12073,8 +12122,8 @@
   "openToAll": false,
   "id": "xa0a7b69e7026",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, architecture, art and design.",
-  "blurbEn": "You create graphic design for campaigns, digital designs and creative projects in Resurs' internal creative team. The work takes place together with the marketing team in Helsingborg."
+  "blurbEn": "You create graphic design for campaigns, digital designs and creative projects in Resurs' internal creative team. The work takes place together with the marketing team in Helsingborg.",
+  "whyEn": "The employer is looking for students in marketing and business, architecture, art and design."
  },
  {
   "studies": [
@@ -12129,8 +12178,8 @@
   "openToAll": false,
   "id": "xee599ddb9382",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, law and social sciences.",
-  "blurbEn": "You work with legal case handling and research, including on leave of absence, parole, and access to records, and help with case notes and updating guidelines. The position is based in one of three offices at the Danish Prison and Probation Service."
+  "blurbEn": "You work with legal case handling and research, including on leave of absence, parole, and access to records, and help with case notes and updating guidelines. The position is based in one of three offices at the Danish Prison and Probation Service.",
+  "whyEn": "The employer is looking for students in administration, law and social sciences."
  },
  {
   "studies": [
@@ -12190,8 +12239,8 @@
   "openToAll": false,
   "id": "x273f24c494fe",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, marketing and business, social science.",
-  "blurbEn": "You support strategic projects in service and XaaS, such as market and competitor analyses, screening of potential partners and acquisition targets, business cases, and financial analyses. You also help with project coordination and presentations for management."
+  "blurbEn": "You support strategic projects in service and XaaS, such as market and competitor analyses, screening of potential partners and acquisition targets, business cases, and financial analyses. You also help with project coordination and presentations for management.",
+  "whyEn": "The employer is looking for students in economics and auditing, marketing and business, social science."
  },
  {
   "studies": [
@@ -12288,8 +12337,8 @@
   "openToAll": true,
   "id": "x284b5db8fff9",
   "live": true,
-  "whyEn": "The employer is looking for students in administration and HR.",
-  "blurbEn": "You manage email addresses, system access, registration of holidays and sick leave, and filing of cases and contracts. You also maintain the ITS intranet and follow up on deadlines and management information."
+  "blurbEn": "You manage email addresses, system access, registration of holidays and sick leave, and filing of cases and contracts. You also maintain the ITS intranet and follow up on deadlines and management information.",
+  "whyEn": "The employer is looking for students in administration and HR."
  },
  {
   "studies": [
@@ -12333,8 +12382,8 @@
   "openToAll": false,
   "id": "x02fa6ad4c9cf",
   "live": true,
-  "whyEn": "The employer is looking for students in administration.",
-  "blurbEn": "You guide current and prospective students about the structure, exams, admission requirements, and complaint and leave options of the Social Worker programme. You also take part in study board meetings and events such as Open House and study start, and you hold individual guidance sessions once or twice a week."
+  "blurbEn": "You guide current and prospective students about the structure, exams, admission requirements, and complaint and leave options of the Social Worker programme. You also take part in study board meetings and events such as Open House and study start, and you hold individual guidance sessions once or twice a week.",
+  "whyEn": "The employer is looking for students in administration."
  },
  {
   "studies": [
@@ -12391,8 +12440,8 @@
   "openToAll": false,
   "id": "x75128e5380db",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You help students with assignments in computer science courses on campus in Aalborg or Copenhagen, typically in or near the building where teaching takes place. You can also contribute to the study café."
+  "blurbEn": "You help students with assignments in computer science courses on campus in Aalborg or Copenhagen, typically in or near the building where teaching takes place. You can also contribute to the study café.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -12503,8 +12552,8 @@
   "openToAll": false,
   "id": "x759d565141f7",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design.",
-  "blurbEn": "You create graphics, presentations, reports, and visual content for the website, newsletters, and social media. You photograph and edit images and help plan meetings and events."
+  "blurbEn": "You create graphics, presentations, reports, and visual content for the website, newsletters, and social media. You photograph and edit images and help plan meetings and events.",
+  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design."
  },
  {
   "studies": [
@@ -12554,8 +12603,8 @@
   "openToAll": false,
   "id": "x0bdc38fa650e",
   "live": true,
-  "whyEn": "The employer is looking for students in administration and IT.",
-  "blurbEn": "You support the section head and case officers with planning activities, visits, and meetings, and you write minutes and notes. You answer inquiries from internal and external partners and keep the office SharePoint up to date."
+  "blurbEn": "You support the section head and case officers with planning activities, visits, and meetings, and you write minutes and notes. You answer inquiries from internal and external partners and keep the office SharePoint up to date.",
+  "whyEn": "The employer is looking for students in administration and IT."
  },
  {
   "studies": [

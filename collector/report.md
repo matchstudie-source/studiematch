@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-19 13:33 UTC
+# Jobindsamling 2026-12-19 20:31 UTC
 
-976 studiejob gemt. AI-kald i denne kørsel: 83, oversættelser: 4.
+977 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 | Lufthavnsvikar | teamtailor | 1 | 0 |  |
 | AutoProff | greenhouse | 13 | 1 |  |
 | Worksome | greenhouse | 0 | 0 | fejl: ConnectionError |
-| Veo | lever | 26 | 2 |  |
+| Veo | lever | 27 | 2 |  |
 | SEB | lever | 113 | 0 |  |
 | Devoteam | smartrecruiters | 100 | 1 |  |
 | Københavns Universitet | careerpage | 0 | 0 |  |
@@ -33,7 +33,7 @@
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 11 | 1 |  |
 | Region Syddanmark | hrmanager | 262 | 6 |  |
-| Novo Nordisk | rmk | 16 | 2 |  |
+| Novo Nordisk | rmk | 16 | 1 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
 | Demant | rmk | 12 | 4 |  |
@@ -44,7 +44,7 @@
 | Energinet | hrmanager | 49 | 1 |  |
 | Norlys | sitemap | 0 | 0 |  |
 | Andel | hrmanager | 17 | 0 |  |
-| HOFOR | hrmanager | 0 | 0 | fejl: HTTPError |
+| HOFOR | hrmanager | 13 | 1 |  |
 | Carlsberg | rmk | 1 | 0 |  |
 | Danish Crown | rmk | 2 | 1 |  |
 | Royal Unibrew | sitemap | 0 | 0 |  |
@@ -151,6 +151,6 @@
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 937 | 877 | 1008 af 1008 opslag hentet, 937 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 937 | 867 | 1008 af 1008 opslag hentet, 937 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 17 | 0 |  |
