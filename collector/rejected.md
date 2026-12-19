@@ -7,8 +7,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | SEB | Head of Internal Audit / SEB New York | udlandet: New York |
 | SEB | Product Manager within Internal Cash Management API Products / SEB, Stockholm | udlandet: Stockholm |
 | SEB | Serviceinriktade Studenter till vår Telefonbank / SEB Göteborg | udlandet: Göteborg |
-| Devoteam | Business Development Intern | udlandet: Stockholm |
-| Region Syddanmark | Bliv pædagogisk assistent i regionens interne vikarordning - og få værdifuld erfaring fra socialområdet | ikke et studiejob |
 | Region Syddanmark | Introduktionsstilling i intern medicin ved Medicinske Sygdomme, Sygehus Sønderjylland, Sønderborg i specialerne endokrinologi, nefrologi, hæmatologi og lungemedicin | ikke et studiejob |
 | Region Syddanmark | Introduktionsstilling i intern medicin ved Medicinske Sygdomme, Sygehus Sønderjylland, Aabenraa i specialerne geriatri og gastroenterologi | ikke et studiejob |
 | Region Syddanmark | Studierelevant sommerferiejob for medicinstuderende på Onkologisk Ambulatorium, Afd. R | ikke et studiejob |
@@ -17,6 +15,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Statslige arbejdsgivere | Datadrevet skattespecialist til national og international selskabsskat i Store Selskaber | ikke et studiejob |
 | Statslige arbejdsgivere | Engageret underviser i international økonomi søges til Frederikssund Handelsgymnasium | ikke et studiejob |
 | Statslige arbejdsgivere | French-speaking Project Controller for international projects (1-year maternity cover) | ikke et studiejob |
+| Statslige arbejdsgivere | Jurist med interesse for forhandling til internationalt kontor i Skatte- og Vækstministeriet | ikke et studiejob |
 | Statslige arbejdsgivere | Slots- og Kulturstyrelsen søger fuldmægtig til Enhed for Folkeoplysning, Højskoler og Internationalt Samarbejde | ikke et studiejob |
 | Statslige arbejdsgivere | Specialist i el-systemer til internationale partnerskaber | ikke et studiejob |
 | Statslige arbejdsgivere | Studenterrådgivningen søger en psykolog eller socialrådgiver med terapeutisk efteruddannelse til Esbjerg | ikke et studiejob |
@@ -25,10 +24,10 @@ Bruges til at tjekke, om filteret er for strengt.
 | Lunar | Junior Account Executive - Student Worker | udlandet: Stockholm |
 | NIRAS | Unsolicited intern applications | ikke et studiejob |
 | Sweco Danmark | Bygherrerådgiver med teknisk projektbaggrund og international erfaring – København | ikke et studiejob |
-| Sweco Danmark | Interns for Sweco’s International Department | ikke et studiejob |
 | HK | Studieorganiser til barselsvikariat | ikke et studiejob |
 | Aarhus Kommune | Praktikforløb: Madvaner, fællesskaber og grøn omstilling i Aarhus | ikke et studiejob |
 | Aalborg Kommune | Social- og sundhedsassistent med fagligt ansvar søges til fast stilling på Studievej 19, Ungdomshøjskolen og Bo- aflastningstilbuddet Violen | ikke et studiejob |
+| Frederiksberg Kommune | Studie- eller seniorjob i børnehavekøkken | ikke et studiejob |
 | Næstved Kommune | Social- og sundhedsassistenter til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | Næstved Kommune | Sygeplejersker til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |
