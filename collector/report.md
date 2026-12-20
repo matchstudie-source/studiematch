@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-19 20:31 UTC
+# Jobindsamling 2026-12-20 13:36 UTC
 
-977 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
+971 studiejob gemt. AI-kald i denne kørsel: 5, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 11 | 1 |  |
 | Region Syddanmark | hrmanager | 262 | 6 |  |
-| Novo Nordisk | rmk | 16 | 1 |  |
+| Novo Nordisk | rmk | 17 | 2 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
 | Demant | rmk | 12 | 4 |  |
@@ -108,7 +108,7 @@
 | Coloplast | rmk | 2 | 1 |  |
 | Everllence | rmk | 4 | 3 |  |
 | Ascendis Pharma | workable | 24 | 1 |  |
-| Ballerup Kommune | emply | 2 | 2 | 48 opslag på joblisten, 2 ligner studiejob |
+| Ballerup Kommune | emply | 2 | 2 | 51 opslag på joblisten, 2 ligner studiejob |
 | Novo Nordisk Fonden | workable | 8 | 0 |  |
 | Albertslund Kommune | emply | 0 | 0 | 23 opslag på joblisten, 0 ligner studiejob |
 | Billund Kommune | hrmanager | 21 | 0 |  |
@@ -125,7 +125,7 @@
 | Hjørring Kommune | hrmanager | 0 | 0 |  |
 | Ikast-Brande Kommune | emply | 0 | 0 | 50 opslag på joblisten, 0 ligner studiejob |
 | Lemvig Kommune | emply | 0 | 0 | 17 opslag på joblisten, 0 ligner studiejob |
-| Mariagerfjord Kommune | emply | 1 | 0 | 6 opslag på joblisten, 1 ligner studiejob |
+| Mariagerfjord Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Morsø Kommune | emply | 0 | 0 | 14 opslag på joblisten, 0 ligner studiejob |
 | Nordfyns Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Nyborg Kommune | emply | 1 | 1 | 18 opslag på joblisten, 1 ligner studiejob |
@@ -139,7 +139,7 @@
 | Varde Kommune | emply | 2 | 2 | 31 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 9 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 7 opslag på joblisten, 0 ligner studiejob |
-| Aleris | hrmanager | 2 | 0 |  |
+| Aleris | hrmanager | 1 | 0 |  |
 | Lidl Danmark | sitemap | 0 | 0 |  |
 | REMA 1000 | hrmanager | 86 | 0 |  |
 | Magasin | teamtailor | 15 | 1 |  |
@@ -151,6 +151,6 @@
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 937 | 867 | 1008 af 1008 opslag hentet, 937 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 936 | 867 | 1007 af 1007 opslag hentet, 936 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 17 | 0 |  |

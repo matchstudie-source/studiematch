@@ -109833,5 +109833,174 @@
   ],
   "why": "Jobbet kræver kendskab til markedsføring, kommunikation og digitale kanaler, som de nævnte uddannelser dækker.",
   "openToAll": false
+ },
+ "8b6f9c1f17f7e93490d77cc77ef69eddd94b9f1e": {
+  "fam": "operations",
+  "sec": [
+   "pmo",
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 20,
+  "hMax": 20,
+  "skills": [
+   "koordinering",
+   "engelsk kommunikation",
+   "Excel og PowerPoint",
+   "procesforståelse",
+   "opfølgning på deadlines"
+  ],
+  "blurb": "Du hjælper med planlægning, kommunikation og koordinering af afdelingens aktiviteter, fx workshops, præsentationer og opfølgning på aftalte handlinger. Du indsamler og strukturerer data og kan være med til at forbedre enkle processer og værktøjer.",
+  "deadlineAt": "2026-12-31T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "global business engineering",
+   "maskinteknik",
+   "farmaci"
+  ],
+  "why": "Jobbet kræver procesforståelse, koordinering og interesse for en farmaceutisk organisation, og det passer derfor til økonomi-, ingeniør- og farmaciuddannelser.",
+  "openToAll": false
+ },
+ "3e29e8744e1eaffc6269b4d41af95088d2b9f82c": {
+  "fam": "sustain",
+  "sec": [
+   "social",
+   "marketing"
+  ],
+  "danish": "no",
+  "hMin": 30,
+  "hMax": 30,
+  "skills": [
+   "engelsk",
+   "kommunikation",
+   "risikovurdering",
+   "desk research",
+   "præsentationer"
+  ],
+  "blurb": "Du støtter Arlas globale menneskerettighedsteam med desktop research, risikovurderinger og due diligence-projekter. Du laver også internt træningsmateriale, præsentationer og mødeadministration.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "jura",
+   "samfundsvidenskab",
+   "international udvikling",
+   "miljøvidenskab",
+   "erhvervsøkonomi",
+   "cand.merc"
+  ],
+  "why": "Jobbet kræver viden om menneskerettigheder, due diligence og bæredygtighed, som især samfunds- og jurafag dækker.",
+  "openToAll": false
+ },
+ "9a3ee9f05812eeaa705cd766b8eacd6c7c1f0ae1": {
+  "fam": "marketing",
+  "sec": [
+   "bi",
+   "customer"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Google Ads",
+   "SEO",
+   "paid social",
+   "copywriting",
+   "webanalyse"
+  ],
+  "blurb": "Du arbejder med kampagner, annoncer og indhold for bureauets kunder på Google Ads, sociale medier eller SEO. Du skriver tekster, følger op på resultaterne og laver rapportering.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføringsøkonomi",
+   "kommunikation",
+   "erhvervsøkonomi",
+   "cand.merc",
+   "medievidenskab",
+   "journalistik"
+  ],
+  "why": "Jobbet kræver forståelse for markedsføring, skrivning og analyse af data, som uddannelserne inden for kommunikation og markedsføring giving.",
+  "openToAll": false
+ },
+ "2c148d11274837d5819feccc89f6173dbb417cbf": {
+  "fam": "software",
+  "sec": [
+   "marketing",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "web-scraping",
+   "dataanalyse",
+   "TypeScript",
+   "Java",
+   "databaser"
+  ],
+  "blurb": "Du udvikler tekniske værktøjer, der indsamler, filtrerer og præsenterer information fra åbne kilder til PET's analytikere og efterforskere. Arbejdet består i web-scraping, dataanalyse og softwareudvikling i et team.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "b804da06790fb4b32a64fdf1db385c140dbf71f1": {
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "legal"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Excel",
+   "Power Automate",
+   "dataanalyse",
+   "rapportering",
+   "detaljeorientering"
+  ],
+  "blurb": "Du hjælper GDPR-teamet i Legal med daglige opgaver, bl.a. ved at trække og analysere data fra systemer til rapporter. Du er med til at udvikle automatiserede workflows, fx i Microsoft Power Automate, og forbedre teamets digitale værktøjer.",
+  "deadlineAt": "2027-01-14T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, teknik og teknologi.",
+  "openToAll": false
  }
 }

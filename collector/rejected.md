@@ -39,7 +39,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | UCN | UCN søger adjunkter/lektorer, heraf den ene med studiekoordinatorfunktion til professionsbacheloruddannelsen i paramedicin og præhospitalt arbejde | ikke et studiejob |
 | Erhvervsakademi København | Studieadministrativ medarbejder til Skema- og Kapacitetsplanlægning på EK (Erhvervsakademi København) | ikke et studiejob |
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
-| Mariagerfjord Kommune | Har du overskud i dit arbejds- eller studieliv, så har vi måske jobbet for dig i Hobro Nord Hjemmepleje! | ikke et studiejob |
 | StuderendeOnline.dk | Ung-til-ung underviser til meningsfuldt studiejob (Region Syddanmark) | ikke et studiejob |
 | StuderendeOnline.dk | Studierelevant sommerferiejob for medicinstuderende på Onkologisk Ambulatorium, Afd. R | ikke et studiejob |
 | StuderendeOnline.dk | Teilzeit - Sales Advisor Werkstudent (M/W/D) | ikke et studiejob |
