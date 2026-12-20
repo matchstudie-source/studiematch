@@ -1138,6 +1138,54 @@
   "whyEn": "The job requires laboratory handling of biological material and careful registration, which is the core of laboratory programmes."
  },
  {
+  "title": "Student Assistant",
+  "kind": "studiejob",
+  "co": "Novo Nordisk",
+  "city": "Hillerød, Capital Region of Denmark, DK",
+  "region": "nsj",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "no",
+  "fam": "bi",
+  "sec": [
+   "datasci",
+   "engineering"
+  ],
+  "famConf": "text",
+  "skills": [
+   "datavisualisering",
+   "dashboards",
+   "AI",
+   "analytisk problemløsning",
+   "engelsk kommunikation"
+  ],
+  "industry": "Medicinal",
+  "postedAt": "2026-12-20T00:00:00+00:00",
+  "deadlineAt": "2027-01-04T23:59:00+00:00",
+  "src": "Virksomhedens karriereside",
+  "blurb": "Du laver dashboards, rapporter og visualiseringer, så komplekse data bliver lettere at forstå. Du undersøger også, hvordan AI og digitale værktøjer kan forenkle arbejdsgange, og bygger små proof-of-concept-løsninger.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Student-Assistant-Capi/1468034033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+  "enrichedBy": "ai",
+  "studies": [
+   "datavidenskab",
+   "statistik",
+   "it",
+   "softwareudvikling",
+   "maskinteknik",
+   "produktionsteknologi",
+   "kemiteknik"
+  ],
+  "why": "Jobbet kræver analytiske færdigheder og interesse for data, AI og digitale løsninger i en ingeniørmæssig produktionskontekst.",
+  "openToAll": false,
+  "id": "x08d51d363dd4",
+  "live": true,
+  "blurbEn": "You create dashboards, reports, and visualizations to make complex data easier to understand. You also explore how AI and digital tools can simplify workflows and build small proof-of-concept solutions.",
+  "whyEn": "The job requires analytical skills and an interest in data, AI, and digital solutions in an engineering production context."
+ },
+ {
   "title": "Student Assistant - CMC Investment Project Office",
   "kind": "studiejob",
   "co": "Novo Nordisk",
@@ -1184,53 +1232,6 @@
   "live": true,
   "blurbEn": "You help project managers with coordination, follow-up, and administrative tasks. You help update status reports and project data and suggest ways to make processes more efficient.",
   "whyEn": "The job combines project coordination, reporting, and data analysis, which are central to business economics and engineering."
- },
- {
-  "title": "Student Assistant for Cartridge-based Delivery Solutions",
-  "kind": "studiejob",
-  "co": "Novo Nordisk",
-  "city": "Hillerød, Capital Region of Denmark, DK",
-  "region": "nsj",
-  "hMin": 20,
-  "hMax": 20,
-  "danish": "plus",
-  "fam": "operations",
-  "sec": [
-   "pmo",
-   "bi"
-  ],
-  "famConf": "text",
-  "skills": [
-   "koordinering",
-   "engelsk kommunikation",
-   "Excel og PowerPoint",
-   "procesforståelse",
-   "opfølgning på deadlines"
-  ],
-  "industry": "Medicinal",
-  "postedAt": "2026-12-14T00:00:00+00:00",
-  "deadlineAt": "2026-12-31T23:59:00+00:00",
-  "src": "Virksomhedens karriereside",
-  "blurb": "Du hjælper med planlægning, kommunikation og koordinering af afdelingens aktiviteter, fx workshops, præsentationer og opfølgning på aftalte handlinger. Du indsamler og strukturerer data og kan være med til at forbedre enkle processer og værktøjer.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Student-Assistant-for-Cartridge-based-Delivery-Solutions-Capi/1466010633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-  "enrichedBy": "ai",
-  "studies": [
-   "erhvervsøkonomi",
-   "ha",
-   "cand.merc",
-   "global business engineering",
-   "maskinteknik",
-   "farmaci"
-  ],
-  "why": "Jobbet kræver procesforståelse, koordinering og interesse for en farmaceutisk organisation, og det passer derfor til økonomi-, ingeniør- og farmaciuddannelser.",
-  "openToAll": false,
-  "id": "x8d3474bb06e5",
-  "live": true,
-  "blurbEn": "You support planning, communication and coordination of the department's activities, e.g. workshops, presentations and follow-up on agreed actions. You collect and structure data and may help improve simple processes and tools.",
-  "whyEn": "The job requires process understanding, coordination and an interest in a pharmaceutical organisation, so it suits students in economics, engineering and pharmacy programmes."
  },
  {
   "title": "Student Assistant - Marketing",
@@ -6585,6 +6586,100 @@
   "whyEn": "The job requires strong communication skills and customer understanding, which are especially developed in communication, language, and business programs."
  },
  {
+  "title": "Studentermedhjælper til IT Architecture",
+  "kind": "studiejob",
+  "co": "If P&C Insurance Ltd (publ), Branch Denmark",
+  "city": "København, Denmark",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "strategy",
+  "sec": [
+   "software",
+   "pmo"
+  ],
+  "famConf": "text",
+  "skills": [
+   "PowerPoint",
+   "Excel",
+   "analytisk tilgang",
+   "kommunikation på tværs af afde",
+   "dansk og engelsk"
+  ],
+  "industry": "Pension og forsikring",
+  "postedAt": "2026-12-16T00:00:00+00:00",
+  "deadlineAt": "2026-12-25T00:00:00+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du laver præsentationer og analytiske ad hoc-opgaver for IT-arkitekturteamet i Technology Transformation. Du arbejder med transformation roadmaps og bidrager til forståelsen af IT-forandringer.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://if.wd502.myworkdayjobs.com/Careers/job/Kbenhavn/Studentermedhjlper-til-IT-Architecture_JobReqID11901",
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "it",
+   "erhvervsøkonomi",
+   "cand.merc",
+   "informatik",
+   "global business engineering"
+  ],
+  "why": "Jobbet kræver IT-forståelse, analyse og strategisk præsentation, som disse uddannelser dækker.",
+  "openToAll": false,
+  "id": "xb80159232b99",
+  "live": true,
+  "blurbEn": "You create presentations and carry out analytical ad hoc tasks for the IT Architecture team in Technology Transformation. You work with transformation roadmaps and contribute to understanding IT changes.",
+  "whyEn": "The job requires IT understanding, analysis, and strategic presentation skills, which these programmes cover."
+ },
+ {
+  "title": "Talent Acquisition Coordinator",
+  "kind": "studiejob",
+  "co": "If P&C Insurance Ltd (publ), Branch Denmark",
+  "city": "København, Denmark",
+  "region": "kbh",
+  "hMin": 16,
+  "hMax": 20,
+  "danish": "required",
+  "fam": "hr",
+  "sec": [
+   "marketing"
+  ],
+  "famConf": "title",
+  "skills": [
+   "rekruttering",
+   "employer branding",
+   "workday",
+   "eventkoordinering",
+   "kommunikation"
+  ],
+  "industry": "Pension og forsikring",
+  "postedAt": "2026-12-18T00:00:00+00:00",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du støtter rekrutteringsprocesser med jobopslag, kandidatadministration i Workday, referencetjek og LinkedIn-sourcing. Du hjælper også med at planlægge employer branding-aktiviteter som karrieremesser og studenterarrangementer.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://if.wd502.myworkdayjobs.com/Careers/job/Kbenhavn/Talent-Acquisition-Coordinator_JobReqID11923-1",
+  "enrichedBy": "ai",
+  "studies": [
+   "hr",
+   "erhvervspsykologi",
+   "psykologi",
+   "erhvervsøkonomi",
+   "cand.merc",
+   "kommunikation",
+   "ledelse"
+  ],
+  "why": "Rekruttering og employer branding kræver indsigt i personale, organisation og kommunikation, som disse uddannelser giver.",
+  "openToAll": false,
+  "id": "x048fe50dad58",
+  "live": true,
+  "blurbEn": "You support recruitment processes with job postings, candidate administration in Workday, reference checks, and LinkedIn sourcing. You also help plan employer branding activities such as career fairs and student events.",
+  "whyEn": "Recruitment and employer branding require insight into personnel, organization, and communication, which these programs provide."
+ },
+ {
   "title": "Uopfordret ansøgning til Aarhus (Alle stillinger)",
   "kind": "studiejob",
   "co": "Accura",
@@ -9620,8 +9715,8 @@
   "openToAll": false,
   "id": "x7282af3178bf",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You develop technical tools that collect, filter and present information from open sources for PET's analysts and investigators. The work involves web scraping, data analysis and software development in a team."
+  "blurbEn": "You develop technical tools that collect, filter and present information from open sources for PET's analysts and investigators. The work involves web scraping, data analysis and software development in a team.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [

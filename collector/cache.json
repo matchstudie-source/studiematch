@@ -110002,5 +110002,36 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, teknik og teknologi.",
   "openToAll": false
+ },
+ "07f5b92d7051582bc3f6acb28897373d5a62764d": {
+  "fam": "bi",
+  "sec": [
+   "datasci",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "datavisualisering",
+   "dashboards",
+   "AI",
+   "analytisk problemløsning",
+   "engelsk kommunikation"
+  ],
+  "blurb": "Du laver dashboards, rapporter og visualiseringer, så komplekse data bliver lettere at forstå. Du undersøger også, hvordan AI og digitale værktøjer kan forenkle arbejdsgange, og bygger små proof-of-concept-løsninger.",
+  "deadlineAt": "2027-01-04T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "datavidenskab",
+   "statistik",
+   "it",
+   "softwareudvikling",
+   "maskinteknik",
+   "produktionsteknologi",
+   "kemiteknik"
+  ],
+  "why": "Jobbet kræver analytiske færdigheder og interesse for data, AI og digitale løsninger i en ingeniørmæssig produktionskontekst.",
+  "openToAll": false
  }
 }

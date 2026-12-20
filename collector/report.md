@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-20 13:36 UTC
+# Jobindsamling 2026-12-20 21:05 UTC
 
-971 studiejob gemt. AI-kald i denne kørsel: 5, oversættelser: 1.
+973 studiejob gemt. AI-kald i denne kørsel: 1, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -108,11 +108,11 @@
 | Coloplast | rmk | 2 | 1 |  |
 | Everllence | rmk | 4 | 3 |  |
 | Ascendis Pharma | workable | 24 | 1 |  |
-| Ballerup Kommune | emply | 2 | 2 | 51 opslag på joblisten, 2 ligner studiejob |
+| Ballerup Kommune | emply | 2 | 2 | 52 opslag på joblisten, 2 ligner studiejob |
 | Novo Nordisk Fonden | workable | 8 | 0 |  |
 | Albertslund Kommune | emply | 0 | 0 | 23 opslag på joblisten, 0 ligner studiejob |
 | Billund Kommune | hrmanager | 21 | 0 |  |
-| Faxe Kommune | hrmanager | 38 | 0 |  |
+| Faxe Kommune | hrmanager | 39 | 0 |  |
 | Fredericia Kommune | emply | 0 | 0 | 46 opslag på joblisten, 0 ligner studiejob |
 | Frederikshavn Kommune | emply | 1 | 1 | 30 opslag på joblisten, 1 ligner studiejob |
 | Faaborg-Midtfyn Kommune | hrmanager | 37 | 0 |  |
@@ -135,7 +135,7 @@
 | Stevns Kommune | emply | 0 | 0 | 21 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 22 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Tønder Kommune | emply | 0 | 0 | 28 opslag på joblisten, 0 ligner studiejob |
+| Tønder Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Varde Kommune | emply | 2 | 2 | 31 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 9 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 7 opslag på joblisten, 0 ligner studiejob |
@@ -146,7 +146,7 @@
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 10 | 0 |  |
 | Danske Spil | teamtailor | 5 | 2 |  |
-| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
+| Topdanmark | workday | 2 | 2 |  |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
