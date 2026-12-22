@@ -32,6 +32,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Næstved Kommune | Sygeplejersker til internt vikarkorps – udekørende team, Munkebocentret (Distrikt Sydøst) | ikke et studiejob |
 | IT-Universitetet | 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København | ikke et studiejob |
 | IT-Universitetet | PhD student in Software Analysis for Data Science at IT University of Copenhagen | ikke et studiejob |
+| Københavns Professionshøjskole | Praktikkoordinator til Institut for Socialrådgiveruddannelse | ikke et studiejob |
 | VIA University College | Adjunkt til Center for Professionsstudier med forskningsfagligt fokus på sygeplejerskeuddannelsen, professionel udvikling og professionsdidaktik | ikke et studiejob |
 | UCN | Vil du stå i spidsen for UCN`s hidtil største internationale forsknings- og udviklingsprojekt? | ikke et studiejob |
 | UCN | UCN søger adjunkter/lektorer, heraf den ene med studiekoordinatorfunktion til professionsbacheloruddannelsen i paramedicin og præhospitalt arbejde | ikke et studiejob |
@@ -40,6 +41,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
 | StuderendeOnline.dk | Ung-til-ung underviser til meningsfuldt studiejob (Region Syddanmark) | ikke et studiejob |
 | StuderendeOnline.dk | Studierelevant sommerferiejob for medicinstuderende på Onkologisk Ambulatorium, Afd. R | ikke et studiejob |
+| StuderendeOnline.dk | Rådet for Sikker Trafik søger: ung-til-ung underviser til meningsfuldt studiejob | ikke et studiejob |
 | StuderendeOnline.dk | Student Assistant (Gap year position) for Management Support at Novo Nordisk Engineering (Denmark - Virum) | ikke et studiejob |
 | StuderendeOnline.dk | Teilzeit - Sales Advisor Werkstudent (M/W/D) | ikke et studiejob |
 | StuderendeOnline.dk | Praktikplats hos ECIT! | ikke et studiejob |
