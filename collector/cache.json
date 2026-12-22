@@ -112101,5 +112101,529 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi, elektro, maskin og design.",
   "openToAll": false
+ },
+ "716a2b38addc84f509cbe5b3ca7e2182d771145b": {
+  "fam": "public",
+  "sec": [
+   "legal",
+   "customer"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig dansk",
+   "skriftlig engelsk",
+   "vejledning",
+   "sagsbehandling",
+   "kommunikation"
+  ],
+  "blurb": "Du besvarer henvendelser og vejleder brugere skriftligt og ved personligt fremmøde, og du håndterer post og støtter sagsbehandlerne i Center for Ophold eller Borgerservice. Du kan også udføre lettere sagsbehandling, sende klagesager til Udlændingenævnet og behandle anmodninger om aktindsigt.",
+  "deadlineAt": "2027-01-05T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "statskundskab",
+   "sociologi",
+   "politik og administration",
+   "offentlig administration"
+  ],
+  "why": "Opgaverne kræver kendskab til forvaltningsret og udlændingeret samt god skriftlig kommunikation med borgere, hvilket passer til juridiske og samfundsfaglige uddannelser.",
+  "openToAll": false
+ },
+ "d001250e6ac861b150752c1fbc95d45ebc472330": {
+  "fam": "bi",
+  "sec": [
+   "software",
+   "marketing"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "SQL",
+   "Python",
+   "dbt",
+   "Databricks",
+   "Microsoft Fabric"
+  ],
+  "blurb": "Du udvikler SQL-modeller i dbt og bygger semantiske modeller i Microsoft Fabric, som rapporter til privatforretningen bygger på. Du henter og leverer data via API'er og SFTP, vedligeholder pipelines i Databricks og undersøger datakvalitet.",
+  "deadlineAt": "2027-01-06T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "datalogi og it",
+   "it",
+   "datavidenskab",
+   "statistik",
+   "matematik",
+   "softwareudvikling",
+   "erhvervsøkonomi"
+  ],
+  "why": "Jobbet kræver kodning i SQL og Python samt forståelse for dataflows og datakvalitet, som især indgår i it-, data- og statistikuddannelser.",
+  "openToAll": false
+ },
+ "70a5791d51dd0f5da58801da4ef380d3678efec3": {
+  "fam": "public",
+  "sec": [
+   "education",
+   "social"
+  ],
+  "danish": "required",
+  "hMin": 13,
+  "hMax": 13,
+  "skills": [
+   "facilitering",
+   "planlægning",
+   "kommunikation",
+   "koordinering",
+   "erfaring med unge"
+  ],
+  "blurb": "Du afholder valgaktiviteter, planlægger og faciliterer møder og hjælper ungebyrådsmedlemmerne med deres forslag til byrådet. Du er tovholder for ungdomsskolens Senater, som arrangerer events om demokrati for unge fra 7. klasse til 17 år.",
+  "deadlineAt": "2027-01-18T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "samfundsfag",
+   "pædagogik",
+   "socialt arbejde",
+   "politik og administration"
+  ],
+  "why": "Jobbet kræver forståelse for samfund og demokrati samt evnen til at arbejde pædagogisk og planlægge med unge, hvilket er kernen i disse uddannelser.",
+  "openToAll": false
+ },
+ "594a9987087891bda25b8437768d68bff18cce6a": {
+  "fam": "research",
+  "sec": [
+   "public",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "dokumentation",
+   "dataindsamling",
+   "research",
+   "struktureret arbejde",
+   "fortrolighed"
+  ],
+  "blurb": "Du støtter PET's operative analytikere med dokumentation, administrative opgaver og dataindsamling. Du sorterer og systematiserer information og løser ad hoc-opgaver i sager, under tavshedspligt.",
+  "deadlineAt": "2027-01-10T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "international politik",
+   "jura",
+   "kriminologi",
+   "russisk",
+   "historie"
+  ],
+  "why": "Jobbet kræver analytisk sans for sikkerhedspolitik, forståelse for dokumentation og research samt evnen til at håndtere fortrolig information.",
+  "openToAll": false
+ },
+ "ba1808ff5c8ef0f4f92f9d9b81c29d67664fbe7a": {
+  "fam": "bi",
+  "sec": [
+   "operations",
+   "software"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "dataanalyse",
+   "procesoptimering",
+   "RPA",
+   "AI-værktøjer",
+   "talforståelse"
+  ],
+  "blurb": "Du trækker og strukturerer data fra politiets systemer til ledelsesinformation og risikoanalyser. Du gennemgår arbejdsgange og udvikler og tester prototyper til automatisering og AI-understøttelse.",
+  "deadlineAt": "2027-01-26T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "data science",
+   "it",
+   "cand.merc (it)",
+   "økonomi",
+   "statskundskab",
+   "ingeniørvidenskab",
+   "samfundsfag"
+  ],
+  "why": "Jobbet kræver talforståelse, dataværktøjer og interesse for automatisering, og det ligger tæt på it, data science og økonomi.",
+  "openToAll": false
+ },
+ "a019d6729b85f732eb3c704ad66efa17066c3ce3": {
+  "fam": "legal",
+  "sec": [
+   "finance",
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "juridisk analyse",
+   "strafferet",
+   "forvaltningsret",
+   "straffeproces",
+   "skriftlig fremstilling"
+  ],
+  "blurb": "Du vurderer de juridiske forhold i sager om økonomisk kriminalitet, fx værneting, forbrydelsens indhold og internationale retsanmodninger. Du udarbejder skriftlige produkter, der understøtter sagens oprettelse, efterforskning og afslutning.",
+  "deadlineAt": "2027-01-26T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura"
+  ],
+  "why": "Opgaverne kræver juridisk indsigt i strafferet, forvaltningsret og straffeproces, som jurastuderende arbejder med i deres uddannelse.",
+  "openToAll": false
+ },
+ "3a383f0b34f923e9a0bc06cc1f3032d31d3a8e14": {
+  "fam": "marketing",
+  "sec": [
+   "bi",
+   "research"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "research og analyser",
+   "skriftlig formulering",
+   "mundtlig formulering",
+   "initiativ",
+   "struktureret arbejde"
+  ],
+  "blurb": "Du laver research, analyser og notater og støtter konsulenter i aktuelle sager om planteproduktion, eller du arbejder med at fremme dansk planterige fødevarer. Jobbet kan indebære rejser i Danmark til events og konferencer.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "agronomi",
+   "jordbrug",
+   "plantebiologi",
+   "fødevarevidenskab",
+   "statskundskab",
+   "kommunikation",
+   "erhvervsøkonomi",
+   "handelsøkonomi"
+  ],
+  "why": "Jobbet kræver faglig viden om planteproduktion og fødevarer samt evner inden for analyse, afsætning og klar kommunikation, som de nævnte uddannelser giver.",
+  "openToAll": false
+ },
+ "0da4bb12a7b39e74753648d45ef8ccbe2f99ed47": {
+  "fam": "public",
+  "sec": [
+   "operations",
+   "legal"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig dansk",
+   "engelsk",
+   "vejledning",
+   "kundebetjening",
+   "kvalitetsbevidsthed"
+  ],
+  "blurb": "Du besvarer henvendelser og vejleder brugere skriftligt og ved personligt fremmøde, håndterer post og støtter sagsbehandlerne med lettere sagsbehandling og aktindsigt.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "statskundskab",
+   "sociologi",
+   "politik og administration"
+  ],
+  "why": "Jobbet kræver forståelse for forvaltningsret og samfundsforhold, og det handler om borgerhenvendelser og sagsbehandling, som passer til juridiske og samfundsvidenskabelige uddannelser.",
+  "openToAll": false
+ },
+ "60b3633540e23d424fab32164cfdfc8d0f4dfef8": {
+  "fam": "health",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 6,
+  "hMax": 18,
+  "skills": [
+   "laboratoriearbejde",
+   "selvstændighed",
+   "omhyggelighed",
+   "struktureret arbejde",
+   "registrering"
+  ],
+  "blurb": "Du skifter formalin på de cirka 9.900 hjerner i Hjernesamlingen og gennemgår dem efter en tjekliste. Arbejdet foregår alene i de gamle anatomilokaler i kælderen på SDU, og du oplæres i håndtering og registrering.",
+  "deadlineAt": "2026-12-29T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "c1bc0a9d48b6ba2766cbb3e6a2b39319e9ec1811": {
+  "fam": "marketing",
+  "sec": [
+   "salesops",
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [],
+  "blurb": "Gør en forskel, mens du bliver skarp til kommunikation og salg!",
+  "deadlineAt": "2027-01-31T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning."
+ },
+ "bf302de9b57dec668fcb0e5a95a17d2c0b299fbc": {
+  "fam": "bi",
+  "sec": [
+   "public",
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 37,
+  "hMax": 37,
+  "skills": [
+   "kvantitativ analyse",
+   "kvalitativ analyse",
+   "surveyudvikling",
+   "formidling",
+   "eventplanlægning"
+  ],
+  "blurb": "Du arbejder med projekter fra dataindsamling og analyse til rapportering, og hjælper med at planlægge konferencer og lanceringer. Du bidrager også til formidling af resultater i tekst, video og grafik.",
+  "deadlineAt": "2026-03-11T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for samfundsvidenskab.",
+  "openToAll": false
+ },
+ "facd8be2df27e6068d6d31bd02bd1ff3fd671e2b": {
+  "fam": "marketing",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "skriftlig kommunikation",
+   "video og lyd",
+   "sociale medier",
+   "LinkedIn",
+   "eventplanlægning"
+  ],
+  "blurb": "Du skriver historier om tænketankens projekter og partnerskaber og producerer video og lyd til kanalerne. Du er også med til at skrive til LinkedIn og planlægge og afholde events, bl.a. på Christiansborg og Folkemødet.",
+  "deadlineAt": "2026-03-11T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "bb811a237ccab44480ce497c0f53e2181841d1e4": {
+  "fam": "marketing",
+  "sec": [
+   "hr",
+   "product"
+  ],
+  "danish": "no",
+  "hMin": 40,
+  "hMax": 40,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "Word",
+   "præsentation",
+   "tysk"
+  ],
+  "blurb": "Du arbejder i Trade Excellence-teamet med planlægning og gennemførelse af promotions for kendte fødevaremærker sammen med Brand Management, salg og eksterne bureauer. Opgaverne omfatter analyser af tidligere kampagner, konkurrentanalyser, salgsfolder, annoncer og POS-materiale.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "fødevare",
+   "veterinær",
+   "ernæring"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, fødevarer og veterinær.",
+  "openToAll": false
+ },
+ "aafae66eb12d66fe61725442b3f7e4f421a36aec": {
+  "fam": "marketing",
+  "sec": [
+   "education",
+   "salesops"
+  ],
+  "danish": "required",
+  "hMin": 9,
+  "hMax": 9,
+  "skills": [
+   "kommunikation",
+   "salg",
+   "telefonsalg",
+   "håndtering af afvisninger",
+   "dansk i tale og skrift"
+  ],
+  "blurb": "Du ringer til almindelige danskere og inviterer dem til at give en fast månedlig donation til Red Barnets arbejde. Du arbejder på aftenholdet i callcenteret i København, typisk to vagter om ugen mandag til torsdag kl. 16.30-21.00.",
+  "deadlineAt": "2027-01-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "openToAll": true
+ },
+ "a283705dd2bea0328ab67e4473e5de8125fbe487": {
+  "fam": "legal",
+  "sec": [
+   "public",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "databeskyttelsesret",
+   "juridisk sagsbehandling",
+   "compliance",
+   "informationssikkerhed",
+   "skriftlig formulering"
+  ],
+  "blurb": "Du behandler sager om registreredes rettigheder og borgerhenvendelser om databeskyttelse samt deltager i tilsyn med SSI's databehandlere. Du hjælper også med juridiske notater, procedurer og opfølgning på compliance-krav som NIS 2 og AI-regler.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, jura.",
+  "openToAll": false
+ },
+ "c2057480111fa87cfea0ad2a17df45a40e4a9de3": {
+  "fam": "legal",
+  "sec": [
+   "public",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "databeskyttelsesret",
+   "juridisk sagsbehandling",
+   "compliance",
+   "informationssikkerhed",
+   "skriftlig formulering"
+  ],
+  "blurb": "Du behandler sager om registreredes rettigheder og borgerhenvendelser om databeskyttelse, og du hjælper med tilsyn med databehandlere og interne compliance-processer. Du skriver også udkast til juridiske notater, politikker og vejledninger og opdaterer webindhold.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, jura.",
+  "openToAll": false
  }
 }
