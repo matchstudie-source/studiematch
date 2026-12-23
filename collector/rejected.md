@@ -34,7 +34,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | IT-Universitetet | PhD student in Software Analysis for Data Science at IT University of Copenhagen | ikke et studiejob |
 | Københavns Professionshøjskole | Praktikkoordinator til Institut for Socialrådgiveruddannelse | ikke et studiejob |
 | VIA University College | Adjunkt til Center for Professionsstudier med forskningsfagligt fokus på sygeplejerskeuddannelsen, professionel udvikling og professionsdidaktik | ikke et studiejob |
-| UCN | Vil du stå i spidsen for UCN`s hidtil største internationale forsknings- og udviklingsprojekt? | ikke et studiejob |
 | UCN | UCN søger adjunkter/lektorer, heraf den ene med studiekoordinatorfunktion til professionsbacheloruddannelsen i paramedicin og præhospitalt arbejde | ikke et studiejob |
 | Erhvervsakademi København | Studieadministrativ medarbejder til Skema- og Kapacitetsplanlægning på EK (Erhvervsakademi København) | ikke et studiejob |
 | Erhvervsakademi København | Studie- og karrierevejleder søges til Erhvervsakademi København | ikke et studiejob |
