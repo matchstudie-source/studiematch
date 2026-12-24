@@ -115106,5 +115106,60 @@
   ],
   "why": "Jobbet kombinerer digital markedsføring, dataanalyse og donorkommunikation, som de nævnte uddannelser dækker.",
   "openToAll": false
+ },
+ "257703375292c504cdcddd3a6f646e4c7bac77b7": {
+  "fam": "marketing",
+  "sec": [
+   "research",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "projektkoordination",
+   "procesforbedring",
+   "dataanalyse",
+   "Excel",
+   "PowerPoint"
+  ],
+  "blurb": "Praktikanten hjælper med processer, værktøjer og kommunikation for Genmabs amerikanske feltteam, fx leverandørstyring, trykproduktion og rapportering. Der arbejdes også med dataanalyse og et afgrænset sommerprojekt, som præsenteres til sidst.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "kemi",
+   "bioteknologi",
+   "biokemi",
+   "materiale"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, medicin og sundhed.",
+  "openToAll": false
  }
 }

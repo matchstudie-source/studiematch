@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-24 15:14 UTC
+# Jobindsamling 2026-12-24 22:22 UTC
 
-988 studiejob gemt. AI-kald i denne kørsel: 13, oversættelser: 1.
+991 studiejob gemt. AI-kald i denne kørsel: 1, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -151,6 +151,6 @@
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 976 | 903 | 1049 af 1049 opslag hentet, 976 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 979 | 906 | 1052 af 1052 opslag hentet, 979 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
