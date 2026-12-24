@@ -43,4 +43,3 @@ Bruges til at tjekke, om filteret er for strengt.
 | StuderendeOnline.dk | Rådet for Sikker Trafik søger: ung-til-ung underviser til meningsfuldt studiejob | ikke et studiejob |
 | StuderendeOnline.dk | Student Assistant (Gap year position) for Management Support at Novo Nordisk Engineering (Denmark - Virum) | ikke et studiejob |
 | StuderendeOnline.dk | Teilzeit - Sales Advisor Werkstudent (M/W/D) | ikke et studiejob |
-| StuderendeOnline.dk | Praktikplats hos ECIT! | ikke et studiejob |

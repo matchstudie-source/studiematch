@@ -114652,5 +114652,459 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for naturvidenskab, teknik og teknologi, organisation og ledelse.",
   "openToAll": false
+ },
+ "6476cf59b86d8e3434f8853eff3ef049e034eeb0": {
+  "fam": "hr",
+  "sec": [
+   "procurement",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "SharePoint",
+   "HR-administration",
+   "indkøb",
+   "detaljeorientering",
+   "intern kommunikation"
+  ],
+  "blurb": "Du vedligeholder P&O's SharePoint-sider, organisationsoversigter og medarbejderoplysninger og hjælper med onboarding og offboarding. Du håndterer også kontor- og bilflådeadministration, indkøb og fakturaopfølgning samt opslag på Viva Engage.",
+  "deadlineAt": "2027-01-10T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "human resource management",
+   "personaleadministration",
+   "erhvervsøkonomi",
+   "ha",
+   "organisationspsykologi",
+   "psykologi",
+   "cand.merc",
+   "international business"
+  ],
+  "why": "Jobbet kræver administrativ nøjagtighed og forståelse for HR-processer, som uddannelser inden for HR, organisation og erhvervsøkonomi giver.",
+  "openToAll": false
+ },
+ "9ba4e6b7b9cfb3318eaa799c9faa7d1e7da1bbb9": {
+  "fam": "pmo",
+  "sec": [
+   "engineering",
+   "hr"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "workflow-automatisering",
+   "projektledelse",
+   "procesforbedring",
+   "Excel",
+   "AI"
+  ],
+  "blurb": "Du hjælper Novo Nordisks PMO med at automatisere arbejdsgange og forenkle onboarding af eksterne medarbejdere. Du samler data til projektoverblik og forbereder møder og materialer.",
+  "deadlineAt": "2027-01-04T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "softwareteknologi",
+   "data science",
+   "maskinteknik",
+   "elektroteknik",
+   "produktionsteknologi",
+   "global business engineering",
+   "erhvervsøkonomi"
+  ],
+  "why": "Jobbet kræver teknisk forståelse for automatisering, IT og procesforbedring, som de nævnte uddannelser giver.",
+  "openToAll": false
+ },
+ "b27e814f00661f85468105ceaa67d35eb87f6d56": {
+  "fam": "legal",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "selvstændigt arbejde",
+   "skriftlig formulering",
+   "juridisk analyse",
+   "sagsbehandling",
+   "databeskyttelse"
+  ],
+  "blurb": "Du behandler aktindsigtssager og klagesager samt sagsbehandling ved brud på databeskyttelsen og laver databeskyttelseskontrol. Du udarbejder standardskrivelser og juridiske undersøgelser sammen med juristen i Staben hos Bornholms Politi.",
+  "deadlineAt": "2027-01-24T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, jura, sprog og kommunikation.",
+  "openToAll": false
+ },
+ "72e503b1b9961c59e97f9ce4922717ec2b2179f4": {
+  "fam": "operations",
+  "sec": [
+   "hr",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "automatisering",
+   "projektledelse",
+   "procesforbedring",
+   "Excel",
+   "engelsk"
+  ],
+  "blurb": "Du hjælper Portfolio Management Office med at automatisere arbejdsgange, fx onboarding af eksterne medarbejdere, og holder processer og dokumentation opdateret. Du samler også data til projektoversigter og forbereder møder for de ca. 14 projekter, der bygger nye produktionsanlæg.",
+  "deadlineAt": "2027-01-04T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "0f5b6a7e67020929aab2a0428a28be291c753152": {
+  "fam": "marketing",
+  "sec": [
+   "public",
+   "salesops"
+  ],
+  "danish": "no",
+  "hMin": 40,
+  "hMax": 40,
+  "skills": [
+   "digital marketing",
+   "Salesforce",
+   "e-mailmarketing",
+   "Google Analytics",
+   "copywriting"
+  ],
+  "blurb": "Du hjælper med donorhenvendelser, e-mailkampagner i Selligent og opsætning af annoncer på Google, Meta og andre platforme. Du laver også performancerapporter og datakvalitetstjek i Google Analytics.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføringsøkonomi",
+   "kommunikation",
+   "erhvervsøkonomi",
+   "international virksomhedskommunikation",
+   "statskundskab",
+   "internationale studier"
+  ],
+  "why": "Jobbet kræver forståelse for markedsføring, kommunikation og digitale kanaler, og det internationale humanitære arbejde ligger tæt på statskundskab og internationale studier.",
+  "openToAll": false
+ },
+ "127e3d5f23ee2ed038a0877ed8719a098aa709ca": {
+  "fam": "operations",
+  "sec": [
+   "engineering",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "KPI-opfølgning",
+   "præsentationer",
+   "rapportskrivning",
+   "engelsk"
+  ],
+  "blurb": "Du følger op på vedligeholdelses-KPI'er og opdaterer dashboards for fabrikker, og du forbereder materiale og dokumentation til månedlige interessentmøder. Du hjælper også med udrulningen af digitale vedligeholdelsesværktøjer og kan besøge fabrikker i Europa.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "maskinteknik",
+   "produktionsteknik",
+   "teknologiledelse",
+   "industriel it",
+   "ingeniørvidenskab",
+   "erhvervsøkonomi"
+  ],
+  "why": "Jobbet kræver teknisk forståelse for vedligeholdelse og produktion samt dataarbejde, som ingeniør- og teknologiuddannelserne dækker.",
+  "openToAll": false
+ },
+ "a48cc9304283cc205654a17efe2e2f36bfd3fb90": {
+  "fam": "customer",
+  "sec": [
+   "marketing",
+   "salesops"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 20,
+  "skills": [
+   "digitale systemer",
+   "kommunikation på dansk og enge",
+   "detaljesans",
+   "multitasking",
+   "kundeservice"
+  ],
+  "blurb": "Du koordinerer kapacitets- og kvalitetsopgaver med Content-teamet og støtter Key Account Managers med data, dokumentation og opfølgning på partnere. Du håndterer indgående partnerleads og samarbejder med kundeservice om økonomi- og offentlige sager.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, sprog og kommunikation.",
+  "openToAll": false
+ },
+ "3d13ad4fcd6e4ea0039eade4018fdd59c3e986b0": {
+  "fam": "social",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "omsorg",
+   "relationskompetence",
+   "fleksibilitet",
+   "samarbejde",
+   "selvstændighed"
+  ],
+  "blurb": "Du yder støtte til voksne over 18 år med betydelig og varig fysisk eller psykisk funktionsnedsættelse på bostedet Skovbakken i Middelfart Kommune. Du arbejder i dag-, aften-, weekend- og helligdagsvagter, som du selv kan byde ind på via vagtplanlægningssystemet SimpelPlan.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "81972ed0d065b8a57d1e16ceae203cb4217c5c8d": {
+  "fam": "social",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "omsorg",
+   "relationsarbejde",
+   "fleksibilitet",
+   "samarbejde",
+   "selvstændighed"
+  ],
+  "blurb": "Du støtter voksne over 18 år med betydelig og varig fysisk eller psykisk funktionsnedsættelse i en meningsfuld hverdag på bostedet Skovbakken. Du arbejder i dag-, aften-, weekend- og helligdagsvagter og vælger selv ledige vagter i vagtplanssystemet SimpelPlan.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "3d52070cee2cd76c066edffa1c7449e34c809be2": {
+  "fam": "social",
+  "sec": [
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "Excel",
+   "Office-pakken",
+   "dataopgørelser",
+   "skriftlig formidling",
+   "kvalitetsudvikling"
+  ],
+  "blurb": "Du strukturerer, analyserer og præsenterer data i Excel, blandt andet om utilsigtede hændelser i Dansk Patientsikkerhedsdatabase, og hjælper med rapporter. Du støtter også med oplæg, møder, opdatering af fagportalen og behandling af aktindsigtsanmodninger.",
+  "deadlineAt": "2027-02-07T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "16e47ae10cbac9440c017609160ba3fb6cc23796": {
+  "fam": "operations",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "research",
+   "dataanalyse",
+   "engelsk",
+   "skriftlig formidling på dansk",
+   "eventplanlægning"
+  ],
+  "blurb": "Du laver research, indhenter og bearbejder data og udarbejder oplæg, taler og mødemateriale til direktionen og overborgmesteren. Du hjælper også med at forberede møder og planlægge konferencer og megaevents, bl.a. Copenhagen Sprint.",
+  "deadlineAt": "2027-01-25T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for samfundsvidenskab.",
+  "openToAll": false
+ },
+ "ae544f129d9dd8e52e923042dc64a7fc2e37e9ce": {
+  "fam": "procurement",
+  "sec": [
+   "pmo",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "Power BI",
+   "dataanalyse",
+   "budgetopfølgning",
+   "engelsk"
+  ],
+  "blurb": "Du analyserer og kontrollerer indkøbsdata og følger op på fødevareaftaler i Københavns Kommune. Du hjælper også med timeregnskab, budgetoversigter og rapportering til internationale EU-projekter.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "fødevare",
+   "veterinær",
+   "ernæring",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, fødevarer og veterinær, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "02004bd89fcf802d48f0016fec1c7d19b5b3047d": {
+  "fam": "marketing",
+  "sec": [
+   "customer",
+   "operations"
+  ],
+  "danish": "no",
+  "hMin": 40,
+  "hMax": 40,
+  "skills": [
+   "Salesforce",
+   "e-mailmarkedsføring",
+   "Google Analytics",
+   "Google Ads",
+   "copywriting"
+  ],
+  "blurb": "Du hjælper med donorkommunikation, udarbejdelse af e-mails i Selligent og opfølgning på kampagneresultater. Du svarer også på henvendelser fra internationale donorer og opdaterer donordata i Salesforce.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføringsøkonomi",
+   "kommunikation",
+   "erhvervsøkonomi",
+   "ha",
+   "statskundskab",
+   "medievidenskab"
+  ],
+  "why": "Jobbet kombinerer digital markedsføring, dataanalyse og donorkommunikation, som de nævnte uddannelser dækker.",
+  "openToAll": false
  }
 }
