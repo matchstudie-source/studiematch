@@ -115185,5 +115185,37 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for jura.",
   "openToAll": false
+ },
+ "b71e6ab475f9f592cb6690427a21854693eb9cbd": {
+  "fam": "research",
+  "sec": [
+   "public",
+   "education"
+  ],
+  "danish": "plus",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "litteratursøgning",
+   "referencehåndtering",
+   "R-scripts",
+   "tabel- og figurformatering",
+   "mødekoordinering"
+  ],
+  "blurb": "Du udtrækker og verificerer kvantitative anbefalinger fra officielle kostretningslinjer, laver litteratursøgninger og håndterer referencer, og hjælper med tabeller og figurer til videnskabelige artikler. Du står også for mødekoordinering, dokumenter og generel administrativ støtte til forskergruppen",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "human ernæring",
+   "folkesundhed",
+   "epidemiologi",
+   "biostatistik",
+   "klinisk ernæring",
+   "diætetik",
+   "biologi",
+   "sundhedsvidenskab"
+  ],
+  "why": "Jobbet kræver interesse for kost, folkesundhed og epidemiologi og arbejde med litteratur, data og videnskabelige analyser.",
+  "openToAll": false
  }
 }

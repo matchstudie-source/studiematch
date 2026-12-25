@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-25 15:01 UTC
+# Jobindsamling 2026-12-25 22:22 UTC
 
-982 studiejob gemt. AI-kald i denne kørsel: 1, oversættelser: 1.
+986 studiejob gemt. AI-kald i denne kørsel: 1, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@
 | Roskilde Universitet | hrmanager | 1 | 0 |  |
 | IT-Universitetet | hrmanager | 11 | 0 |  |
 | Københavns Professionshøjskole | emply | 7 | 6 | 22 opslag på joblisten, 7 ligner studiejob |
-| Statslige arbejdsgivere | hrmanager | 0 | 0 | fejl: HTTPError |
+| Statslige arbejdsgivere | hrmanager | 48 | 2 |  |
 | VIA University College | emply | 3 | 1 | 24 opslag på joblisten, 3 ligner studiejob |
 | UCN | emply | 1 | 0 | 2 opslag på joblisten, 1 ligner studiejob |
 | Erhvervsakademi København | emply | 4 | 2 | 7 opslag på joblisten, 4 ligner studiejob |
@@ -146,11 +146,11 @@
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 11 | 0 |  |
 | Danske Spil | teamtailor | 5 | 2 |  |
-| Topdanmark | workday | 1 | 1 |  |
+| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 972 | 899 | 1045 af 1045 opslag hentet, 972 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 976 | 903 | 1049 af 1049 opslag hentet, 976 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
