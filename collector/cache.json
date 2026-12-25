@@ -115161,5 +115161,29 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, medicin og sundhed.",
   "openToAll": false
+ },
+ "6d889973b1e0f7c5f8f08772b64ecbb3e0bce809": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "GDPR",
+   "compliance",
+   "kontraktstyring",
+   "juridisk analyse",
+   "dokumentstyring"
+  ],
+  "blurb": "Du assisterer juristerne med mindre kontrakter og tvister og arbejder med GDPR-dokumentation som databehandleraftaler og fortegnelser. Du hjælper også med sanktionsscreening, due diligence og vedligeholdelse af virksomhedens ledelsessystem.",
+  "deadlineAt": "2027-01-19T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura.",
+  "openToAll": false
  }
 }

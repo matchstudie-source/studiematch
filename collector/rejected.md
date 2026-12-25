@@ -13,7 +13,6 @@ Bruges til at tjekke, om filteret er for strengt.
 | Region Syddanmark | Introduktionsstilling i intern medicin ved Medicinske Sygdomme, Sygehus Sønderjylland, Aabenraa i specialerne geriatri og gastroenterologi | ikke et studiejob |
 | Region Syddanmark | Studierelevant sommerferiejob for medicinstuderende på Onkologisk Ambulatorium, Afd. R | ikke et studiejob |
 | Energinet | Analytiker til PMO-funktion med fokus på brobygning mellem energiplanlægning, politiske ambitioner og intern transformation | ikke et studiejob |
-| Energinet | Kommunikationskonsulent til intern kommunikation og ledelsesunderstøttelse i Eltransmission | ikke et studiejob |
 | Statslige arbejdsgivere | AC-fuldmægtig til bacheloroptagelse og specialpædagogisk støtte i Studieadministrationen på Det Kongelige Akademi | ikke et studiejob |
 | Statslige arbejdsgivere | Datadrevet skattespecialist til national og international selskabsskat i Store Selskaber | ikke et studiejob |
 | Statslige arbejdsgivere | Engageret underviser i international økonomi søges til Frederikssund Handelsgymnasium | ikke et studiejob |
