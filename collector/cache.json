@@ -115217,5 +115217,78 @@
   ],
   "why": "Jobbet kræver interesse for kost, folkesundhed og epidemiologi og arbejde med litteratur, data og videnskabelige analyser.",
   "openToAll": false
+ },
+ "1b0b3ff799756d3b159653271cf4f5cf1ea19be5": {
+  "fam": "operations",
+  "sec": [
+   "bi",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "procesanalyse",
+   "dataanalyse",
+   "Power BI",
+   "Power Apps",
+   "AI-værktøjer"
+  ],
+  "blurb": "Du kortlægger arbejdsgange i et sammenlagt laboratorium og finder manuelle og dublerede trin. Du hjælper kolleger med at bruge godkendte AI-værktøjer og udvikler enkle digitale forbedringer, fx dashboards.",
+  "deadlineAt": "2027-01-08T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "maskinteknik",
+   "ingeniørvidenskab",
+   "datalogi",
+   "it",
+   "digitalisering",
+   "business technology",
+   "erhvervsøkonomi"
+  ],
+  "why": "Jobbet kræver teknisk forståelse for processer og data samt interesse for digitalisering, som ingeniør-, it- og datauddannelser giver.",
+  "openToAll": false
+ },
+ "6b57bbfdf67560d7738a55edc0dfc3b1593bd4df": {
+  "fam": "research",
+  "sec": [
+   "software",
+   "education"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "dataanalyse",
+   "procesforbedring",
+   "AI-værktøjer",
+   "Power BI",
+   "procesmapping"
+  ],
+  "blurb": "Du kortlægger arbejdsgange i laboratoriet, finder manuelle og dublerede trin og hjælper kolleger med at bruge godkendte AI-værktøjer. Du kan også være med til at udvikle Power BI-dashboards eller Power Apps-løsninger og teste dem sammen med brugerne.",
+  "deadlineAt": "2027-01-08T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
  }
 }
