@@ -115290,5 +115290,7155 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
   "openToAll": false
+ },
+ "7891b21d01de3fddbe2be943ff5b37c0a2c1200b": {
+  "fam": "public",
+  "sec": [
+   "software",
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "AI-prompting",
+   "kvalitetssikring",
+   "søgemaskineoptimering",
+   "webredaktion",
+   "analytisk tilgang"
+  ],
+  "blurb": "Du gennemgår og evaluerer samtaler med HK's AI-assistent og tester prompts, så svarene til medlemmerne bliver bedre. Du optimerer også indhold på HK.dk til søgemaskiner og sprogmodeller og vejleder webredaktørerne.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "digitale medier",
+   "kommunikation",
+   "it",
+   "datalogi",
+   "informatik",
+   "medievidenskab"
+  ],
+  "why": "Jobbet kræver interesse for AI, chatbots og digital kommunikation, som er kerneområder på disse uddannelser.",
+  "openToAll": false
+ },
+ "bfddd9b9fbb94abf4a73917b4ec48fe0b19178ad": {
+  "fam": "marketing",
+  "sec": [
+   "bi",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "analyse",
+   "skriftlig formidling",
+   "mundtlig formidling",
+   "projektarbejde",
+   "initiativ"
+  ],
+  "blurb": "Du støtter afdelingen for Planteproduktion med research, analyser og notater samt konsulenternes aktuelle sager. Den anden stilling arbejder med at fremme planterige fødevarer gennem projekter, events og konferencer, og den kræver rejser i Danmark.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "agronomi",
+   "jordbrugsvidenskab",
+   "fødevarevidenskab",
+   "statskundskab",
+   "kommunikation",
+   "markedsføring"
+  ],
+  "why": "Opgaverne kræver faglig viden om planteproduktion og fødevarer samt evne til at analysere og formidle den viden skriftligt og mundtligt.",
+  "openToAll": false
+ },
+ "be68e197c8833fffca12a84a7a3039f38124e55b": {
+  "fam": "public",
+  "sec": [
+   "operations",
+   "legal"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig dansk",
+   "engelsk",
+   "kundeservice",
+   "sagsbehandling",
+   "kvalitetsbevidsthed"
+  ],
+  "blurb": "Du besvarer henvendelser fra borgere på skrift, vejleder brugere i Personlig Betjening og ved telefon, og håndterer post. Du støtter sagsbehandlerne med lettere sager, aktindsigt og scanning af dokumenter.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "statskundskab",
+   "sociologi",
+   "cand.adm",
+   "politologi"
+  ],
+  "why": "Jobbet kræver forståelse for forvaltningsret og udlændingeret og god skriftlig kommunikation, hvilket passer til jura, statskundskab og sociologi.",
+  "openToAll": false
+ },
+ "7620fa1196f1a3012a5d6ad92787aaf34f1b11d3": {
+  "fam": "public",
+  "sec": [
+   "operations",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "kvantitativ metode",
+   "kvalitativ metode",
+   "SQL",
+   "SAS",
+   "Excel"
+  ],
+  "blurb": "Du deltager i undersøgelser af, hvordan kommuner håndterer lovgivning og sagsbehandling på social- og beskæftigelsesområdet. Opgaverne omfatter spørgerammer, transskribering, analyse af interviews og registerdata samt rapportskrivning.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "sociologi",
+   "statskundskab",
+   "økonomi",
+   "statistik",
+   "socialt arbejde",
+   "psykologi",
+   "erhvervsøkonomi",
+   "jura"
+  ],
+  "why": "Stillingen kræver både kvantitativ og kvalitativ metode til analyser af social- og beskæftigelsesområdet, hvilket passer til samfundsfaglige, økonomiske og statistiske uddannelser.",
+  "openToAll": false
+ },
+ "8a246c45e93b58754a28c3137602ec34cd83d726": {
+  "fam": "operations",
+  "sec": [
+   "public",
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "event-planlægning",
+   "kommunikation",
+   "koordinering",
+   "frivilligarbejde",
+   "afrapportering"
+  ],
+  "blurb": "Du understøtter SUMHs frivillige i aktiviteter og planlægger workshops og arrangementer, bl.a. SUMHs stand ved Ungdommens Folkemøde. Du hjælper også sekretariatet med mødebooking, opdatering af aktivitetskalenderen og afrapportering på mindre projekter.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "sociologi",
+   "statskundskab",
+   "pædagogik",
+   "socialt arbejde",
+   "psykologi",
+   "etnologi",
+   "kommunikation",
+   "international udvikling"
+  ],
+  "why": "Jobbet kræver interesse for relationer, samfundsforandring og ngo-arbejde, hvilket passer godt til humaniora og samfundsvidenskab.",
+  "openToAll": false
+ },
+ "0cbc9ece6f84714df326d5cde72014ae97fc4b2a": {
+  "fam": "marketing",
+  "sec": [
+   "product",
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Illustrator",
+   "InDesign",
+   "Photoshop",
+   "CMS",
+   "nyhedsbreve"
+  ],
+  "blurb": "Du laver grafisk opsætning af rapporter, undervisningsmateriale, foldere og guides og producerer indhold til sociale medier, nyhedsbreve og hjemmeside. Du hjælper også med at forbedre brugeroplevelsen på børneprojekternes websites.",
+  "deadlineAt": "2027-01-07T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "digital design",
+   "interaktive teknologier",
+   "kommunikation",
+   "it",
+   "grafisk design",
+   "multimediedesign",
+   "medievidenskab"
+  ],
+  "why": "Jobbet kræver grafisk design, digital kommunikation og teknisk forståelse for web og CMS, som især dækkes af design- og kommunikationsuddannelser.",
+  "openToAll": false
+ },
+ "4505d18992b5623d44af9bcb1d0aef44c68a61c8": {
+  "fam": "finance",
+  "sec": [
+   "operations",
+   "customer"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 10,
+  "skills": [
+   "økonomiske analyser",
+   "litteratursøgning",
+   "talforståelse",
+   "skriftlig formidling",
+   "analytisk sans"
+  ],
+  "blurb": "Du laver økonomiske analyser og notater til Folketingets fagudvalg, fx om regeringens konjunkturvurderinger og vismændenes rapporter. Du søger litteratur, underviser folketingsmedlemmer i økonomiske begreber og formidler resultaterne saglig og upartisk.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision.",
+  "openToAll": false
+ },
+ "4cae9aa899d2243fb10c48be7d772943aa353e6e": {
+  "fam": "health",
+  "sec": [
+   "social"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "sygepleje",
+   "dokumentation",
+   "tværfagligt samarbejde",
+   "personlig pleje",
+   "struktureret arbejde"
+  ],
+  "blurb": "Du dækker fast- og gangvagter på somatiske, psykiatriske og sociale afdelinger og udfører grundlæggende sygeplejeopgaver i tværfaglige teams. Du dokumenterer dine handlinger og tager ansvar for op- og afrydning samt rengøring af materiel.",
+  "deadlineAt": "2027-01-04T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "9c6e040dce46e9cea9b7ff68d3b789e22b9724b7": {
+  "fam": "operations",
+  "sec": [
+   "marketing",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 15,
+  "skills": [
+   "skriftlig kommunikation",
+   "struktureret arbejde",
+   "selvstændighed",
+   "serviceindstilling",
+   "sociale medier"
+  ],
+  "blurb": "Du varetager løbende administrative driftsopgaver for forskerstøtteenheden, fx indkøb, projektpostkasser og klargøring af manuskripter. Du hjælper også med kommunikation som LinkedIn-opslag, hjemmesideredigering og PowerPoints og posters.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, sprog og kommunikation, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "d640a52e0fc33ce25187ca6e98b2c69765e5a9fa": {
+  "fam": "health",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 6,
+  "hMax": 18,
+  "skills": [
+   "laboratoriearbejde",
+   "selvstændighed",
+   "struktureret arbejde",
+   "ansvarsbevidsthed",
+   "registrering"
+  ],
+  "blurb": "Du skifter formalin på konserverede hjerner og gennemgår dem efter en tjekliste i de gamle anatomilokaler på SDU. Arbejdet er praktisk, foregår alene og registreres løbende.",
+  "deadlineAt": "2026-12-29T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "77adee4a4e70f8b3f7faef106c0efacfb4db6264": {
+  "fam": "research",
+  "sec": [
+   "health",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 7,
+  "hMax": 8,
+  "skills": [
+   "Excel",
+   "Word",
+   "REDCap",
+   "Systematik og præcision",
+   "Patientjournalsystem"
+  ],
+  "blurb": "Du taster patienthenvisninger og trækker rapporter i REDCap, booker patienter og registrerer forskernes publikationer i PURE. Du hjælper også med spørgeskemaer, transskription af interviews og administrative opgaver til arrangementer.",
+  "deadlineAt": "2027-01-14T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, medicin og sundhed, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "3c236db70b9ff3a052526319e82331b9d6a22f71": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "videoproduktion",
+   "videoredigering",
+   "TikTok og Instagram",
+   "contentproduktion",
+   "oplæg og formidling"
+  ],
+  "blurb": "Du planlægger og laver videoer til TikTok og Instagram om FynBus' tilbud til unge, og du filmer og redigerer selv indholdet. Du er med på messer og skolebesøg, hvor du taler med unge og holder oplæg.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "7a001e3c97b4a3daad27dc5d0d6c325f0690b99a": {
+  "fam": "operations",
+  "sec": [
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Lean"
+  ],
+  "blurb": "Category: EducationLocation: Bagsværd, Capital Region of Denmark, DKManufacturing Technology GraduateLocation: Bagsværd, DenmarkJob Category: Graduate ProgrammesYour impact begins here As a Manufacturing Technology…",
+  "deadlineAt": null,
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, teknik og teknologi."
+ },
+ "e9abb38d265df9c2c602e7f9e12846b9b442f8cc": {
+  "fam": "research",
+  "sec": [
+   "software",
+   "education"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "procesanalyse",
+   "dataanalyse",
+   "Power BI",
+   "Power Automate",
+   "AI-værktøjer"
+  ],
+  "blurb": "Du kortlægger arbejdsgange i et sammenlagt laboratorium og finder manuelle og dublerede trin. Du hjælper kolleger med at bruge godkendte AI-værktøjer og udvikler praktiske digitale forbedringer, fx Power BI-dashboards.",
+  "deadlineAt": "2027-01-08T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "562eb162317e810b5046f9968b3052f32b2cf717": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "rådgivning",
+   "sagsbehandling",
+   "forhandling",
+   "ansættelsesret",
+   "telefonisk kommunikation"
+  ],
+  "blurb": "Du rådgiver Djøfs medlemmer telefonisk og over mail om jobsøgning, løn, ansættelsesvilkår og sygdomsløn. Du kan også forhandle og behandle sager, fx om manglende løn eller afskedigelse, sammen med Djøfs juridiske konsulenter.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura, sprog og kommunikation, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "bdcbe1ce926b7ee17689b9ba57009e8f02ba5c35": {
+  "fam": "legal",
+  "sec": [
+   "marketing",
+   "salesops"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "salg",
+   "præsentationsteknik",
+   "forhandling",
+   "relationsopbygning",
+   "planlægning"
+  ],
+  "blurb": "Du sælger Djøf-medlemskaber til studerende på CBS gennem præsentationer, oplæg, events og stande og kortlægger, hvilke behov studerende har. Du forhandler aftaler med samarbejdspartnere i studiemiljøerne og er med til at udvikle nye kampagner.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "9faf4f05980f426087aa46f4128f2febc8553a1e": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "dataanalyse",
+   "procesoptimering",
+   "RPA",
+   "AI-værktøjer",
+   "talforståelse"
+  ],
+  "blurb": "Du trækker og strukturerer data fra politiets systemer til ledelsesinformation og risikoanalyser. Du gennemgår arbejdsgange, peger på fejlkilder og udvikler og tester prototyper af automatisering, RPA og AI-værktøjer.",
+  "deadlineAt": "2027-01-26T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "f6ef02a50a596ac162f398548408650475657d26": {
+  "fam": "software",
+  "sec": [
+   "marketing",
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "web-scraping",
+   "React og TypeScript",
+   "Java og Spring",
+   "databasedesign",
+   "Kubernetes"
+  ],
+  "blurb": "Du udvikler tekniske værktøjer, der indsamler, filtrerer og præsenterer information fra åbne kilder til PETs analytikere og efterforskere. Arbejdet omfatter bl.a. web-scraping, front-end- og back-end-udvikling.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "875f6834432ca0ba85254212a7de2433ff47c4ac": {
+  "fam": "finance",
+  "sec": [
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 7,
+  "hMax": 7,
+  "skills": [
+   "projektledelse",
+   "projektkoordination",
+   "økonomistyring",
+   "regnskabsføring",
+   "tutorerfaring"
+  ],
+  "blurb": "Du leder og tilrettelægger rusugen 2027 for Institut for Statskundskab, herunder ansættelse af tutorer, programlægning, budget og evaluering. Stillingen er til to russekretærer, der skal søge sammen.",
+  "deadlineAt": "2027-01-20T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "21dba4a18fb6530cc91a46ed2d6399a77f4fce08": {
+  "fam": "education",
+  "sec": [
+   "finance",
+   "research"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "arkæologisk feltarbejde",
+   "udgravning",
+   "opmåling med totalstation",
+   "fundregistrering",
+   "materialebearbejdning"
+  ],
+  "blurb": "Du instruerer, vejleder og følger studerende i arkæologisk feltarbejde ved udgravningerne i Kalydon i Grækenland, og du hjælper med materialebearbejdning i magasinet. Du kan også undervise i opmåling med totalstation i et forberedelseskursus.",
+  "deadlineAt": "2026-12-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, humaniora.",
+  "openToAll": false
+ },
+ "219c02f899892288a254039aae4ed6a00d858e2f": {
+  "fam": "health",
+  "sec": [
+   "marketing",
+   "education"
+  ],
+  "danish": "plus",
+  "hMin": 4,
+  "hMax": 4,
+  "skills": [
+   "videoproduktion",
+   "videoredigering",
+   "fotografi",
+   "lydoptagelse",
+   "samarbejde"
+  ],
+  "blurb": "Du optager og redigerer undervisningsvideoer om tandfaglige procedurer til instituttets videobibliotek. Du laver også informationsmateriale til undervisere og studerende og hjælper med opsætning af lys og kameraer.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, medicin og sundhed.",
+  "openToAll": false
+ },
+ "2e26c6e8a785a7f912906a0b1081597fe8340af9": {
+  "fam": "research",
+  "sec": [],
+  "danish": "plus",
+  "hMin": 2,
+  "hMax": 2,
+  "skills": [
+   "faglig erfaring i kurset",
+   "feedback på afleveringsopgaver",
+   "opgaveregning",
+   "signalbehandling"
+  ],
+  "blurb": "Du retter afleveringsopgaver på kurset og giver feedback til de studerende. Du kan også være til stede ved opgaveregning, og arbejdet er knyttet til kursets kursusansvarlige.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "elektroteknologi",
+   "softwareteknologi",
+   "datalogi",
+   "matematik",
+   "fysik",
+   "sundhedsteknologi",
+   "biomedicinsk teknologi"
+  ],
+  "why": "Kurset i diskret-tids signalbehandling kræver solid viden om signaler, systemer og matematik, som især findes på elektro-, software- og matematikstudier.",
+  "openToAll": false
+ },
+ "405dcded75fa2d8b4ae228ca471d061de706aa32": {
+  "fam": "research",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "oplægsholdning",
+   "formidling",
+   "kommunikation",
+   "eventbemanding",
+   "gymnasiekontakt"
+  ],
+  "blurb": "Du holder oplæg om AU Viborgs uddannelser for gymnasieelever og andre potentielle studerende, både fysisk og online. Du fortæller også om uddannelserne til åbent hus, bemander uddannelsesstande ude af huset og løser kommunikationsopgaver.",
+  "deadlineAt": "2026-12-27T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "veterinærmedicin",
+   "dyrevidenskab",
+   "plante- og fødevarevidenskab",
+   "agronomi",
+   "biologi"
+  ],
+  "why": "Jobbet kræver indgående kendskab til uddannelser som veterinærmedicin og dyrevidenskab, som studerende på disse fag kan formidle ud fra egen hverdag.",
+  "openToAll": false
+ },
+ "26ba0b2bb4778bc71010a389f6550b1200aaf500": {
+  "fam": "education",
+  "sec": [
+   "operations",
+   "legal"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "juridisk formueret",
+   "opgaveretning",
+   "holdundervisning",
+   "skriftlig feedback",
+   "undervisning"
+  ],
+  "blurb": "Du retter og gennemgår øvelsesopgaver i Grundlæggende Formueret I og II for HA(jur)-studerende på holdundervisning. Du retter også studerendes skriftlige besvarelser og afholder 4 konfrontationstimer pr. semester.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, jura.",
+  "openToAll": false
+ },
+ "7106b10751f923ee4a7b9e82a1918abffd828d2d": {
+  "fam": "marketing",
+  "sec": [
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 3,
+  "hMax": 3,
+  "skills": [
+   "administration",
+   "kommunikation",
+   "arrangementsplanlægning",
+   "grafisk opsætning",
+   "hjemmesideredigering"
+  ],
+  "blurb": "Du hjælper med administration og planlægning af arrangementer som årsmøder og AU SpaCe Day. Du skriver nyheder og opslag til hjemmesider, nyhedsbreve og LinkedIn, sætter konferenceprogrammer op og tager referat fra bestyrelsesmøder.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medievidenskab",
+   "fysik",
+   "astronomi",
+   "erhvervsøkonomi",
+   "grafisk design",
+   "engelsk"
+  ],
+  "why": "Jobbet kræver god skriftlig og mundtlig formidling af forskning, og fagligt kendskab til astrofysik og rumsektoren er en fordel.",
+  "openToAll": false
+ },
+ "fc3862908cfd896c52956ed26f2d336454271ea3": {
+  "fam": "research",
+  "sec": [
+   "education",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "jordmikrobiologi",
+   "molekylærbiologi",
+   "eDNA-analyse",
+   "aseptisk laboratoriearbejde",
+   "bioinformatik"
+  ],
+  "blurb": "Du indsamler jordprøver fra forsøgsmarker i Danmark og deltager i feltforsøg og laboratorieforsøg, der undersøger, hvordan biochar påvirker jordens mikroorganismer. Du kan kombinere stillingen med dit kandidatspeciale.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "miljøvidenskab",
+   "mikrobiologi",
+   "biologi",
+   "molekylærbiologi",
+   "agronomi",
+   "biokemi",
+   "bioinformatik"
+  ],
+  "why": "Stillingen kræver viden om jordmikrobiologi, laboratoriemetoder og feltarbejde, som de nævnte uddannelser dækker.",
+  "openToAll": false
+ },
+ "7c1f0a4ddb46a355ea2d8de7905000d7d2492bb7": {
+  "fam": "health",
+  "sec": [
+   "education"
+  ],
+  "danish": "plus",
+  "hMin": 1,
+  "hMax": 1,
+  "skills": [
+   "teknisk flair",
+   "streaming",
+   "udstyrsopsætning",
+   "Panopto",
+   "vagtplanlægning"
+  ],
+  "blurb": "Du sørger for, at streaming og optagelse af forelæsninger og symposier fungerer, bl.a. ved at opsætte udstyr, styre kameravinkel og uploade optagelser til Brightspace. Du er første kontakt ved tekniske problemer og deltager i at lave vagtplanen.",
+  "deadlineAt": "2027-01-27T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "d3cb464468f8b053c20bd8a2969d5239959a6c54": {
+  "fam": "hr",
+  "sec": [
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 10,
+  "skills": [
+   "it-systemer",
+   "journalisering",
+   "kvalitetssikring",
+   "dansk og engelsk i skrift og t",
+   "overholdelse af deadlines"
+  ],
+  "blurb": "Du besvarer henvendelser i afdelingens funktionspostkasser, indtaster og kvalitetssikrer data i it-systemer om ph.d.-studerendes forløb, journaliserer sager og udarbejder diplomer. Du assisterer også ph.d.-partnerne løbende.",
+  "deadlineAt": "2027-01-07T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "statskundskab",
+   "offentlig administration",
+   "erhvervsøkonomi",
+   "informatik",
+   "pædagogik",
+   "biblioteks- og informationsvidenskab"
+  ],
+  "why": "Jobbet kræver regelforståelse, administrativ systematik og IT-interesse i en universitetsadministration, hvilket passer til samfundsfaglige, juridiske og it-nære uddannelser.",
+  "openToAll": false
+ },
+ "81c2f56e1c7a26ea09c4b34387149af9cc6ba13f": {
+  "fam": "research",
+  "sec": [],
+  "danish": "required",
+  "hMin": 4,
+  "hMax": 4,
+  "skills": [
+   "serviceminded",
+   "koordinering",
+   "struktur og initiativ",
+   "fleksibilitet",
+   "kørekort kategori B"
+  ],
+  "blurb": "Du står for faste opgaver som oprydning i køkkener og mødelokaler, påfyldning af kaffe, papir og kontorartikler samt opdatering af medarbejderportalen. Du hjælper også med arrangementer og ad hoc-opgaver som kontorflytninger og vask af tjenestebiler.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": true
+ },
+ "9261a86705f959f0856e1a754509535820ddef07": {
+  "fam": "hr",
+  "sec": [
+   "software",
+   "marketing"
+  ],
+  "danish": "no",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "InDesign",
+   "Photoshop",
+   "grafisk design",
+   "webredigering",
+   "HTML/CSS"
+  ],
+  "blurb": "Du laver digitalt designindhold til web, sociale medier og video og hjælper med trykt materiale som plakater og flyers. Du vedligeholder og forbedrer desuden AU's undersider til internationale studerende.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "medievidenskab",
+   "grafisk design",
+   "multimediedesign",
+   "it-design",
+   "webudvikling"
+  ],
+  "why": "Opgaverne kræver grafisk design, webkommunikation og forståelse for studerende som målgruppe, hvilket kommunikations- og medieuddannelser dækker.",
+  "openToAll": false
+ },
+ "8539114d722821d5374cf8f1a405d4afee4aaeff": {
+  "fam": "education",
+  "sec": [
+   "customer"
+  ],
+  "danish": "plus",
+  "hMin": 4,
+  "hMax": 4,
+  "skills": [
+   "vejledning",
+   "kommunikation",
+   "formidling",
+   "samarbejde",
+   "empati"
+  ],
+  "blurb": "Du vejleder studerende til samtaler, via mail og i livechat og planlægger informations- og vejledningsarrangementer. Du deltager også i events som u-days og holder oplæg om din uddannelse.",
+  "deadlineAt": "2027-01-22T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "matematik",
+   "nano",
+   "statistik"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for naturvidenskab, matematik og fysik.",
+  "openToAll": false
+ },
+ "26bd056d2584f6fc57f19770dcb1e19a588f5ce2": {
+  "fam": "operations",
+  "sec": [
+   "engineering",
+   "education"
+  ],
+  "danish": "plus",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "Dalux FM",
+   "dataindsamling",
+   "teknisk forståelse",
+   "selvstændighed",
+   "serviceindstilling"
+  ],
+  "blurb": "Du registrerer og kvalitetssikrer data om tekniske anlæg og lokaler i universitetets bygninger og hjælper med at implementere FM-systemet Dalux FM. Du udfører også løbende driftsopgaver og ad hoc-opgaver.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "byggeri",
+   "bygning",
+   "anlæg",
+   "konstruktør",
+   "byggeteknologi",
+   "maskin",
+   "mekanik",
+   "produktudvikling"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, teknik og teknologi, byggeri og konstruktion.",
+  "openToAll": false
+ },
+ "5bdbe00b8a43e88650ea17f0cc87ddc0d9a5d4a8": {
+  "fam": "software",
+  "sec": [
+   "customer",
+   "marketing"
+  ],
+  "danish": "no",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "UCloud",
+   "grundlæggende programmering",
+   "it-support",
+   "applikationsudvikling",
+   "brugervejledning"
+  ],
+  "blurb": "Du vejleder undervisere individuelt og på workshops i brug af UCloud og digitale værktøjer. Du er også med til at udvikle og vedligeholde små applikationer til undervisning og læring.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, humaniora, teknik og teknologi.",
+  "openToAll": false
+ },
+ "5e6d68472c7c31ae062a30e69ed6a5bb180cd8ea": {
+  "fam": "pmo",
+  "sec": [
+   "marketing",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 1,
+  "hMax": 1,
+  "skills": [
+   "koordinering",
+   "ledelse",
+   "budgetstyring",
+   "planlægning",
+   "teambuilding"
+  ],
+  "blurb": "Du koordinerer og planlægger introugen for ca. 120 nye studerende på Medievidenskab sammen med ca. 25 tutorer. Du rekrutterer tutorer, holder styr på budgettet og udarbejder studiestartspjecen.",
+  "deadlineAt": "2027-01-14T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "0c5b447874e66c7e7e6ebe1599c1e0347be5750c": {
+  "fam": "education",
+  "sec": [
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 1,
+  "hMax": 1,
+  "skills": [
+   "planlægning",
+   "koordinering",
+   "samarbejde",
+   "evaluering",
+   "struktureret arbejde"
+  ],
+  "blurb": "Du planlægger og gennemfører introforløbet for nye bachelorstuderende på Musikvidenskab sammen med VEST og administrationen. Du finder og koordinerer tutorer og står for evalueringen af introugen.",
+  "deadlineAt": "2027-01-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "6efeb9b0f8ba7266088b1e4e2e9c168f5d56c268": {
+  "fam": "marketing",
+  "sec": [
+   "operations",
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 5,
+  "hMax": 5,
+  "skills": [
+   "oversættelse dansk-engelsk",
+   "hjemmesideredigering",
+   "nyhedsbreve",
+   "Typo3",
+   "Campaign Monitor"
+  ],
+  "blurb": "Du opretter og redigerer nyheder og tekster på instituttets medarbejderportal og hjemmeside og opsætter det interne nyhedsbrev. Du oversætter også tekster fra dansk til engelsk og hjælper med administrative opgaver på forskningsområdet.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "b0d57a6b01f1e43751369c2556113eb1ce29fab0": {
+  "fam": "marketing",
+  "sec": [
+   "operations",
+   "product"
+  ],
+  "danish": "no",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "hjemmesideredigering",
+   "grafisk design",
+   "sociale medier",
+   "engelsk",
+   "forskningsformidling"
+  ],
+  "blurb": "Du redigerer og udvikler indhold til hjemmesiden og sociale medier og laver grafisk materiale som plakater og bannere. Du hjælper også med nyhedsbreve, kampagner til events og formidling af forskning til en bredere målgruppe.",
+  "deadlineAt": "2027-01-21T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medievidenskab",
+   "multimediedesign",
+   "engelsk",
+   "kemi",
+   "miljøteknologi"
+  ],
+  "why": "Jobbet kræver skriftlig formidling, webindhold og grafisk arbejde om forskning i CO2-teknologi, så det passer til kommunikations- og medieuddannelser og til naturvidenskabelige fag med interesse for f",
+  "openToAll": false
+ },
+ "32e4fadb50db50b989f7f153f5f46dad36faf4d8": {
+  "fam": "education",
+  "sec": [
+   "research"
+  ],
+  "danish": "plus",
+  "hMin": 7,
+  "hMax": 7,
+  "skills": [
+   "formidling",
+   "børneundervisning",
+   "kundekontakt",
+   "naturvidenskab",
+   "fleksibilitet"
+  ],
+  "blurb": "Du står for workshops for elever fra førskole til ungdomsuddannelser og laver rundvisninger og planetarieforestillinger for familier og grupper. Du arbejder også i weekender og ferier med små demonstrationer og arrangementer.",
+  "deadlineAt": "2027-02-21T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, naturvidenskab.",
+  "openToAll": false
+ },
+ "08283eb0cad9ae3087e02c69365224c9dfc80f44": {
+  "fam": "marketing",
+  "sec": [
+   "education",
+   "research"
+  ],
+  "danish": "no",
+  "hMin": 10,
+  "hMax": 10,
+  "skills": [
+   "katalogisering",
+   "samarbejde",
+   "interaktionsdesign",
+   "undervisning i bæredygtighed",
+   "open source"
+  ],
+  "blurb": "Du katalogiserer teoretisk materiale om undervisning i bæredygtighed inden for design og IT og hjælper med at færdiggøre en open source læringsportal for undervisere i interaktionsdesign. Du samarbejder med forskere og partnere i flere lande.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "informationsvidenskab",
+   "datalogi",
+   "digital design",
+   "interaktionsdesign",
+   "medievidenskab",
+   "pædagogik"
+  ],
+  "why": "Jobbet kræver kendskab til IT-design, undervisning og katalogisering af faglitteratur, hvilket ligger tæt på informationsvidenskab og datalogi.",
+  "openToAll": false
+ },
+ "6612f50d1466be7d920c5cc187b2cc6e08f70582": {
+  "fam": "operations",
+  "sec": [
+   "education",
+   "product"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "Adobe-pakken",
+   "Rhino",
+   "AutoCAD",
+   "opmåling",
+   "kvalitetssikring"
+  ],
+  "blurb": "Du registrerer og måler bygninger og udearealer og tegner eksisterende forhold og nye forslag. Du laver også kort, illustrationer og grafisk materiale til campusudviklingen i Universitetsparken.",
+  "deadlineAt": "2027-01-17T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "arkitekt",
+   "design",
+   "kunst",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, arkitektur, kunst og design, teknik og teknologi.",
+  "openToAll": false
+ },
+ "15de403e2a70a68920fb48143fe91a541b17d216": {
+  "fam": "hr",
+  "sec": [],
+  "danish": "plus",
+  "hMin": 11,
+  "hMax": 11,
+  "skills": [
+   "initiativ",
+   "samarbejde",
+   "kommunikation",
+   "koordinering",
+   "booking"
+  ],
+  "blurb": "Du er med til at udvikle sport- og motionstilbud til studerende og administrerer dem, bl.a. bookinger af lokaler. Du koordinerer med instruktører og samarbejder med AU-Sports medlemsforeninger.",
+  "deadlineAt": "2027-01-24T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "idrætsvidenskab",
+   "sundhedsvidenskab",
+   "folkesundhed",
+   "pædagogik",
+   "erhvervsøkonomi"
+  ],
+  "why": "Jobbet kræver interesse for sport og bevægelse samt evnen til at planlægge og koordinere, hvilket passer til idræts- og sundhedsfag og til administrative uddannelser.",
+  "openToAll": true
+ },
+ "638243f61eb9c83b95371f9200e5285a9e47b84c": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "registerdata",
+   "økonometri",
+   "statistisk software",
+   "datahåndtering",
+   "litteratursøgning"
+  ],
+  "blurb": "Du hjælper med forskningsprojekter om karriereveje til toplederstillinger og om karrieremæssige konsekvenser af børnefødsler. Arbejdet består i litteratursøgning, klargøring af registerdata fra Danmarks Statistik og estimation af økonometriske modeller.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab",
+   "matematik",
+   "fysik",
+   "nano",
+   "statistik"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab, matematik og fysik.",
+  "openToAll": false
+ },
+ "61d700cc0268d30919aa1b7dc6f1394bdc0ecf3d": {
+  "fam": "marketing",
+  "sec": [
+   "operations"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "skriftlig engelsk",
+   "indholdsproduktion",
+   "storytelling",
+   "intranet",
+   "Microsoft 365"
+  ],
+  "blurb": "Du skriver, redigerer og publicerer nyheder, medarbejderhistorier og virksomhedsopdateringer til intranettet og hjælper med interne kampagner og ledelseskommunikation. Arbejdet foregår i Global Communications-teamet på hovedkontoret i Nordhavn.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, sprog og kommunikation, produktion og logistik.",
+  "openToAll": false
+ },
+ "b3eea7b4abd81b163c8629b839dbff72b69617f9": {
+  "fam": "marketing",
+  "sec": [
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kommunikation",
+   "kontaktskabelse",
+   "selvstændighed",
+   "ansvarlighed",
+   "detaljeorientering"
+  ],
+  "blurb": "Du gennemfører interviews med respondenter, enten fysisk ved events, i storcentre eller på gaden (halltests), eller over telefon og online hjemmefra. Arbejdet handler om at indsamle data til meningsmålinger og analyser.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation.",
+  "openToAll": true
+ },
+ "bab1582edae213f2fdbc1ea64c93306f3af1901c": {
+  "fam": "marketing",
+  "sec": [
+   "hr",
+   "product"
+  ],
+  "danish": "no",
+  "hMin": 40,
+  "hMax": 40,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "Word",
+   "kommunikation",
+   "teamarbejde"
+  ],
+  "blurb": "Du hjælper Trade Excellence-teamet med at planlægge og gennemføre promotions i samarbejde med Brand Management og eksterne bureauer. Du laver konkurrenceanalyser, evaluerer tidligere kampagner og udarbejder salgsfolders, annoncer og POS-materiale i en 6-måneders praktik i Düsseldorf fra 1. marts 202",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "fødevare",
+   "veterinær",
+   "ernæring"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, fødevarer og veterinær.",
+  "openToAll": false
+ },
+ "d0b80876aa91097e51389c0b0b71ac647cacfce5": {
+  "fam": "engineering",
+  "sec": [
+   "software",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "C-programmering",
+   "Matlab/Simulink",
+   "simulering",
+   "prototyping",
+   "teknisk dokumentation"
+  ],
+  "blurb": "Du udvikler, prototyper og tester elektriske aktuatorer til off-highway maskiner som plæneklippere og trucks. Du optimerer elektronik og software, opsætter testrigge sammen med værkstedsteknikere og skriver teknisk dokumentation.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "elektro",
+   "elektronik",
+   "elektroteknologi",
+   "telekommunikation",
+   "maskin",
+   "mekanik",
+   "produktudvikling"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi, elektro, maskin og design.",
+  "openToAll": false
+ },
+ "0b1519c0e9ac39918544acd7d4859c511b70c98f": {
+  "fam": "health",
+  "sec": [
+   "pmo",
+   "research"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Category: EducationLocation: Bagsværd, Capital Region of Denmark, DKYour impact begins here Clinical trials turn scientific ideas into treatments people can rely on, and as a Trial Excellence Graduate you will be part…",
+  "deadlineAt": null,
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for naturvidenskab."
+ },
+ "23a6f2e3cf4caec5c4e9badee06f638cdbaa96d7": {
+  "fam": "legal",
+  "sec": [
+   "social"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "straffesagsbehandling",
+   "skriftlig juridisk formulering",
+   "IT-kundskaber",
+   "struktureret arbejde",
+   "samarbejde på tværs"
+  ],
+  "blurb": "Du hjælper med visitation af indkomne sager, indhentning af erklæringer til straffesager og udfærdigelse af skrivelser til retten. Du laver også administrative opgaver, fx bilagering af straffesager.",
+  "deadlineAt": "2027-01-17T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "jura",
+   "erhvervsjura",
+   "law"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, jura.",
+  "openToAll": false
+ },
+ "b579058b179f0c2dfc5f206299eb6ab924c37b02": {
+  "fam": "legal",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "selvstændighed",
+   "skriftlig formulering",
+   "juridisk analyse",
+   "databeskyttelse",
+   "sagsbehandling"
+  ],
+  "blurb": "Du behandler aktindsigter, sager om databeskyttelse og klager over dispositioner, og du laver standardskrivelser i Staben hos Bornholms Politi. Du undersøger juridiske problemstillinger tæt sammen med juristen i Staben.",
+  "deadlineAt": "2027-01-24T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, jura, sprog og kommunikation.",
+  "openToAll": false
+ },
+ "e77b48e282a1dc43d42b8e1e4b41b43a14b6a58f": {
+  "fam": "finance",
+  "sec": [],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 16,
+  "skills": [
+   "regnskabsanalyse",
+   "finansiel dokumentation",
+   "analytisk arbejde",
+   "skriftlig formidling",
+   "bevisvurdering"
+  ],
+  "blurb": "Du kvalificerer anmeldelser om økonomisk kriminalitet og indhenter bankoplysninger, regnskabsmateriale og anden finansiel dokumentation. Du analyserer transaktioner, vurderer beviser og skriver efterforskningsoplæg sammen med erfarne efterforskere.",
+  "deadlineAt": "2027-01-24T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "df98bb29bc774e3b34cdf1cdf887322223fd5e8b": {
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "pmo"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "projektstyring",
+   "økonomistyring",
+   "korrekturlæsning",
+   "datakvalitet",
+   "koordinering"
+  ],
+  "blurb": "Du hjælper med administrative og kommunikative opgaver, økonomiopfølgning og projektkoordinering samt registrering og kvalitetssikring af data i politiets IT-systemer. Arbejdet understøtter digitaliseringen af straffesagskæden.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "cand.merc",
+   "it-videnskab",
+   "datalogi",
+   "statskundskab",
+   "jura"
+  ],
+  "why": "Jobbet kombinerer økonomistyring, projektkoordinering og IT-understøttelse i en offentlig organisation, hvilket passer til økonomi-, IT- og administrationsfaglige studier.",
+  "openToAll": false
+ },
+ "0d63f74052bf0bd8c68014ea0835d35e21205d8c": {
+  "fam": "finance",
+  "sec": [
+   "operations",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "dataanalyse",
+   "budgetopfølgning",
+   "ledelsesinformation",
+   "samarbejde"
+  ],
+  "blurb": "Du udarbejder og vedligeholder ledelsesinformation til decentrale budgetansvarlige og samler data fra forskellige systemer. Du laver dataanalyser og støtter budgetopfølgning, indkøb og projekter i Økonomienheden.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "f9532b8a772e915aa10ab677acd925335a6f53d4": {
+  "fam": "social",
+  "sec": [
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "administration",
+   "koordinering",
+   "mødekoordinering",
+   "sagsfremsøgning",
+   "tværfagligt samarbejde"
+  ],
+  "blurb": "Du understøtter de administrative opgaver i et fireårigt projekt om tværfaglig hjælp til voldsramte familier, bl.a. ved at finde relevante sager og koordinere møder. Du arbejder tæt sammen med projektets koordinator.",
+  "deadlineAt": "2026-12-28T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "f040068c3d9620e213c1251d5acda08ca08635fb": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "juridisk sagsbehandling",
+   "offentlig ret",
+   "aktindsigt",
+   "skriftlig formulering",
+   "samarbejde"
+  ],
+  "blurb": "Du behandler selvstændigt juridiske sager om erstatning, aktindsigt og videregivelse af oplysninger til andre myndigheder. Arbejdet foregår i Juridisk afdeling på Politigården i København.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "jura",
+   "erhvervsjura",
+   "law"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, jura.",
+  "openToAll": false
+ },
+ "2d4917160157ec440aa9750c7df2c66a30aee259": {
+  "fam": "research",
+  "sec": [
+   "public",
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "systematisk dataekstraktion",
+   "litteratursøgning",
+   "referencehåndtering",
+   "R",
+   "tabel- og figurformatering"
+  ],
+  "blurb": "Du udtrækker kvantitative anbefalinger fra nationale kostretningslinjer og laver litteratursøgninger. Du hjælper også med at formatere tabeller og figurer til videnskabelige artikler samt med mødekoordinering og administrative opgaver for forskningsgruppen.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "human ernæring",
+   "klinisk ernæring",
+   "folkesundhedsvidenskab",
+   "epidemiologi",
+   "biomedicin",
+   "sundhedsvidenskab",
+   "statistik"
+  ],
+  "why": "Opgaverne kræver interesse for ernæring og epidemiologi samt evnen til at arbejde systematisk med videnskabelige kilder og R.",
+  "openToAll": false
+ },
+ "e3809f73300cbc1a784afe64ce7750ca57c66715": {
+  "fam": "operations",
+  "sec": [
+   "bi",
+   "finance"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Excel",
+   "regnskab",
+   "leverandørkommunikation",
+   "dataanalyse",
+   "detaljefokus"
+  ],
+  "blurb": "Du kontrollerer og godkender leverandørfakturaer og følger op på betalinger og indkøbsordrer sammen med Accounts Payable og Procurement. Du vedligeholder også finansielle data til dashboards og rapporter og skriver referater fra møder.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "business",
+   "marketing",
+   "markedsføring",
+   "handel",
+   "global business",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, marketing og business.",
+  "openToAll": false
+ },
+ "fb5afcd10993ec800e39bbac72642a5e47ca3f47": {
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "hr"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "Microsoft Office",
+   "SharePoint",
+   "Opfølgning",
+   "Organisering"
+  ],
+  "blurb": "Du holder styr på kontraktunderskrifter, budgetoversigter og træningsregistrering for indkøbsteamet i en biotekvirksomhed. Du opdaterer også teamets SharePoint og er med til at forbedre administrative processer.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "ha",
+   "økonomi",
+   "finansiering",
+   "biokemi",
+   "data science",
+   "datalogi",
+   "international virksomhedsledelse"
+  ],
+  "why": "Jobbet kræver overblik over kontrakter, budgetter og administrative processer i en life science-virksomhed, hvilket passer til økonomi- og erhvervsuddannelser samt naturvidenskabelige uddannelser med ",
+  "openToAll": false
+ },
+ "ba66e4a8c3a8a1ee270462ed3eedaf21b7f86242": {
+  "fam": "health",
+  "sec": [
+   "research"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kommunikation",
+   "præsentation",
+   "organisering",
+   "Microsoft Office",
+   "compliance"
+  ],
+  "blurb": "Du hjælper med at få patienternes perspektiv ind i Genmabs arbejde ved at koordinere patient- og fagforeningsprogrammer og skrive dagsordener og referater til rådgivende grupper. Du forbereder også baggrundsmateriale til møder på onkologiske kongresser og har et afsluttende sommerprojekt.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, medicin og sundhed.",
+  "openToAll": false
+ },
+ "c2df346d861e3a8427b938f095cbdefc3471595e": {
+  "fam": "pmo",
+  "sec": [
+   "hr",
+   "health"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "projektstyring",
+   "dashboards og trackers",
+   "præsentation"
+  ],
+  "blurb": "Du støtter den globale Medical Affairs-strategi for gynækologisk onkologi med projektplaner, kongresplanlægning og opfølgning på videnskabelige aktiviteter. Du analyserer konkurrenters publikationer og præsenterer et afsluttende projekt for ledelsen.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "farmaci",
+   "biokemi",
+   "molekylærbiologi",
+   "medicin",
+   "biomedicin",
+   "kemi"
+  ],
+  "why": "Jobbet kræver en naturvidenskabelig kandidatbaggrund med interesse for medicin, onkologi og den farmaceutiske branche.",
+  "openToAll": false
+ },
+ "3ba48ac9888910a0216cda040698f3b72669cc71": {
+  "fam": "hr",
+  "sec": [
+   "software",
+   "marketing"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "analyse",
+   "præsentation",
+   "dataanalyse",
+   "procesoptimering",
+   "kommunikation"
+  ],
+  "blurb": "Du støtter projekter om strategi og drift i klinisk studiegennemførelse, fx ved at kortlægge processer, finde flaskehalse og udarbejde KPI'er og dashboards. Du hjælper også med research, benchmarking og præsentationsmateriale til ledelsen.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, naturvidenskab, medicin og sundhed.",
+  "openToAll": false
+ },
+ "eb4e5ceac447f81121d658a118ff0d313a9b822f": {
+  "fam": "operations",
+  "sec": [
+   "hr",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "projektledelse",
+   "procesforbedring",
+   "workflow-automatisering",
+   "Excel",
+   "engelsk"
+  ],
+  "blurb": "Du hjælper Portfolio Management Office med at automatisere arbejdsgange, vedligeholde proces- og workflowdokumentation og forenkle onboarding af eksterne medarbejdere. Du samler data til projektoversigter og forbereder møder.",
+  "deadlineAt": "2027-01-04T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "4a70f301be1346bfce8a94f477d74fe33fce07c4": {
+  "fam": "bi",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "analytisk mindset",
+   "detaljeorientering",
+   "dokumentation",
+   "dataindsamling",
+   "fortrolighed"
+  ],
+  "blurb": "Du støtter de operative analytikere med dokumentation, administrative opgaver og indsamling af information om russisk spionage og påvirkning. Opgaverne varierer fra materialeforberedelse til støtte i konkrete sager.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura.",
+  "openToAll": false
+ },
+ "9bf5b40f2eef9d53e6a04a499f2a672f53770502": {
+  "fam": "public",
+  "sec": [
+   "software",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "dataanalyse",
+   "skriftlig formidling",
+   "mødeforberedelse",
+   "struktureret arbejde",
+   "samarbejde på tværs"
+  ],
+  "blurb": "Du hjælper enheden med at omsætte universitetsreformen og professionsbachelorreformen til bekendtgørelser og styringsdokumenter. Du besvarer henvendelser, forbereder møder med uddannelsesinstitutioner og behandler data til analyser og grafik.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "86b487bd6353ea6ab9eac767838fa92d9adcb6ae": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "GDPR",
+   "compliance",
+   "kontraktstyring",
+   "juridisk analyse",
+   "dokumentstyring"
+  ],
+  "blurb": "Du hjælper juristerne med GDPR-dokumentation som databehandleraftaler og fortegnelser, sanktionsscreening og mindre kontrakter. Du arbejder også med ledelsessystem, dokumentstyring og mindre tvister og klagesager.",
+  "deadlineAt": "2027-01-19T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura.",
+  "openToAll": false
+ },
+ "8ff7c009e49fb0b9b187fb821802c228fb6fa967": {
+  "fam": "marketing",
+  "sec": [
+   "public",
+   "salesops"
+  ],
+  "danish": "no",
+  "hMin": 40,
+  "hMax": 40,
+  "skills": [
+   "digital marketing",
+   "CRM",
+   "e-mail marketing",
+   "Google Analytics",
+   "copywriting"
+  ],
+  "blurb": "Du hjælper med donorhenvendelser i donor-mailboksen og opdaterer donordata i Salesforce. Du producerer e-mailkampagner i Selligent, laver performancerapporter og er med til at opsætte og optimere annoncer på Google, sociale medier og DV360.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføring",
+   "kommunikation",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "medievidenskab",
+   "international relationer",
+   "statskundskab"
+  ],
+  "why": "Jobbet kræver kendskab til digital markedsføring, donorkommunikation og dataanalyse, hvilket passer til markedsførings-, kommunikations- og erhvervsøkonomiske uddannelser.",
+  "openToAll": false
+ },
+ "6ac113cc31b3ac178cb45ad144b6a96437b02aff": {
+  "fam": "marketing",
+  "sec": [
+   "finance"
+  ],
+  "danish": "no",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "analyse",
+   "Excel",
+   "PowerPoint",
+   "forretningscases",
+   "engelsk"
+  ],
+  "blurb": "Du støtter strategiske projekter inden for service og XaaS, fx markeds- og konkurrentresearch, screening af potentielle partnere og opkøbsmål samt business cases og finansielle analyser. Du hjælper også med kommunikationsmateriale og følger op på Danfoss-produkter i partnerprojekter.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "business",
+   "marketing",
+   "markedsføring",
+   "handel",
+   "global business",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, marketing og business, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "56ba25807798105bca677a2f672a04ff28337c7a": {
+  "fam": "legal",
+  "sec": [
+   "public",
+   "finance"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "juridisk analyse",
+   "ophavsret",
+   "forvaltningsret",
+   "lovteknik",
+   "notatskrivning"
+  ],
+  "blurb": "Du laver indledende juridiske vurderinger og udkast til notater, bl.a. på ophavsretsområdet, og besvarer borgerhenvendelser. Du bistår også med revision af love og bekendtgørelser i et departement.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "fcf3647504e3a2fe912633f1d22879e528186c9a": {
+  "fam": "pmo",
+  "sec": [
+   "health",
+   "research"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Category: EducationLocation: Bagsværd, Capital Region of Denmark, DKYour impact begins here As a Global Regulatory Graduate, you will play a key role in turning innovative science into medicines that reach patients.",
+  "deadlineAt": null,
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "ledelse",
+   "organisation",
+   "management",
+   "erhvervsøkonomi",
+   "cand.merc"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for organisation og ledelse."
+ },
+ "ad9cdae9c2dfe4b80b5fe1392c1cf234c70e3490": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "telefonsamtaler",
+   "engelsk",
+   "formidling",
+   "lyttefærdigheder",
+   "struktureret opfølgning"
+  ],
+  "blurb": "Du ringer til studie- og erhvervsaktive medlemmer for at byde nye velkommen og fortælle om Djøfs faglige tilbud og fordele hos samarbejdspartnere. Du følger op på aftaler, opdaterer medlemsoplysninger og bidrager med idéer til samtalerne.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for samfundsvidenskab.",
+  "openToAll": false
+ },
+ "2b2e460a06a0c1a03e41c253295e344df9593e06": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "strafferet",
+   "straffeproces",
+   "juridisk analyse",
+   "selvstændig beslutningstagning",
+   "samarbejde med kolleger"
+  ],
+  "blurb": "Du behandler mindre straffesager, færdselssager og særlovssager, der kan afgøres udenretligt, fx ved at udfærdige bødeforlæg, tiltalefrafald og påtaleopgivelser. Du laver også udkast til anmodninger om kendelser, fx i sager om vanvidskørsel.",
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "19e46fe72163a8c1bc20eb4aa604d71d99d072bc": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "regnskabsanalyse",
+   "strategisk analyse",
+   "Office-pakken",
+   "præsentation og storytelling",
+   "kommunikation"
+  ],
+  "blurb": "Du laver strategiske analyser af virksomheders forretningsmodel, nøgletal og konkurrenter og udarbejder slides til kundemøder i banken. Du overleverer analyserne mundtligt til erhvervspartnerne.",
+  "deadlineAt": "2027-01-26T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "853dfbbb88cf44a291a9163ca0b6ee793fbc3f80": {
+  "fam": "social",
+  "sec": [
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "Excel",
+   "Office-pakken",
+   "dataanalyse",
+   "skriftlig formidling",
+   "hurtig indlæring af IT-systeme"
+  ],
+  "blurb": "Du strukturerer og analyserer data i Excel, blandt andet om utilsigtede hændelser, og udarbejder rapporter. Du hjælper også med oplæg, møder, vedligeholdelse af fagportalen og behandling af aktindsigtsanmodninger.",
+  "deadlineAt": "2027-02-07T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "8be0b71fae3b752f87b9cb696dc4922efb51f000": {
+  "fam": "operations",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "research",
+   "dataanalyse",
+   "skriftlig formidling på dansk ",
+   "mødeforberedelse",
+   "eventplanlægning"
+  ],
+  "blurb": "Du laver research, indhenter og bearbejder data og skriver baggrundsmateriale, oplæg og taler til direktionen og overborgmesteren. Du hjælper også med at forberede møder og med at planlægge konferencer og megaevents.",
+  "deadlineAt": "2027-01-25T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for samfundsvidenskab.",
+  "openToAll": false
+ },
+ "713cd1efa938139ebec48c5eba365aa5499d73ca": {
+  "fam": "procurement",
+  "sec": [
+   "pmo",
+   "operations"
+  ],
+  "danish": "plus",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "Power BI",
+   "dataanalyse",
+   "projektadministration",
+   "engelsk"
+  ],
+  "blurb": "Du analyserer indkøbsdata, følger op på fødevareaftaler og laver controlling i Fødevarekategorien, eller du hjælper med timeregnskab, budgetter og rapportering i EU-projekter. Stillingerne er to, og man søger ind i én af dem.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "fødevare",
+   "veterinær",
+   "ernæring",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, fødevarer og veterinær, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "37bde616253c7ebe7f4da2b905159ba6f7a91ea0": {
+  "fam": "health",
+  "sec": [
+   "marketing",
+   "education"
+  ],
+  "danish": "no",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "engelsk",
+   "kommunikation",
+   "organisering",
+   "Office 365",
+   "Canva"
+  ],
+  "blurb": "Du hjælper med at udarbejde centrets ugentlige nyhedsbrev, organisere interne og eksterne arrangementer og vedligeholde den lokale hjemmeside og intranettet. Du arbejder sammen med kommunikations- og engagement-ansvarlig og forskningsstøttechefen.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "bioteknologi",
+   "biokemi",
+   "materiale"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, naturvidenskab, medicin og sundhed.",
+  "openToAll": true
+ },
+ "6b957b2b8a7b487282545f4134d2fdd943fc6472": {
+  "fam": "operations",
+  "sec": [
+   "engineering",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel på avanceret niveau",
+   "KPI-opfølgning",
+   "præsentationer og rapporter",
+   "engelsk skriftligt og mundtlig",
+   "stakeholder-koordinering"
+  ],
+  "blurb": "Du følger vedligeholdelses-KPI'er op, opdaterer dashboards og forbereder materiale til månedlige møder med fabrikker. Du hjælper også med at udrulle digitale vedligeholdelsesværktøjer og kan have rejser til fabrikker i Europa.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "maskinteknik",
+   "produktionsteknologi",
+   "mekatronik",
+   "teknisk ledelse",
+   "it",
+   "it-teknologi",
+   "erhvervsøkonomi",
+   "industriel økonomi"
+  ],
+  "why": "Jobbet kombinerer teknisk vedligeholdelse i produktion med dataopfølgning og digitale værktøjer, hvilket kræver teknisk forståelse og it-kompetencer.",
+  "openToAll": false
+ },
+ "f535b23b38467b8ab9d3314416e76f96af666897": {
+  "fam": "social",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "omsorg",
+   "nærvær",
+   "ansvarlighed",
+   "samarbejde",
+   "fleksibilitet"
+  ],
+  "blurb": "Du støtter voksne med betydelig og varig fysisk eller psykisk funktionsnedsættelse i en hverdag med selvbestemmelse og trivsel på bostedet Skovbakken. Du arbejder i dag-, aften-, weekend- og helligdagsvagter og byder selv ind på ledige vagter i SimpelPlan.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "9e6f8b67ea990579438b2f04b1e9eb77e3dbda38": {
+  "fam": "social",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "nærvær",
+   "selvstændighed",
+   "samarbejde",
+   "fleksibilitet",
+   "social- og sundhedsfaglig erfa"
+  ],
+  "blurb": "Du støtter voksne over 18 år med betydelig og varig fysisk eller psykisk funktionsnedsættelse i et bosted. Du tager vagter på dag, aften, weekend og helligdage, som du selv byder ind på i vagtplanlægningssystemet SimpelPlan.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "ddf0ab708cfee2f41536b15cc4aecc1eb6882483": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 6,
+  "hMax": 14,
+  "skills": [
+   "kundeservice",
+   "sortering af materialer",
+   "selvstændighed",
+   "trivsel alene på vagt",
+   "systematik"
+  ],
+  "blurb": "Du står for den daglige drift i det selvbetjente bibliotek efter normal lukketid, sorterer og opstiller materialer, finder reserverede bøger frem og hjælper brugerne. Du kan være alene på vagt og skal selv kunne korrigere brugeres adfærd, hvis det er nødvendigt.",
+  "deadlineAt": "2027-02-01T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "bibliotek og informationsvidenskab",
+   "kulturformidling",
+   "kommunikation",
+   "dansk",
+   "historie",
+   "pædagogik"
+  ],
+  "why": "Arbejdet kræver kommunikation med borgere og systematisk materialehåndtering, som mange humanistiske og formidlende uddannelser træner.",
+  "openToAll": true
+ },
+ "36cf0746a42a23bc978a1478cf156bda49536316": {
+  "fam": "operations",
+  "sec": [
+   "bi",
+   "finance"
+  ],
+  "danish": "no",
+  "hMin": 30,
+  "hMax": 37,
+  "skills": [
+   "analyse",
+   "konceptnoter",
+   "fundraising",
+   "Excel",
+   "Power BI"
+  ],
+  "blurb": "Du researcher, udarbejder konceptnoter og bidrager til donor-ansøgninger i fundraising-teamet. Der er også praktikpladser i WASH-projekter og i dataanalyse og monitorering af programmer.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "international business and politics",
+   "sociologi",
+   "international udvikling",
+   "datalogi",
+   "data science"
+  ],
+  "why": "Stillingerne kræver analytisk arbejde, forståelse for international udvikling og finansiering, og god engelsk, som studierne på CBS og tilsvarende uddannelser typisk giver.",
+  "openToAll": false
+ },
+ "8c655a7eb420ec964fdbf32a7b1877db9c407226": {
+  "fam": "software",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "no",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "REST API",
+   "GraphQL",
+   "Node.js",
+   "TypeScript",
+   "PostgreSQL"
+  ],
+  "blurb": "Du hjælper med at udvikle og vedligeholde REST- og GraphQL-API'er og laver integrationer mellem HR-systemer, fx løn, tidsregistrering og jobportaler. Du arbejder med Node.js, TypeScript og databaser som PostgreSQL og MariaDB.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "2da542faf958cf651d86d1ae83da20a365bcd99c": {
+  "fam": "customer",
+  "sec": [
+   "marketing",
+   "salesops"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 20,
+  "skills": [
+   "partnersupport",
+   "dataintegration",
+   "kommunikation på dansk og enge",
+   "digitale systemer",
+   "detaljeorientering"
+  ],
+  "blurb": "Du koordinerer kapacitets- og kvalitetsopgaver sammen med Content-teamet og understøtter Key Account Managers med data, dokumentation og opfølgning på partnere. Du håndterer også indgående partnerleads og samarbejder med kundeservice om økonomi- og offentlige sager.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, sprog og kommunikation.",
+  "openToAll": false
+ },
+ "3836bad82b5e839561a54e7e90ba6c2f91cc51c6": {
+  "fam": "marketing",
+  "sec": [
+   "customer",
+   "operations"
+  ],
+  "danish": "no",
+  "hMin": 40,
+  "hMax": 40,
+  "skills": [
+   "Salesforce CRM",
+   "e-mailmarkedsføring",
+   "Google Analytics",
+   "copywriting",
+   "Google Ads"
+  ],
+  "blurb": "Du hjælper med donorhenvendelser og opdatering af donordata i Salesforce samt med at producere og rapportere på e-mailkampagner. Du arbejder også med annoncering på Google, sociale medier og DV360 og med dataanalyse i Google Analytics.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføring",
+   "kommunikation",
+   "erhvervsøkonomi",
+   "medievidenskab",
+   "statskundskab",
+   "international virksomhedskommunikation",
+   "cand.merc",
+   "journalistik"
+  ],
+  "why": "Jobbet kræver kendskab til digital markedsføring, kommunikation og dataanalyse, som er centrale fag på disse uddannelser.",
+  "openToAll": false
+ },
+ "9d5111c237d71137b72bbc51c485fb35e36c85f8": {
+  "fam": "salesops",
+  "sec": [
+   "public",
+   "software"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Excel",
+   "datakvalitet",
+   "stamdatavedligeholdelse",
+   "dataanonymisering",
+   "CRM-systemer"
+  ],
+  "blurb": "Du finder og håndterer dubletter i Røde Kors' CRM-system Dynamics 365, vedligeholder og kvalitetssikrer stamdata og anonymiserer eller sletter data efter gældende regler. Du hjælper også med datatræk, import og eksport samt test af data og processer.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "43e14b7bfe66d4f8ca7911d1e6b9c990db022cf9": {
+  "fam": "marketing",
+  "sec": [
+   "salesops"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "engelsk",
+   "PowerPoint",
+   "Excel",
+   "sociale medier",
+   "indholdsproduktion"
+  ],
+  "blurb": "Du hjælper med at planlægge og udsende marketingindhold til produktlanceringer for Rexton-høreapparaterne, bl.a. produktundervisningsmateriale og opdatering af SoMe-indhold. Du laver også præsentationer og løser ad hoc-opgaver for brandteamet.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "2eaa1a4df8bedd18ac27fb2a2b1ff0d7e66b3f48": {
+  "fam": "pmo",
+  "sec": [
+   "marketing",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "projektledelse",
+   "dataindsamling",
+   "rapportskrivning",
+   "AI-værktøjer",
+   "kvalitetskontrol"
+  ],
+  "blurb": "Du koordinerer onlineprojekter til forbrugerneurovidenskabelige undersøgelser og står for dataindsamling samt udarbejdelse og test af stimuli og udstyr. Du skriver daglige rapporter og bruger AI-værktøjer til projektopsætning og kvalitetstjek.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "ledelse",
+   "organisation",
+   "management",
+   "erhvervsøkonomi",
+   "cand.merc"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for naturvidenskab, teknik og teknologi, organisation og ledelse.",
+  "openToAll": false
+ },
+ "15583d3be97e6cc73817a8027474a1fcf47006bf": {
+  "fam": "operations",
+  "sec": [
+   "education",
+   "social"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "dansk i skrift og tale",
+   "koordinering",
+   "referatskrivning",
+   "interviews og analyse",
+   "kommunikation og formidling"
+  ],
+  "blurb": "Du hjælper rådgivningsteamet med koordinering, administration og referater fra møder og workshops i børnehaver, skoler og andre offentlige institutioner. Du laver også interviews, analyser og mindre projekter samt kommunikation, events og praktisk pakning af materialer.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ernæring og sundhed",
+   "integrated food studies",
+   "fødevarevidenskab",
+   "folkesundhed",
+   "læring og forandringsprocesser",
+   "pædagogik",
+   "sociologi",
+   "kulturvidenskab"
+  ],
+  "why": "Jobbet kræver interesse for mad, sundhed og forandringsprocesser og kombinerer fødevarefaglig og samfundsfaglig analyse med projektarbejde i offentlige køkkener og institutioner.",
+  "openToAll": false
+ },
+ "1fd34dae3fa933f8123564ab00b258b2d76c5f20": {
+  "fam": "bi",
+  "sec": [
+   "hr",
+   "software"
+  ],
+  "danish": "no",
+  "hMin": 20,
+  "hMax": 20,
+  "skills": [
+   "Python",
+   "SQL",
+   "Databricks",
+   "Power BI",
+   "automatisering"
+  ],
+  "blurb": "Du udvikler og vedligeholder Databricks-baserede analyseløsninger på HR-data og automatiserer rapporter og datakvalitetstjek. Du undersøger også AI-anvendelser og laver visualiseringer og beslutningsklare oplæg til HR-medarbejdere.",
+  "deadlineAt": "2027-02-01T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "hr",
+   "human resource"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "7f6f8052ab75b4b6e4062b5460b0383315d7899d": {
+  "fam": "social",
+  "sec": [],
+  "danish": "required",
+  "hMin": 20,
+  "hMax": 20,
+  "skills": [
+   "dokumentation",
+   "anerkendende tilgang",
+   "tværfagligt samarbejde",
+   "refleksion",
+   "selvstændigt arbejde"
+  ],
+  "blurb": "Du støtter voksne med psykiske og/eller fysiske funktionsnedsættelser eller autisme i hverdagen på et døgndækket botilbud. Du arbejder efter metoder som KRAP, TEACCH og Low Arousal og dokumenterer dit arbejde.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "openToAll": false
+ },
+ "a7cdd5ffd2b1a1dc144c2195ab19bf7d2eeb91a1": {
+  "fam": "legal",
+  "sec": [
+   "public",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "databeskyttelsesret",
+   "juridisk sagsbehandling",
+   "compliance",
+   "analytiske evner",
+   "skriftlig formidling"
+  ],
+  "blurb": "Du behandler sager om registreredes rettigheder og borgerhenvendelser om databeskyttelse. Du bidrager også til tilsyn med databehandlere, compliance-processer og udarbejdelse af notater og procedurer.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, jura.",
+  "openToAll": false
+ },
+ "14e5fc42c3500785edaca2cc3d22bee5e3776ee3": {
+  "fam": "legal",
+  "sec": [
+   "public",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "databeskyttelsesret",
+   "juridisk sagsbehandling",
+   "compliance",
+   "skriftlig formulering",
+   "analytisk evne"
+  ],
+  "blurb": "Du behandler sager om registreredes rettigheder og borgerhenvendelser om databeskyttelse, og du deltager i tilsyn med databehandlere. Du laver også udkast til juridiske notater, politikker og compliancedokumentation.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, jura.",
+  "openToAll": false
+ },
+ "9a950fa8fb9b4de68bef21ed4b8387e30e29fdb8": {
+  "fam": "public",
+  "sec": [
+   "salesops"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 10,
+  "skills": [
+   "fundraising",
+   "ansøgningsskrivning",
+   "relationsopbygning",
+   "kommunikation",
+   "rapportering"
+  ],
+  "blurb": "Du finder fundraising-puljer og fonde, skriver ansøgninger og står for relationer til donorer, virksomheder og samarbejdspartnere. Du laver også kommunikation om fundraising og følger op på de indsamlede midler.",
+  "deadlineAt": "2027-02-01T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "erhvervsøkonomi",
+   "markedsføringsøkonomi",
+   "statskundskab",
+   "journalistik",
+   "international udvikling",
+   "cand.merc",
+   "socialt arbejde"
+  ],
+  "why": "Jobbet kræver skriftlig kommunikation, ansøgningsskrivning og evnen til at opbygge relationer til organisationer og samarbejdspartnere.",
+  "openToAll": false
+ },
+ "16c5918025b751c36c53418fc309126832ad218b": {
+  "fam": "operations",
+  "sec": [
+   "marketing",
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "skriftlig formidling",
+   "sociale medier",
+   "Adobe Creative Cloud",
+   "Canva",
+   "telefonbetjening"
+  ],
+  "blurb": "Du skriver, redigerer og tilpasser tekster til hjemmeside, sociale medier og andre kanaler og hjælper med kampagner, arrangementer og grafisk materiale. Du bemander også receptionen med telefon, gæster, digital post og administrative opgaver.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "arkitekt",
+   "design",
+   "kunst"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "9e2fecdfbc77abbefca00d23a634ccb468498791": {
+  "fam": "pmo",
+  "sec": [
+   "marketing",
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Sociale medier"
+  ],
+  "blurb": "Vil du være med til at koordinere og drive nogle af Kræftens Bekæmpelses store tværgående projekter, herunder vores deltagelse på Folkemødet og arbejdet frem mod vores 100-års jubilæum i 2028?I Kommunikation og Politik…",
+  "deadlineAt": "2027-02-01T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab."
+ },
+ "b7175d676204fbcf8fb3e74645c6d41007926937": {
+  "fam": "public",
+  "sec": [
+   "procurement",
+   "finance"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "Word",
+   "Outlook",
+   "detaljeorientering",
+   "dansk kommunikation"
+  ],
+  "blurb": "Du registrerer og vedligeholder kontraktdata i SAP og sikrer, at stamdata stemmer med aftalernes juridiske indhold. Du behandler henvendelser i en fælles postkasse, opdaterer dokumentation i IT-systemer og indrapporterer data i et dashboard.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "jura",
+   "ha",
+   "cand.merc",
+   "datalogi",
+   "it",
+   "ingeniørvidenskab"
+  ],
+  "why": "Arbejdet kræver forretningsforståelse, kendskab til kontrakter og erfaring med økonomi- og IT-systemer, hvilket passer til handel, jura og it.",
+  "openToAll": false
+ },
+ "6b15068ba07c39963bf0b076f9641b1f8925b2b3": {
+  "fam": "public",
+  "sec": [
+   "operations",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig formulering",
+   "mødeforberedelse og dagsordene",
+   "Word og PowerPoint",
+   "Excel og SharePoint",
+   "sammenfatning af fagligt mater"
+  ],
+  "blurb": "Du forbereder og koordinerer møder med Københavns Kommune og skriver oplæg, notater, statusoversigter og udkast til høringssvar. Du kvalitetssikrer materiale og støtter sektionens administrative opgaver.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "2470cf6fad8fc234fd94602e2f1dfac0226956e9": {
+  "fam": "pmo",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "projektkoordinering",
+   "projektplanlægning",
+   "skriftlig formulering",
+   "Excel",
+   "PowerPoint"
+  ],
+  "blurb": "Du understøtter projektledere med planlægning, opfølgning og projektplaner, og du forbereder projektmøder med dagsordener og referater. Du hjælper også med at indhente faglige input og udarbejde udkast til høringssvar i byudviklingsprojekter.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for samfundsvidenskab.",
+  "openToAll": false
+ },
+ "3212532db09fc1fba2cd09766dc48409abc3adbc": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skarpvinklet skrivning",
+   "nyhedsbrevsproduktion",
+   "redigering",
+   "tværmedialt indhold",
+   "hjemmesideredigering"
+  ],
+  "blurb": "Du skriver, redigerer og udsender indhold til Dansk Erhvervs medlemmer via hjemmeside, nyhedsbreve og magasin. Du skarpvinkler artikler til medlemsvirksomhederne og er sparringspartner for kollegaer på tværs af huset.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "7533d7af3d60d6ad5c93fd43853b8358a16102ef": {
+  "fam": "public",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "kommunikation",
+   "skriftlig formidling",
+   "interviews",
+   "eventplanlægning",
+   "selvstændighed"
+  ],
+  "blurb": "Du hjælper med at udvikle kommunikationsplaner og indhold til hjemmeside og LinkedIn samt skriver udkast til nyhedsbreve, notater og debatindlæg. Du kan også planlægge events og møder, lave interviews med medlemsvirksomheder og bistå sekretariatet for brancheforeninger.",
+  "deadlineAt": "2027-01-25T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "bd87491a54965ed1c0e238456f353ce4ebd763bb": {
+  "fam": "education",
+  "sec": [],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kommunikation",
+   "relationer",
+   "undervisning",
+   "rollemodel",
+   "fysik"
+  ],
+  "blurb": "Du underviser besøgende gymnasieklasser, SRP/SOP-elever og gymnasieklasser ude på skoler i hovedstadsområdet sammen med kollegaer. Du hjælper også med laboratorieøvelser på universitetskurser og bidrager til test og udvikling af undervisning i kvanteteknologi.",
+  "deadlineAt": "2027-01-20T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, humaniora.",
+  "openToAll": false
+ },
+ "6f6baef497ff45bc9ac5e81852ae1598d02daa26": {
+  "fam": "finance",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "bestilling og lager",
+   "regnskab",
+   "bemandingsplanlægning",
+   "eventplanlægning",
+   "årsrapportering"
+  ],
+  "blurb": "Du driver Cafélitten i det daglige: du bestiller varer, holder styr på lageret, planlægger bemanding og fører det daglige regnskab. Du hjælper også med arrangementer ved Økonomisk Institut og laver årsrapport til foreningens bestyrelse.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "36ccd6ba043f31bcd8e80d97f4b967bbed28d8d2": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 30,
+  "hMax": 30,
+  "skills": [
+   "Hindenburg",
+   "lydredigering",
+   "podcastproduktion",
+   "lydjournalistik",
+   "promovering"
+  ],
+  "blurb": "Du hjælper journalister med at oplæse, redigere og publicere artikler som lyd og klipper podcasts i Hindenburg. Du laver også små lydmontager, skriver promovering som nyhedsbreve og assisterer ved podcastoptagelser.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "082275da792bc5f049127edd969779dec88e8a04": {
+  "fam": "research",
+  "sec": [
+   "software",
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "signalbehandling",
+   "deep learning",
+   "Python",
+   "eksperimentelt laboratoriearbe",
+   "dataindsamling"
+  ],
+  "blurb": "Du opsætter og tester optageudstyr til tale (overfladisk elektromyografi, højhastighedsvideo af halsen, ansigtsvideo og lyd) og udvikler et Python-program til dataoptagelse. Du hjælper med optagesessioner med raske deltagere og patienter og er med til at forbehandle data og træne talegenkendelsesmod",
+  "deadlineAt": "2027-07-01T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "13d44826586f193c133853338816bd0a87f5081f": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "plus",
+  "hMin": 3,
+  "hMax": 3,
+  "skills": [
+   "Instagram",
+   "content-produktion",
+   "visuel formidling",
+   "skriftlig formidling",
+   "selvstændighed"
+  ],
+  "blurb": "Du udvikler og producerer indhold, især til Instagram, der viser studielivet, undervisningen og arrangementer på musikterapiuddannelsen. Du samarbejder med studerende og undervisere om opslag og holder dig opdateret på GDPR-reglerne for personer i videoer.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "b9d3ac5ee59106be496d56df964e9638016160d5": {
+  "fam": "health",
+  "sec": [
+   "social"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "psykiatrisk pleje",
+   "tværfagligt samarbejde",
+   "kontaktpersonsarbejde",
+   "deeskalering",
+   "samarbejdsevne"
+  ],
+  "blurb": "Du er kontaktperson for indlagte voksne med fx depression, angst, PTSD eller bipolar lidelse og støtter deres trivsel og behandling. Du deltager i tværfaglige samarbejdsmøder og faglige drøftelser, primært på aften- og weekendvagter.",
+  "deadlineAt": "2027-01-07T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "897f3ff7a59ecb93c6a74ff0237a61e2025366ea": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 10,
+  "skills": [
+   "tekstskrivning",
+   "grafisk design",
+   "fotoredigering",
+   "annonceopsætning på Meta",
+   "hjemmesideredigering"
+  ],
+  "blurb": "Du skriver tekster til sociale medier, nyhedsbreve og annoncer om kulturaktiviteter i Den Sorte Diamant og laver grafik og redigerer fotos. Du opsætter også annoncer på Meta og kvalitetssikrer og opdaterer indhold på hjemmesiden.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "arkitekt",
+   "design",
+   "kunst"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, arkitektur, kunst og design.",
+  "openToAll": false
+ },
+ "29c6e069fc7a2fbefd82719e7ad76d26a003f9ff": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "plus",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "service",
+   "kommunikation",
+   "fleksibilitet",
+   "ordenssans",
+   "biblioteksarbejde"
+  ],
+  "blurb": "Du hjælper brugerne på biblioteket, finder bøger til bestillinger og sætter bøger på plads. Du løser også praktiske og fysiske opgaver sammen med bibliotekarer og informationsspecialister.",
+  "deadlineAt": "2027-01-12T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "biblioteksvidenskab",
+   "informationsvidenskab",
+   "humaniora",
+   "litteraturvidenskab",
+   "historie",
+   "nordisk",
+   "kommunikation",
+   "pædagogik"
+  ],
+  "why": "Jobbet kræver god kommunikation og interesse for bøger og litteratur, hvilket passer til humanistiske og informationsfaglige uddannelser, men det er også åbent for de fleste studerende.",
+  "openToAll": true
+ },
+ "9ec4220c875a9ff525a03b0168dff87ff7a7be27": {
+  "fam": "education",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "ansvarsbevidsthed",
+   "tålmodighed",
+   "overholdelse af regler",
+   "serviceindstilling",
+   "it-grundlæggende"
+  ],
+  "blurb": "Du fører tilsyn ved skriftlige og mundtlige eksaminer, tjekker fremmøde, uddeler opgaver og sørger for, at regler og procedurer overholdes. Du kan også få gangvagt, hvor du holder ro omkring lokalerne.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "openToAll": true
+ },
+ "3cd6ac1d874dcba6379b376ab7c06d87bd510126": {
+  "fam": "education",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "ansvarsbevidsthed",
+   "tålmodighed",
+   "regelefterlevelse",
+   "serviceindstillethed",
+   "grundlæggende it"
+  ],
+  "blurb": "Du sikrer, at eksamener afvikles efter reglerne, fx ved at registrere fremmøde, uddele opgaver og læse op fra manuskript. Som gangvagt ved mundtlige eksaminer holder du ro omkring lokalerne og hjælper studerende inden for praktiske rammer.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "openToAll": true
+ },
+ "0b012be7172ab325227a1c358e8967add4a75665": {
+  "fam": "bi",
+  "sec": [
+   "public",
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 37,
+  "hMax": 37,
+  "skills": [
+   "kvantitativ analyse",
+   "kvalitativ analyse",
+   "surveydesign",
+   "rapportskrivning",
+   "eventafvikling"
+  ],
+  "blurb": "Du deltager i projekter fra design og dataindsamling til analyse, rapportering og lanceringsevents. Du arbejder i mindre teams på 1-3 projekter inden for et af seks vidensfelter.",
+  "deadlineAt": "2026-03-11T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for samfundsvidenskab.",
+  "openToAll": false
+ },
+ "32d59b60f318936936e09b452bbcf5db4a200da6": {
+  "fam": "marketing",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "skriftlig kommunikation",
+   "video og klip",
+   "lydproduktion",
+   "sociale medier",
+   "eventplanlægning"
+  ],
+  "blurb": "Du skriver artikler og historier om tænketankens projekter og partnerskaber og producerer indhold til sociale medier, primært LinkedIn. Du lærer at filme, klippe og producere lyd og video, og du hjælper med at planlægge og afholde events, bl.a. på Christiansborg og Folkemødet.",
+  "deadlineAt": "2026-03-11T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "901821866940faa8b9300a285b072d1eb57e3d79": {
+  "fam": "marketing",
+  "sec": [
+   "salesops",
+   "education"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [],
+  "blurb": "Gør en forskel, mens du bliver skarp til kommunikation og salg!",
+  "deadlineAt": "2027-01-31T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning."
+ },
+ "c33f105d4c60671f40054e3c368dbda2a28d3ea7": {
+  "fam": "marketing",
+  "sec": [
+   "education",
+   "salesops"
+  ],
+  "danish": "required",
+  "hMin": 9,
+  "hMax": 9,
+  "skills": [
+   "kommunikation",
+   "telefonsalg",
+   "dialog med mennesker",
+   "håndtering af afvisninger",
+   "dansk i tale og skrift"
+  ],
+  "blurb": "Du ringer til almindelige danskere og inviterer dem til at give en fast månedlig donation til Red Barnets arbejde. Du arbejder på aftenvagter mandag til torsdag kl. 16.30-21.00 i callcenteret i København.",
+  "deadlineAt": "2027-01-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "openToAll": true
+ },
+ "b6891b8211cc22257f8faa766b4d1392c4efbb6d": {
+  "fam": "bi",
+  "sec": [
+   "marketing",
+   "salesops"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "SQL",
+   "Python",
+   "dbt",
+   "Databricks",
+   "Microsoft Fabric"
+  ],
+  "blurb": "Du bygger og vedligeholder SQL-modeller i dbt og pipelines i Databricks, og laver semantiske modeller i Microsoft Fabric, som rapporter til privatforretningen bygger på. Du henter og leverer data via API'er og SFTP og undersøger datakvalitet og fejl.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "f405297ae3674a83b1cf93020427a53194125ace": {
+  "fam": "health",
+  "sec": [
+   "education",
+   "social"
+  ],
+  "danish": "plus",
+  "hMin": 5,
+  "hMax": 15,
+  "skills": [
+   "ansvarsbevidsthed",
+   "rollemodel",
+   "omsorg",
+   "pleje",
+   "leg og støtte"
+  ],
+  "blurb": "Du støtter børn og unge med funktionsnedsættelser i hverdagen, både med plejeopgaver og ved at lege og deltage i børnefællesskaber. Du arbejder fast hver anden weekend og får interne kurser.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, medicin og sundhed.",
+  "openToAll": false
+ },
+ "12ff29f618291a2214ac50948f488c456cc60b8c": {
+  "fam": "social",
+  "sec": [
+   "health"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "personlig pleje",
+   "omsorg",
+   "dokumentation",
+   "observation",
+   "samarbejde"
+  ],
+  "blurb": "Du støtter voksne med handicap i deres daglige rutiner, fx personlig pleje, madlavning og ledsagelse til aktiviteter. Du arbejder sammen med en erfaren kollega og dokumenterer observationer i botilbuddets system.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": true
+ },
+ "0fc92e76fe257471884d70e2ee5d01ffcae165e1": {
+  "fam": "social",
+  "sec": [
+   "health"
+  ],
+  "danish": "required",
+  "hMin": 3,
+  "hMax": 10,
+  "skills": [
+   "arbejde med børn med særlige b",
+   "empati",
+   "ansvarlighed",
+   "samarbejde",
+   "initiativ"
+  ],
+  "blurb": "Du er sammen med et barn med særlige behov i familiens hjem og laver aktiviteter eller er bare til stede, så resten af familien får en pause. Opgaverne tilpasses barnets interesser og funktionsniveau, og du får sparring fra en familiekonsulent.",
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, medicin og sundhed.",
+  "openToAll": true
+ },
+ "3d3c9e5954b23ee680448b91710e2ae92fec9e02": {
+  "fam": "education",
+  "sec": [
+   "public",
+   "social"
+  ],
+  "danish": "required",
+  "hMin": 13,
+  "hMax": 13,
+  "skills": [
+   "facilitering",
+   "mødeplanlægning",
+   "arbejde med unge",
+   "mundtlig og skriftlig kommunik",
+   "tovholderskab"
+  ],
+  "blurb": "Du er sekretær for Børne- og ungebyrådet, hvor du står for valgaktiviteter, planlægger og faciliterer møder og hjælper de unge med at udforme deres forslag. Du er også tovholder i et Senat, en ungdomsskolegruppe for unge med interesse for politik, og planlægger deres arrangementer om demokrati.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "openToAll": false
+ },
+ "56685d3d7769149ca489c44e27b08a3b2b468ffd": {
+  "fam": "engineering",
+  "sec": [
+   "bi",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 16,
+  "skills": [
+   "kvalitetskontrol",
+   "tekniske tegninger",
+   "måleudstyr",
+   "dokumentation",
+   "struktureret arbejde"
+  ],
+  "blurb": "Du kontrollerer leverandørvarer og færdigvarer ved stikprøver, måler mekaniske dele efter tegninger og tester instrumenter og forbrugsvarer. Du dokumenterer resultaterne og registrerer afvigelser efter faste testprocedurer.",
+  "deadlineAt": "2027-01-22T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "kemi",
+   "bioteknologi",
+   "biokemi",
+   "farmaci",
+   "materiale",
+   "maskin",
+   "mekanik",
+   "produktudvikling"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi, kemi og biotek, maskin og design.",
+  "openToAll": false
+ },
+ "11c43cd534cd043e1f45d08158d9e06b0b8f647b": {
+  "fam": "operations",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "montage",
+   "kvalitetskontrol",
+   "fingerfærdighed",
+   "præcision",
+   "dokumentation"
+  ],
+  "blurb": "Du monterer og samler instrumenter og komponenter, klargør dele til produktionen og laver visuel kvalitetskontrol af komponenter og færdige produkter. Du arbejder efter faste arbejdsinstruktioner og registrerer det udførte arbejde.",
+  "deadlineAt": "2027-01-22T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "bioteknologi",
+   "biokemi",
+   "farmaci",
+   "materiale",
+   "maskin",
+   "mekanik",
+   "produktudvikling"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for naturvidenskab, kemi og biotek, maskin og design.",
+  "openToAll": true
+ },
+ "f4b1367104b493f713f8ba14264db3d4a66b125f": {
+  "fam": "operations",
+  "sec": [
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "SAP",
+   "masterdatahåndtering",
+   "datakvalitet",
+   "industriel vedligeholdelse"
+  ],
+  "blurb": "Du kortlægger og renser tekniske vedligeholdelsesdata og masterdata fra fem produktionsfabrikker. Du opbygger udstyrshierarkier i SAP og dokumenterer datakvalitet og fremdrift i migreringen.",
+  "deadlineAt": "2027-01-19T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi, produktion og logistik.",
+  "openToAll": false
+ },
+ "d60b4f3f1a4d4f1f3faff3de1c7813f6b2060e83": {
+  "fam": "marketing",
+  "sec": [
+   "product"
+  ],
+  "danish": "required",
+  "hMin": 37,
+  "hMax": 37,
+  "skills": [
+   "skriftlig kommunikation",
+   "kreativ idéudvikling",
+   "SoMe-indhold",
+   "Adobe InDesign",
+   "flydende dansk"
+  ],
+  "blurb": "Du arbejder med PR, public affairs og intern kommunikation, bl.a. med at planlægge og udvikle indhold til sociale medier i billeder, lyd og video. Du kan også deltage i pressearbejde og i det politiske arbejde sammen med de ansvarlige kolleger.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "arkitekt",
+   "design",
+   "kunst"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "ff6895695f320830d5b61a0691101c21549e0bf6": {
+  "fam": "customer",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kommunikation",
+   "problemløsning",
+   "eventplanlægning",
+   "kundeservice",
+   "Office-pakken"
+  ],
+  "blurb": "Du hjælper Red Bulls event-team med planlægning og gennemførelse af events og støtter atletteamet i det daglige, fx med booking af rejser og hoteller. Du hjælper også med at aktivere partnerskaber ved tredjepartsevents og varetager kundeserviceopgaver.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføring",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "idrætsvidenskab",
+   "kommunikation",
+   "sportsvidenskab"
+  ],
+  "why": "Jobbet kombinerer markedsføring, eventplanlægning og kommunikation med arbejde tæt på sportens verden, hvilket passer til markedsføring, erhverv og idræt.",
+  "openToAll": false
+ },
+ "a256c6a1ca87498061d6f8814ccffd3d9103db85": {
+  "fam": "education",
+  "sec": [
+   "marketing",
+   "product"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Sociale medier"
+  ],
+  "blurb": "Brænder du for kommunikation, der gør en reel forskel? Vi søger en kreativ og initiativrig kommunikationsmedarbejder, der kan fange tidsånden og omsætte vores kernefortælling om ”hjælp til selvhjælp” til fængende indhold.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true,
+  "openToAll": true
+ },
+ "75910d74ad0591ccf8319577c6800dd6b56d56a4": {
+  "fam": "marketing",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "sociale medier",
+   "content-produktion",
+   "foto og video",
+   "redigering",
+   "community management"
+  ],
+  "blurb": "Du planlægger, producerer og publicerer content til sociale medier, nyhedsbrev, website og aktivitetskalender og står for drift af sociale medier og dialog med følgere. Du laver også plakater og andet analogt materiale og indsamler foto, video og historier fra aktiviteter i Havehuset.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "7a55927ab45f9220af5638443dc828a9fffcf3c4": {
+  "fam": "customer",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kundeservice",
+   "telefonbetjening",
+   "IT-systemer",
+   "struktureret arbejde",
+   "teamwork"
+  ],
+  "blurb": "Du booker kunders tider på værksted og besvarer deres spørgsmål om biler og services via telefon og online. Du arbejder i et team og lærer systemerne og vidensdatabaserne at kende gennem oplæring.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation.",
+  "openToAll": true
+ },
+ "cd6565536ede7c7968613c74a507779a3f79111e": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kodning",
+   "modellering",
+   "dataanalyse",
+   "automatisering",
+   "budgettering"
+  ],
+  "blurb": "Du udvikler og automatiserer modeller, processer og scenarieanalyser i Aktuariatet. Du bidrager til budgettering og aktuarmæssige analyser og undersøger data, så de kan bruges i forretningsbeslutninger.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "matematik-økonomi",
+   "matematik",
+   "aktuarvidenskab",
+   "datalogi",
+   "statistik",
+   "finansiel matematik",
+   "økonomi"
+  ],
+  "why": "Jobbet kræver analytiske og matematiske færdigheder samt kodning, som især matematik, aktuarfag og datalogi dækker.",
+  "openToAll": false
+ },
+ "0758995ec678765a22e6bbd572f3fca63f626c7d": {
+  "fam": "engineering",
+  "sec": [
+   "marketing",
+   "product"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Fast stilling Ansøgningsfrist: 01.02.2027 Arbejdssted: Horsens og Aarhus - KlostergadeGør kompleks faglig viden til kommunikation, der skaber resultaterHos Norconsult søger vi en tilbudsassistent, der kan styrke vores…",
+  "deadlineAt": "2027-02-01T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "arkitekt",
+   "design",
+   "kunst",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, arkitektur, kunst og design, teknik og teknologi."
+ },
+ "cd70c1a12bcba37a79a32996bd9ee4449f84f3fe": {
+  "fam": "education",
+  "sec": [
+   "engineering",
+   "research"
+  ],
+  "danish": "required",
+  "hMin": 7,
+  "hMax": 15,
+  "skills": [
+   "undervisning",
+   "naturvidenskabelige forsøg",
+   "formidling",
+   "sikkerhedsprocedurer",
+   "dansk skriftlig og mundtlig"
+  ],
+  "blurb": "Du underviser skoleklasser fra 3. klasse til gymnasiet i spildevandsrensning, vandets kredsløb og klimatilpasning med oplæg, forsøg og gruppeøvelser. Du tager imod gæster, gennemgår sikkerhedsreglerne og viser dem rundt på renseanlægget.",
+  "deadlineAt": "2027-01-25T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "miljø",
+   "energi",
+   "klima",
+   "bæredygtig"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, naturvidenskab, klima, miljø og energi.",
+  "openToAll": false
+ },
+ "c605e535bb5e8a6039460ccb9d513498b404b8fb": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig kommunikation",
+   "vejledning",
+   "sagsbehandling",
+   "kundeservice",
+   "kvalitetsbevidsthed"
+  ],
+  "blurb": "Du besvarer henvendelser og vejleder brugere på skrift og ved personligt fremmøde, håndterer post og støtter sagsbehandlere med lettere sagsbehandling på ophold- og passager. Du kan også behandle aktindsigtsanmodninger og udføre kopierings- og scanningsopgaver.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, jura, humaniora.",
+  "openToAll": false
+ },
+ "de3771d19553d434f6157b3413979256cca00ccf": {
+  "fam": "operations",
+  "sec": [
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Power BI",
+   "Excel",
+   "dataanalyse",
+   "problemløsning",
+   "SharePoint"
+  ],
+  "blurb": "Du analyserer data for at finde flaskehalse i installation og idriftsættelse af havvindmøller og laver Power BI-rapporter om projektstatus og KPI'er. Du er også med til at udvikle SharePoint-kanalen, så best practice deles på tværs af virksomheden.",
+  "deadlineAt": "2027-01-03T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "industriel produktion",
+   "produktionsteknologi",
+   "maskinteknik",
+   "teknologibaseret forretningsudvikling",
+   "erhvervsøkonomi",
+   "logistik",
+   "supply chain management",
+   "industriel økonomi"
+  ],
+  "why": "Jobbet kræver analyse af procesdata og forståelse for produktion og projektstyring, hvilket passer til ingeniør- og produktionsuddannelser samt forretningsuddannelser med fokus på drift og processer.",
+  "openToAll": false
+ },
+ "371bb0f0c659d23d5562cb872a277e0fe609319b": {
+  "fam": "sustain",
+  "sec": [
+   "legal",
+   "operations"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "EU-lovgivning",
+   "dokumentation",
+   "dataindsamling",
+   "struktureret arbejde",
+   "formidling"
+  ],
+  "blurb": "Du sætter dig ind i EU's nye emballageforordning og kortlægger, hvad kravene betyder for virksomheden. Du hjælper med at opbygge dokumentation, datastruktur og processer og koordinerer med leverandører.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsøkonomi",
+   "cand.merc",
+   "miljøteknologi",
+   "miljøvidenskab",
+   "kemi",
+   "maskinteknik"
+  ],
+  "why": "Jobbet kræver forståelse for lovgivning, dokumentation og miljøkrav, som juridiske, økonomiske og miljøfaglige uddannelser arbejder med.",
+  "openToAll": false
+ },
+ "d6d3b0e94074146d394ffd79a5e9f14de56323c2": {
+  "fam": "finance",
+  "sec": [
+   "salesops"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "bogføring",
+   "afstemninger",
+   "controlling",
+   "rapportering",
+   "D365"
+  ],
+  "blurb": "Du laver bogføring, løn- og momsafstemninger og kontrol af standard cost på lageret i finansteamet. Du deltager også i revision, rapportering til myndigheder og AI-optimering af økonomiarbejdet.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "91aa8d21459489cb917536d666bef5b9d74847d7": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "AI",
+   "procesautomatisering",
+   "Excel",
+   "økonomisk forståelse",
+   "problemløsning"
+  ],
+  "blurb": "Du automatiserer gentagne opgaver i bogholderi og økonomiafdeling med AI, fx kontroltjek af arbejdsordrer, månedsrapportering og fakturering. Du arbejder tæt sammen med virksomhedens CFO.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision.",
+  "openToAll": false
+ },
+ "2314823688ab6afa57bac95e5d4a8b718d05fd61": {
+  "fam": "customer",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "AI-løsninger",
+   "automatisering",
+   "Microsoft 365",
+   "Copilot",
+   "undervisning"
+  ],
+  "blurb": "Du holder eksisterende AI-løsninger og automatiseringer ved lige og bygger nye løsninger, der gør kollegers opgaver nemmere. Du underviser også kollegerne i at bruge AI og Copilot i deres hverdag.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "miljø",
+   "energi",
+   "klima",
+   "bæredygtig"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for klima, miljø og energi.",
+  "openToAll": false
+ },
+ "3e33bee33ccb1b10e222b2d6c4558fb716bbbfe9": {
+  "fam": "social",
+  "sec": [
+   "operations",
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "analyse",
+   "skriftlig formidling",
+   "Excel",
+   "SurveyXact",
+   "dataindsamling"
+  ],
+  "blurb": "Du skriver nyheder og opsummeringer af forskning, opdaterer håndbøger og vejledninger og laver litteratursøgning om vold i nære relationer. Du hjælper også med dataindsamling i SurveyXact og Excel samt praktiske opgaver til møder, kurser og aktiviteter for kvinder, børn og familier.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, humaniora, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "1f81e1a1b0d75e47891ff88dad23724d85bed766": {
+  "fam": "hr",
+  "sec": [
+   "operations",
+   "software"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "HR-administration",
+   "HR-systemer",
+   "kundeservice",
+   "intranetredigering",
+   "fortrolighed"
+  ],
+  "blurb": "Du besvarer henvendelser fra ledere og medarbejdere i HR Helpdesk og håndterer HR-administration, fx kontrakter og opsigelser. Du opdaterer HR-indhold på intranettet og hjælper med at digitalisere HR-processer.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "hr",
+   "human resource"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, HR.",
+  "openToAll": false
+ },
+ "480d7f36f756111185166bccaae42055a18b7927": {
+  "fam": "salesops",
+  "sec": [
+   "marketing",
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 20,
+  "hMax": 20,
+  "skills": [
+   "CRM",
+   "marketing automation",
+   "kampagnekoordinering",
+   "dataanalyse",
+   "digitale værktøjer"
+  ],
+  "blurb": "Du hjælper med at planlægge, producere og følge op på CRM-kampagner og automatiserede kunderejser på tværs af e-mail, sms og app. Du arbejder også med leads til salgsorganisationen og tester kampagner og flows i marketing automation-platforme.",
+  "deadlineAt": "2027-01-17T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, sprog og kommunikation, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "fd0859ba8822dbe5c6d46845d39d50c4957f1a1c": {
+  "fam": "marketing",
+  "sec": [
+   "finance",
+   "engineering"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig kommunikation",
+   "struktur og overblik",
+   "koordinering på tværs af teams",
+   "dansk og engelsk",
+   "PowerPoint og SharePoint"
+  ],
+  "blurb": "Du hjælper med at ensrette og strukturere kommunikationen fra Public Cloud-området, både internt og over for kunder. Du laver præsentationer, nyheder og informationsmateriale og er med til at planlægge workshops om cloud.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, teknik og teknologi.",
+  "openToAll": false
+ },
+ "32864f6c5f494054c5f161f4094b2c29adb9f596": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "finansielle analyser",
+   "budgettering",
+   "forecasting",
+   "skriftlig og mundtlig kommunik"
+  ],
+  "blurb": "Du medvirker i månedsgennemgange og budgetopfølgning og hjælper med forecasts, budgetter og finansielle analyser. Du vedligeholder finansielle databaser og Excel-modeller og kan indgå i ad hoc-opgaver på tværs af organisationen.",
+  "deadlineAt": "2027-01-17T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "business",
+   "marketing",
+   "markedsføring",
+   "handel",
+   "global business",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, marketing og business, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "68da4030b4c288306208d4d19d52d814585b0f02": {
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "hr"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "R",
+   "Python",
+   "CDISC",
+   "statistisk programmering",
+   "dokumentation"
+  ],
+  "blurb": "Du hjælper Clinical and Statistical Programming med at udvikle og teste små interne værktøjer i R eller Python og arbejder med CDISC-metadata. Du laver også kvalitetskontrol af programmeringsoutput og hjælper med QMS-dokumenter og forberedelse til audits.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "statistik",
+   "biostatistik",
+   "bioinformatik",
+   "data science",
+   "biotek",
+   "matematik"
+  ],
+  "why": "Jobbet kræver statistisk programmering og interesse for data i en klinisk kontekst, hvilket passer godt til datalogi, statistik og biostatistik.",
+  "openToAll": false
+ },
+ "838b2bec5873fff8a7e158144fb71319713de7a7": {
+  "fam": "finance",
+  "sec": [
+   "marketing",
+   "logistics"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "Excel",
+   "Power BI",
+   "dataanalyse",
+   "rapportering",
+   "analytisk tankegang"
+  ],
+  "blurb": "Du indsamler og kontrollerer merchandise-budgetter på tværs af regioner og følger op på salg, lagerniveauer og nøgletal. Du vedligeholder rapporter til budget- og OTB-processen og laver præsentationer til tværfaglige møder.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "business",
+   "marketing",
+   "markedsføring",
+   "handel",
+   "global business",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, marketing og business, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "36bd25977a27e6814c1c6b6ac5bbfaf3d06191c0": {
+  "fam": "software",
+  "sec": [
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 20,
+  "hMax": 20,
+  "skills": [
+   "IT security",
+   "data protection",
+   "CMDB data quality",
+   "risk management",
+   "compliance"
+  ],
+  "blurb": "Du følger op på Business Impact Assessments og IT Security Maturity Assessments og vedligeholder datakvaliteten i CMDB. Du hjælper også med databeskyttelse, herunder dataklassificering, og med dokumentation for IT-sikkerhedsstyringen.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, naturvidenskab.",
+  "openToAll": false
+ },
+ "01863edcc2ed6efc5734dfcbbc7a08e1da32ed73": {
+  "fam": "engineering",
+  "sec": [],
+  "danish": "required",
+  "hMin": 7,
+  "hMax": 8,
+  "skills": [
+   "Excel",
+   "databehandling",
+   "ERP-systemer",
+   "SharePoint",
+   "dokumentation"
+  ],
+  "blurb": "Du laver træberegninger og dokumentation til DGNB-projekter og bearbejder data til brugbar dokumentation. Du koordinerer opgaver med kolleger i salg, produktion og miljø samt med eksterne partnere.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "miljø",
+   "energi",
+   "klima",
+   "bæredygtig"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, teknik og teknologi, klima, miljø og energi.",
+  "openToAll": false
+ },
+ "74b314c76e9ffc3e51353d3d55a04d183e7b24ee": {
+  "fam": "engineering",
+  "sec": [],
+  "danish": "required",
+  "hMin": 7,
+  "hMax": 8,
+  "skills": [
+   "Excel",
+   "dataanalyse",
+   "dokumentation",
+   "ERP-systemer",
+   "SharePoint"
+  ],
+  "blurb": "Du udarbejder træberegninger og dokumentation til DGNB-projekter og omsætter data til brugbar dokumentation. Du optimerer også processerne for træberegningerne og koordinerer opgaver med kolleger i salg, produktion og miljøafdelingen.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "miljø",
+   "energi",
+   "klima",
+   "bæredygtig"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, teknik og teknologi, klima, miljø og energi.",
+  "openToAll": false
+ },
+ "d284131a2700180acdae72e4323269f3c5e11404": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Excel",
+   "budgettering",
+   "forecasting",
+   "finansielle analyser",
+   "PowerPoint"
+  ],
+  "blurb": "Du hjælper med økonomisk rapportering, budgettering og forecasting og laver finansielle analyser og beslutningsgrundlag til forretningen. Du kvalitetssikrer økonomiske data og vedligeholder Excel-modeller og rapporter.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "business",
+   "marketing",
+   "markedsføring",
+   "handel",
+   "global business",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, marketing og business, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "ccf7112be022bc14ada9642d6a66370be7881c00": {
+  "fam": "hr",
+  "sec": [
+   "software",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 10,
+  "hMax": 10,
+  "skills": [
+   "Linux",
+   "systemadministration",
+   "serverhardware",
+   "virtualisering",
+   "konfigurationsstyring"
+  ],
+  "blurb": "Du opretter og supporterer brugere på ESS' HPC-cluster og udskifter fx diske og hukommelsesmoduler i serverne. Du arbejder også med virtualiseringssystemer og deployment- og konfigurationsværktøjer.",
+  "deadlineAt": "2027-01-21T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "40af8df76cd474c933f888314a24a49e28618871": {
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "logistics"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "Løn",
+   "R"
+  ],
+  "blurb": "Søg herCustomer Coordinator til Danmarks største erhvervshavnVil du have en central rolle på en arbejdsplads, hvor hverdagen er tæt på den maritime drift og den internationale handel?",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration."
+ },
+ "9a0f9cef86bfc880256c72ac839cb315910fbee0": {
+  "fam": "marketing",
+  "sec": [
+   "product",
+   "research"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Adobe Photoshop",
+   "InDesign",
+   "Microsoft Office",
+   "tidsstyring",
+   "projektstyring"
+  ],
+  "blurb": "Du redigerer og laver marketingmaterialer, fx ved at tilpasse billeder og lave statiske og animerede bannerannoncer. Du hjælper også med at koordinere kampagner og nye produkter.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "arkitekt",
+   "design",
+   "kunst",
+   "kemi",
+   "bioteknologi",
+   "biokemi",
+   "farmaci",
+   "materiale"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, arkitektur, kunst og design, kemi og biotek.",
+  "openToAll": false
+ },
+ "74633091aea6f1707f778fb41385c619c1e91f3b": {
+  "fam": "engineering",
+  "sec": [],
+  "danish": "required",
+  "hMin": 7,
+  "hMax": 8,
+  "skills": [
+   "Excel",
+   "dataanalyse",
+   "dokumentation",
+   "ERP-systemer",
+   "SharePoint"
+  ],
+  "blurb": "Du udarbejder træberegninger og dokumentation til DGNB-projekter og omsætter data til brugbar dokumentation. Du optimerer processerne omkring træberegninger og koordinerer opgaver med Sales, Produktion og Miljø.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "miljø",
+   "energi",
+   "klima",
+   "bæredygtig"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, teknik og teknologi, klima, miljø og energi.",
+  "openToAll": false
+ },
+ "1bf2040c440a609b364f060ac33a8c8861c027f0": {
+  "fam": "legal",
+  "sec": [
+   "engineering"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "lovfortolkning",
+   "juridisk informationssøgning",
+   "skriftlig formulering",
+   "forvaltningsret",
+   "selvstændigt ansvar"
+  ],
+  "blurb": "Du hjælper jurateamet i Vej- og Brokontoret med borgerhenvendelser, aktindsigter og juridiske notater, lovforslag og bekendtgørelser. Du får også selvstændige ansvarsområder inden for lovfortolkning og juridisk research.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab",
+   "byggeri",
+   "bygning",
+   "anlæg",
+   "konstruktør",
+   "byggeteknologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura, samfundsvidenskab, byggeri og konstruktion.",
+  "openToAll": false
+ },
+ "b5a278cde46b672568ef11e69c42cf45e8d70b02": {
+  "fam": "customer",
+  "sec": [
+   "operations",
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Excel",
+   "Referatskrivning",
+   "Projektkoordinering",
+   "ProjectWise",
+   "Maconomy"
+  ],
+  "blurb": "Du koordinerer møder, skriver referater og holder styr på projektmateriale og dokumenter i projektplatforme. Du henter data fra Maconomy og laver oversigter i Excel til projektteamets arbejde.",
+  "deadlineAt": "2027-01-17T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "bygningsingeniør",
+   "civilingeniør",
+   "bygningsdesign",
+   "planlægning",
+   "erhvervsøkonomi",
+   "ha"
+  ],
+  "why": "Jobbet kræver forståelse for anlægsprojekter, dokumenthåndtering og data, hvilket passer til ingeniør- og planlægningsfag.",
+  "openToAll": false
+ },
+ "38467da95fcb4771c184016378db8c761f6493b5": {
+  "fam": "customer",
+  "sec": [
+   "salesops"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kundeservice",
+   "salg",
+   "rådgivning",
+   "flydende norsk",
+   "kommunikation"
+  ],
+  "blurb": "Du besvarer kundehenvendelser pr. telefon, chat og e-mail og hjælper kunderne med at finde de rigtige hvidevarer. Du håndterer også spørgsmål om ordrer, levering, retur og reklamation og arbejder med salg og merfordel.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "markedsføring",
+   "kommunikation",
+   "handelsøkonomi",
+   "international handel"
+  ],
+  "why": "Jobbet kombinerer kundeservice, rådgivning og salg, hvilket kræver gode kommunikationsevner og en forståelse for handel, som kan opnås på mange uddannelser.",
+  "openToAll": true
+ },
+ "ad3abcdcc445ec9c4e7f49e7e554808214ed1664": {
+  "fam": "hr",
+  "sec": [],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "LinkedIn-search",
+   "kandidatscreening",
+   "markedsanalyse",
+   "datakvalitet",
+   "kommunikation"
+  ],
+  "blurb": "Du undersøger virksomheder, brancher og kandidatmarkeder og finder relevante kandidater via LinkedIn og andre searchværktøjer. Du analyserer kandidatprofiler, dokumenterer kandidatdata og bidrager til rekrutteringsprocesser sammen med konsulenter.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "psykologi",
+   "organisationspsykologi",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "human resource management",
+   "sociologi"
+  ],
+  "why": "Rekruttering kræver indsigt i virksomheder, arbejdsmarkedet og menneskers kompetencer, som især samfundsvidenskabelige og erhvervsøkonomiske uddannelser træner.",
+  "openToAll": false
+ },
+ "c317c70185e1264c00bab0e4178fc5a00211b4a6": {
+  "fam": "procurement",
+  "sec": [
+   "research",
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "Copilot og AI-værktøjer",
+   "Dataanalyse",
+   "Kommunikation på dansk og enge"
+  ],
+  "blurb": "Du vedligeholder leverandør- og indkøbsdata, understøtter spend-analyser og besparelsesberegninger og hjælper med kontraktadministration, fx fortrolighedsaftaler og opfølgning på kontraktudløb. Du laver også markedsresearch om potentielle leverandører og udarbejder præsentationer og skabeloner.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations",
+   "kemi",
+   "bioteknologi",
+   "biokemi",
+   "materiale"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed, samfundsvidenskab, produktion og logistik.",
+  "openToAll": false
+ },
+ "df1896bdce3c8c15e3c6a59f46047d971b3699f8": {
+  "fam": "marketing",
+  "sec": [
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig kommunikation",
+   "koordinering",
+   "sekretariatsarbejde",
+   "tastaturfærdighed",
+   "foto- og videoproduktion"
+  ],
+  "blurb": "Du skriver nyheder og kommunikationsmateriale til styrelsens intranet og hjemmeside og hjælper med at producere foto og video. Du betjener også direktionen med postkasser, bestillinger, møde- og materialeforberedelse.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "17ba6b942e5b5f71dad4e3393464dc573e146d65": {
+  "fam": "software",
+  "sec": [
+   "engineering",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "it-sikkerhed",
+   "sikkerhedsarkitektur",
+   "risikovurdering",
+   "ISO27001",
+   "compliance"
+  ],
+  "blurb": "Du hjælper med at stille og vurdere it-sikkerhedskrav og rådgiver projekter, leverandører og systemejere om sikkerhedsforanstaltninger. Du deltager også i sikkerhedsreviews, sårbarhedsanalyser, udarbejdelse af sikkerhedskrav til udbud og aktindsigtssager.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "54cc96f18b267f90bb853d47fda6e9c176fead85": {
+  "fam": "marketing",
+  "sec": [
+   "pmo",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Power BI",
+   "PowerPoint",
+   "dataanalyse",
+   "skriftlig formidling",
+   "informationssikkerhed"
+  ],
+  "blurb": "Du analyserer data fra sikkerhedskampagner og laver statusoversigter og præsentationer. Du hjælper også med at udvikle kommunikationsmateriale, e-læringskurser og kurser om informationssikkerhed samt med at besvare henvendelser og holde styr på frister.",
+  "deadlineAt": "2027-01-14T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "493a9de909065ec287977b22e794b100bd6c7b23": {
+  "fam": "software",
+  "sec": [
+   "marketing",
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "projektkoordinering",
+   "PowerPoint",
+   "Excel",
+   "indholdsproduktion",
+   "engelsk"
+  ],
+  "blurb": "Du hjælper IT PMO og Service Ownership med at vedligeholde projektdata, statusrapporter og dashboards samt dokumentation om IT-services. Du laver også præsentationer, korte videoer og opdateringer til intranettet.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "kommunikation",
+   "informationsvidenskab",
+   "business it",
+   "medievidenskab",
+   "it-økonomi"
+  ],
+  "why": "Jobbet kombinerer projektkoordinering, informationsstyring og kommunikation, og det passer derfor til forretnings- og kommunikationsuddannelser.",
+  "openToAll": false
+ },
+ "9359c65778dfc3351c28df85e0117c35d3fec716": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 3,
+  "hMax": 3,
+  "skills": [
+   "Instagram",
+   "contentproduktion",
+   "visuel formidling",
+   "skriftlig formidling",
+   "GDPR"
+  ],
+  "blurb": "Du laver opslag, stories og reels, primært på Instagram, der viser studiehverdagen, faglige aktiviteter og arrangementer på musikuddannelsen. Du samarbejder med studerende og undervisere om indholdet og holder dig opdateret på GDPR-regler for brug af personer i videoer.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "arkitekt",
+   "design",
+   "kunst",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, arkitektur, kunst og design.",
+  "openToAll": false
+ },
+ "9737ddcf047416208a66a9409f135ae649cfce07": {
+  "fam": "software",
+  "sec": [
+   "engineering"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Windows",
+   "Microsoft 365",
+   "brugersupport",
+   "Entra ID",
+   "Intune"
+  ],
+  "blurb": "Du yder brugersupport til kollegaer på pc, mobil, Microsoft 365 og printere og klargør udstyr til nye medarbejdere. Du hjælper også med brugeroprettelser, adgange og rettigheder og dokumenterer løsninger, så teamet kan bruge dem.",
+  "deadlineAt": "2027-01-17T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": false
+ },
+ "00eade0f76c7676da7a3ffc1e21ef5766ff1a474": {
+  "fam": "marketing",
+  "sec": [
+   "software"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "PowerPoint",
+   "Microsoft Office",
+   "engelsk",
+   "kampagnekoordinering",
+   "visuel kommunikation"
+  ],
+  "blurb": "Du hjælper Global Brand Manager med at koordinere markedsføringen af HITMAN World of Assassination. Du laver præsentationer og markedsføringsmaterialer og samarbejder med interne teams og eksterne partnere.",
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business.",
+  "openToAll": false
+ },
+ "371dc26ebd319e3105f35ba0b5f5a3e40beffb51": {
+  "fam": "education",
+  "sec": [
+   "social"
+  ],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 10,
+  "skills": [],
+  "blurb": "Lunden søger en pædagog med afdelingslederfunktion til vores vuggestueBrænder du for de yngste børn, og har du samtidig lyst til at være med til at sætte den faglige retning?",
+  "deadlineAt": null,
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning."
+ },
+ "37e76eee14956bc0fcd645c690f0e3c28167733a": {
+  "fam": "health",
+  "sec": [
+   "bi",
+   "finance"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "Power BI",
+   "statistik og kvantitativ metod",
+   "AI til analyser"
+  ],
+  "blurb": "Du laver analyser og rapporter ud fra organisationens BI-data, fx medlemsdata og performanceresultater, og formidler resultaterne til ledelse og afdelinger. Du deltager i udviklingsprojekter, surveys og analyser, der understøtter organisationens politiske interessevaretagelse.",
+  "deadlineAt": "2027-01-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, medicin og sundhed, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "099ca5ecc92c254e8935f1d39a066b0cc2930cda": {
+  "fam": "education",
+  "sec": [
+   "social"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "rolig adfærd",
+   "omsorg",
+   "personlig pleje",
+   "tegn-til-tale (ASK)",
+   "mødestabilitet"
+  ],
+  "blurb": "Du støtter børn og unge med nedsat funktionsevne og autisme i daglige rutiner, måltider og personlig pleje samt aktiviteter i roligt tempo. Du skaber faste rammer og bruger piktogrammer og tegn-til-tale.",
+  "deadlineAt": "2027-01-05T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "openToAll": true
+ },
+ "e02c0d1433a56482db946a59a93953acd3fc2e82": {
+  "fam": "legal",
+  "sec": [
+   "software"
+  ],
+  "danish": "no",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "juridisk research",
+   "kontraktudkast",
+   "GDPR",
+   "Microsoft Office",
+   "skriftlig engelsk"
+  ],
+  "blurb": "Du hjælper Legal Services med at udarbejde og vedligeholde standardaftaler som NDA'er og samarbejdsaftaler, laver juridisk research og støtter GDPR- og compliancearbejdet. Du arbejder også med lejeretlige spørgsmål for et studiekollegium i Odense og løser administrative opgaver.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura, teknik og teknologi.",
+  "openToAll": false
+ },
+ "02bdc75d10d68af38e9324d725af79c9cc52fd31": {
+  "fam": "social",
+  "sec": [],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "Dokumentation"
+  ],
+  "blurb": "Er du vild med sport, leg, gaming eller kreative aktiviteter? Og har du lyst til at bruge dine interesser til at skabe gode oplevelser og fællesskaber for børn og unge?",
+  "deadlineAt": "2027-01-16T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true
+ },
+ "1c87771ae0575222816fa7312174ec4fcea07366": {
+  "fam": "bi",
+  "sec": [
+   "software",
+   "finance"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "SQL",
+   "Power BI",
+   "VBA",
+   "dataanalyse"
+  ],
+  "blurb": "Du laver kvantitative og kvalitative analyser af afkastdata og koordinerer ændringer til investeringsretningslinjer for investeringsforeninger. Du hjælper med at sikre ESG-retningslinjer hos porteføljeforvaltere og arbejder med at automatisere arbejdsgange.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "ca6eb11e20684f9a21e3ecae1e8cdaa1bd0e04c7": {
+  "fam": "finance",
+  "sec": [
+   "operations",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "økonomisk analyse",
+   "budget og regnskab",
+   "SAP",
+   "årsregnskab"
+  ],
+  "blurb": "Du laver økonomiske analyser i Excel om kommunens budget og regnskab og hjælper med opfølgning i økonomisystemet SAP. Du bidrager også til årsregnskab, likviditetsovervågning og ad hoc-opgaver i teamet.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "ec5a7abd513862d351f91a8623f58e6b97ba8b3e": {
+  "fam": "public",
+  "sec": [
+   "finance",
+   "operations"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "økonomisk analyse",
+   "budgetlægning",
+   "samarbejde",
+   "struktureret arbejde"
+  ],
+  "blurb": "Du udarbejder budgetpublikationer, laver økonomiske beregninger og analyser og hjælper med notater og beslutningsgrundlag til politiske forhandlinger. Du arbejder også i kommunens økonomisystem og i budgetprocessen.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "adc139e8a5b26a08368819e738727f4be3ecdff4": {
+  "fam": "public",
+  "sec": [
+   "social",
+   "finance"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "skriftlig kommunikation",
+   "mundtlig kommunikation",
+   "analyse",
+   "Excel",
+   "PowerPoint"
+  ],
+  "blurb": "Du laver analyser og desktop studies, hjælper med den årlige tryghedsundersøgelse og afrapportering af Sikker By-budgettet og svarer på borgerhenvendelser. Du deltager i og faciliterer møder, skriver referater og laver præsentationer for teamet.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for humaniora, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "2f3509ae764a751f527171f2845d3df93152122a": {
+  "fam": "operations",
+  "sec": [
+   "finance"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "datahåndtering",
+   "skriftlig kommunikation på dan",
+   "detaljeorientering",
+   "præsentationsmaterialer",
+   "vedligeholdelse af interne sys"
+  ],
+  "blurb": "Du hjælper Cash Management-teamet med kundetilbud, præsentationsmateriale og markedsdata til kundedialoger. Du koordinerer også mellem interne teams, håndterer rutineforespørgsler og vedligeholder kunde- og pipelineoplysninger.",
+  "deadlineAt": "2027-01-06T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "59928a202ae70ce0dcceea0500cc9021ecb79cd3": {
+  "fam": "customer",
+  "sec": [
+   "finance"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kunderådgivning",
+   "kommunikation",
+   "relationsopbygning",
+   "digitale værktøjer",
+   "løsningsorientering"
+  ],
+  "blurb": "Du rådgiver bankens kunder om boligfinansiering, daglig økonomi og forsikring og bruger digitale løsninger i kundesamtalerne. Du arbejder i et rådgivningsteam i enten Advisory Network eller Daily Banking.",
+  "deadlineAt": "2027-02-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "089fbc4cb7a8fa51b339e69c0d0350875fd0a088": {
+  "fam": "customer",
+  "sec": [
+   "finance"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kundrådgivning",
+   "kommunikation",
+   "relationsopbygning",
+   "digitale værktøjer",
+   "løsningsorientering"
+  ],
+  "blurb": "Du deltager i kundesamtaler om boligfinansiering, daglig økonomi og forsikring og bruger digitale løsninger til at gøre kundernes økonomi lettere at overskue. Du opbygger kunderelationer og bidrager til dialoger, der giver kunderne økonomisk tryghed.",
+  "deadlineAt": "2027-02-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "8db4f600645e07bdd3b43aac19c0bcce8a0fa4e7": {
+  "fam": "hr",
+  "sec": [
+   "pmo",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 20,
+  "skills": [
+   "HR-processer",
+   "rekruttering",
+   "PowerPoint",
+   "Excel",
+   "surveyanalyse"
+  ],
+  "blurb": "Du arbejder med at udvikle og support HR-processer, onboarding og rekrutteringsopgaver i ledelsesteamet. Du analyserer surveydata om engagement og trivsel, laver PowerPoint-præsentationer og varetager kontoropgaver og events.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "hr",
+   "human resource"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for HR.",
+  "openToAll": false
+ },
+ "5ec8ed706563de5bb63b25f3113d9fb4f206b094": {
+  "fam": "hr",
+  "sec": [
+   "social",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "rekruttering",
+   "stakeholder management",
+   "kommunikation",
+   "koordinering af flere opgaver",
+   "dansk og engelsk"
+  ],
+  "blurb": "Du hjælper med at rekruttere lærlinge, elever og timelønnede produktionsmedarbejdere til LEGO's fabrikker i Billund. Du står selv for screening, interviews og jobtilbud i nogle rekrutteringsforløb.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations",
+   "hr",
+   "human resource"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for produktion og logistik, HR.",
+  "openToAll": false
+ },
+ "7dbd1f433be1bd45d456d6d5bc1d8e527b273481": {
+  "fam": "marketing",
+  "sec": [
+   "social"
+  ],
+  "danish": "no",
+  "hMin": 20,
+  "hMax": 20,
+  "skills": [
+   "Excel",
+   "Power BI",
+   "PowerPoint",
+   "SharePoint",
+   "kommunikation"
+  ],
+  "blurb": "Du vedligholder listen over eksterne kreative bureauer og laver dataanalyser af NPS-målinger, leverancer og udgifter for at finde forbedringsmuligheder. Du hjælper også med præsentationer, rapporter og påmindelser til kolleger i Our LEGO Agency.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi.",
+  "openToAll": false
+ },
+ "3f1d69313310dbbccf50b75d125700a6aa2ad11d": {
+  "fam": "marketing",
+  "sec": [
+   "software"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "CMS",
+   "SEO",
+   "Excel",
+   "webanalyse",
+   "dansk skrivning"
+  ],
+  "blurb": "Du opretter, opdaterer og kvalitetssikrer indhold på pfa.dk og PFA's øvrige digitale platforme og er med til at rydde op i gammelt indhold. Du gør indholdet lettere at finde i søgemaskiner og AI-tjenester og analyserer, hvordan det performer, så du kan foreslå forbedringer.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "169f4933ebef3912d60f51710d6c809414165745": {
+  "fam": "product",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "videoredigering",
+   "fotografi",
+   "webinarafvikling",
+   "indholdsplanlægning",
+   "Premiere Pro"
+  ],
+  "blurb": "Du planlægger og afvikler webinarer og videooptagelser og klargør fotos og korte videoer til PFA's digitale kanaler. Du følger også op på visninger og klik og kommer med idéer til at engagere kunderne.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "arkitekt",
+   "design",
+   "kunst"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, arkitektur, kunst og design.",
+  "openToAll": false
+ },
+ "3a5ca2442575cb4e706d4943f93ec83b33c54461": {
+  "fam": "engineering",
+  "sec": [
+   "public",
+   "software"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "analytiske færdigheder",
+   "Excel",
+   "PowerPoint",
+   "kommunikation på dansk og enge",
+   "tværfagligt samarbejde"
+  ],
+  "blurb": "Du finder relevante testpersoner i databasen, kontakter dem og holder indledende samtaler, så de kan deltage i audiologiske studier. Du måler audiogrammer, laver otoskopi, udfører mindre audiologiske forsøg og vedligeholder databasen og arkivet.",
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi.",
+  "openToAll": false
+ },
+ "213a4135c6e703da23d249e03daf0176b5557f5c": {
+  "fam": "marketing",
+  "sec": [
+   "finance",
+   "pmo"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "dataanalyse",
+   "skriftlig formidling",
+   "visuel kommunikation"
+  ],
+  "blurb": "Du laver forretnings- og ad hoc-analyser, fx pipeline-, hitrate- og segmentanalyser, og bidrager til KPI-rapportering og prognoser. Du udarbejder også præsentationer, nyhedsbreve og marketingmateriale til partnerkanaler.",
+  "deadlineAt": "2027-01-06T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "markedsføringsøkonomi",
+   "kommunikation",
+   "matematik-økonomi",
+   "statistik",
+   "data science"
+  ],
+  "why": "Jobbet kombinerer dataanalyse og forretningsforståelse med kommunikation og markedsføring, så økonomi- og kommunikationsuddannelser passer godt.",
+  "openToAll": false
+ },
+ "a71c94169ef0c9429c95952eb5d0c181294382f9": {
+  "fam": "legal",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "sagsbehandling",
+   "juridisk analyse",
+   "aktindsigt",
+   "samarbejde",
+   "sikkerhedsgodkendelse"
+  ],
+  "blurb": "Du besvarer aktindsigter og behandler tilholdssager i ledelsessekretariatet på hovedstationen i Esbjerg. Jobbet giver indblik i fuldmægtigarbejdet inden for Justitsministeriets område.",
+  "deadlineAt": "2026-12-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura.",
+  "openToAll": false
+ },
+ "cbfb8330d9517bdbba7c03d344c03b5cc227d3dc": {
+  "fam": "marketing",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 14,
+  "skills": [
+   "tekstforfatning",
+   "kommunikationsplaner",
+   "sociale medier",
+   "intern kommunikation",
+   "målgruppetilpasning"
+  ],
+  "blurb": "Du skriver tekster og laver kommunikationsplaner for Ungeløftet og Hovedstadens Rekrutteringsservice, primært til web, LinkedIn og intranet. Du er også med til at styrke den interne kommunikation i fagcentret.",
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora.",
+  "openToAll": false
+ },
+ "3a1ddcd1bc832f5af64e080e3147a820168e03ce": {
+  "fam": "pmo",
+  "sec": [
+   "customer"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "PowerPoint",
+   "dataanalyse",
+   "problemløsning",
+   "Microsoft Copilot",
+   "præsentationer"
+  ],
+  "blurb": "Du analyserer data og forretningsspørgsmål for at afgøre, hvor AI kan bruges i Trygs teams, og laver PowerPoint-oplæg til ledelsen. Du hjælper også med at lave undervisningsmateriale om Microsoft Copilot.",
+  "deadlineAt": "2026-12-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, teknik og teknologi.",
+  "openToAll": false
+ },
+ "6a5c2f361f3d3c5ad8ce206be2d4c89088834322": {
+  "fam": "customer",
+  "sec": [
+   "logistics",
+   "engineering"
+  ],
+  "danish": "no",
+  "hMin": 8,
+  "hMax": 15,
+  "skills": [
+   "Office 365",
+   "Intune",
+   "hardwaretest",
+   "engelsk",
+   "selvstændigt arbejde"
+  ],
+  "blurb": "Du tester og klargør genbrugt hardware, vurderer returneret udstyr og sætter computere op via Intune. Du hjælper også med garantisager, oprydning i værksted og reception samt generel IT-support.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, teknik og teknologi.",
+  "openToAll": true
+ },
+ "2016b820b70820f2fd146973c5452d4e920b7333": {
+  "fam": "engineering",
+  "sec": [
+   "education",
+   "operations"
+  ],
+  "danish": "plus",
+  "hMin": 10,
+  "hMax": 10,
+  "skills": [
+   "3D-tegning (CAD)",
+   "3D-print",
+   "teknologiske værktøjer",
+   "samarbejde",
+   "formidling"
+  ],
+  "blurb": "Du assisterer med den daglige drift af Lab 16, hjælper studerende og undervisere med at bruge laboratoriets udstyr og vedligeholder faciliteterne. Du kan også deltage i nye projekter og initiativer i værkstedet.",
+  "deadlineAt": "2027-01-04T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "maskinteknik",
+   "produktdesign",
+   "industriel design",
+   "produktionsteknologi",
+   "mekatronik",
+   "arkitektur",
+   "multimediedesign",
+   "design"
+  ],
+  "why": "Jobbet kræver interesse for CAD, 3D-print og digital fabrikation, som er centrale i disse uddannelser.",
+  "openToAll": false
+ },
+ "e34e95f0724b858ab47ee084d5e0a87c38f836c8": {
+  "fam": "education",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "plus",
+  "hMin": 5,
+  "hMax": 10,
+  "skills": [
+   "service",
+   "struktureret arbejde",
+   "selvstændighed",
+   "almindelige IT-kompetencer",
+   "imødekommenhed"
+  ],
+  "blurb": "Du betjener skranken i biblioteket, håndterer udlån, aflevering og reservationer og sætter bøger og materialer på plads. Du hjælper studerende og undervisere med at finde relevant litteratur og laver mindre administrative opgaver.",
+  "deadlineAt": "2026-12-31T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration.",
+  "openToAll": true
+ },
+ "52de62d3d873428bc8c9c9f72e2bb58e5d920372": {
+  "fam": "software",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "SharePoint",
+   "Canva",
+   "Absalon/Canvas",
+   "SurveyXact",
+   "skriftlig formidling"
+  ],
+  "blurb": "Du hjælper med at opdatere hjemmesider og oprette arrangementer og gør klar til store og små events som velkomstdage og karrierearrangementer. Du redigerer og behandler evalueringsskemaer i SurveyXact og udfører praktiske opgaver som at booke lokaler.",
+  "deadlineAt": "2027-01-04T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "medievidenskab",
+   "erhvervskommunikation",
+   "pædagogik",
+   "psykologi",
+   "biologi",
+   "datalogi"
+  ],
+  "why": "Jobbet kræver skriftlig kommunikation, interesse for IT og erfaring som studerende, og det passer til kommunikations-, vejlednings- og studiemiljøarbejde.",
+  "openToAll": true
+ },
+ "208c7daa876ee7647a8d99c044a617c6fced41a0": {
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "legal"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Microsoft Office",
+   "Power Automate",
+   "dataudtræk",
+   "rapportering",
+   "procesforbedring"
+  ],
+  "blurb": "Du udtrækker og analyserer data fra systemer til rapporter og hjælper med at udarbejde præsentationer og dokumentation for GDPR-teamet. Du arbejder også på at automatisere arbejdsgange, fx med Microsoft Power Automate, og på at forbedre teamets digitale værktøjer.",
+  "deadlineAt": "2027-01-14T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, teknik og teknologi.",
+  "openToAll": false
+ },
+ "43f5a6c2f65ac527487f64aed56f3480f33fd08b": {
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "hr"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "organisatoriske evner",
+   "PowerPoint",
+   "Excel",
+   "Microsoft 365",
+   "skriftlig kommunikation"
+  ],
+  "blurb": "Du koordinerer møder, events og lederarrangementer og udarbejder dagsordener og præsentationer. Du hjælper også med HR-administration, onboarding og vedligeholdelse af interne processer og opgavelister.",
+  "deadlineAt": "2027-01-04T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, sprog og kommunikation.",
+  "openToAll": false
+ },
+ "54bb6c9f9dab0d05575e30c54b46769a965c1058": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 37,
+  "hMax": 37,
+  "skills": [
+   "PR",
+   "influencer marketing",
+   "presserelationer",
+   "eventkoordinering",
+   "engelsk"
+  ],
+  "blurb": "Du assisterer med presseudlån, gifting til influencers og vedligeholdelse af presselister, og du indsamler medieomtale. Du hjælper også med planlægning og afvikling af pressedage og events for modemærket LIÉ STUDIO.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation.",
+  "openToAll": false
+ },
+ "400ea69d0bddb3040b713bb8a86402be7051042b": {
+  "fam": "marketing",
+  "sec": [
+   "bi",
+   "customer"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "copywriting",
+   "SEO",
+   "Google Ads",
+   "sociale medier",
+   "dataanalyse"
+  ],
+  "blurb": "Du arbejder med kampagner, annoncer, tekster og søgeordsanalyser for bureauets kunder på sociale medier, i Google Ads eller inden for SEO. Du rapporterer resultater og samarbejder med et team af marketingspecialister.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "markedsføringsøkonomi",
+   "kommunikation",
+   "erhvervsøkonomi",
+   "medievidenskab",
+   "journalistik",
+   "digital markedsføring",
+   "cand.merc"
+  ],
+  "why": "Jobbet kræver kendskab til markedsføring, tekstforfatning og kommunikation, som de nævnte uddannelser dækker.",
+  "openToAll": false
+ },
+ "9691fba07f8e9128f429dc6e3044c60bc9a2e43d": {
+  "fam": "public",
+  "sec": [
+   "operations",
+   "legal"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "juridisk sagsbehandling",
+   "compliance",
+   "skriftlig formulering",
+   "engelsk",
+   "selvstændighed"
+  ],
+  "blurb": "Du laver juridiske opgaver som informationssøgning, notater og behandling af aktindsigtssager i ét af tre kontorer. Opgaverne kan også omfatte konkrete afgørelser i straffesager og compliance i it-projekter.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "jura",
+   "erhvervsjura",
+   "law",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, jura, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "5659b9878df822f9e3e9d1ccb4d289c76610e577": {
+  "fam": "legal",
+  "sec": [
+   "research",
+   "engineering"
+  ],
+  "danish": "required",
+  "hMin": 7,
+  "hMax": 15,
+  "skills": [
+   "sagsbehandling",
+   "miljøret",
+   "tilsyn",
+   "GIS",
+   "selvstændighed"
+  ],
+  "blurb": "Du laver administrativ sagsbehandling af anmeldelser af byggeaffald og ansøgninger om spildevandstilslutning, og du udfører tilsyn på virksomheders affaldssortering sammen med en kollega. Du skriver blandt andet tilladelser ud fra GIS-kort og gennemgår screeningsrapporter om miljøfarlige stoffer.",
+  "deadlineAt": "2027-01-25T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "landbrug",
+   "jordbrug",
+   "skov",
+   "biologi",
+   "byggeri",
+   "bygning",
+   "anlæg",
+   "konstruktør",
+   "byggeteknologi",
+   "miljø",
+   "energi",
+   "klima",
+   "bæredygtig"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, landbrug og natur, byggeri og konstruktion.",
+  "openToAll": false
+ },
+ "fe528fc31a801e76a0e2a7dd9f29e95ccb451652": {
+  "fam": "research",
+  "sec": [],
+  "danish": "required",
+  "hMin": 4,
+  "hMax": 4,
+  "skills": [
+   "eventplanlægning",
+   "koordinering af frivillige",
+   "dansk kommunikation",
+   "dataindsamling og -behandling",
+   "struktureret arbejde"
+  ],
+  "blurb": "Du planlægger og afvikler events som Åbent Hus og Studiepraktik for SDU Uddannelse, bl.a. ved at koordinere studerende, der hjælper til. Du står også for praktiske forberedelser og indsamling af data.",
+  "deadlineAt": "2027-01-14T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "erhvervsøkonomi",
+   "pædagogik",
+   "statskundskab",
+   "psykologi",
+   "markedsføring"
+  ],
+  "why": "Jobbet kræver især planlægning, kommunikation og samarbejde, som studerende fra mange forskellige uddannelser kan bruge.",
+  "openToAll": true
+ },
+ "720c2c0172485f3e85e9a1ec670647b4bfbf05fc": {
+  "fam": "public",
+  "sec": [
+   "finance",
+   "education"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "dataanalyse",
+   "dashboards og rapporter",
+   "datakvalitet",
+   "kommunikation til ikke-special"
+  ],
+  "blurb": "Du bearbejder, kvalitetssikrer og visualiserer data fra kommunens fagområder og hjælper med at udvikle dashboards og rapporter i KMD Insight. Du bidrager til analyser og datagrundlag til chefer, direktion og politikere, herunder budgetopfølgning.",
+  "deadlineAt": "2027-01-15T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "01146745b338d48e755998ef7bc9a86975570cc3": {
+  "fam": "finance",
+  "sec": [
+   "bi"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "dataanalyse",
+   "Excel",
+   "økonomisk analyse",
+   "formidling",
+   "research"
+  ],
+  "blurb": "Du laver samfundsøkonomiske og finansielle analyser af grønne projekter, bygger Excel-baserede beslutningsværktøjer og researcher baggrundsmateriale til konsulenterne. Du støtter også projektledere på tværs af projekter.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab",
+   "miljø",
+   "energi",
+   "klima",
+   "bæredygtig",
+   "matematik",
+   "fysik",
+   "nano",
+   "statistik"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab, klima, miljø og energi.",
+  "openToAll": false
+ },
+ "e190e8fea24718e26c14dee0f02ed6c590b8f89d": {
+  "fam": "finance",
+  "sec": [
+   "public",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "økonomiadministration",
+   "bilagskontrol",
+   "tal og regneforståelse",
+   "IT-systemer",
+   "detaljeorientering"
+  ],
+  "blurb": "Du betaler regninger og behandler udbetalinger af tilskud og ydelser, primært for Center for Borgere og Arbejdsmarked. Du kontrollerer bilag og udbetalinger og hjælper med andre administrative økonomiopgaver efter behov.",
+  "deadlineAt": "2027-01-03T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "63d53dd5d0f57ddcec456feb316b19c94a64e6cd": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 4,
+  "hMax": 4,
+  "skills": [
+   "serviceminded",
+   "fleksibilitet",
+   "selvstændighed",
+   "omhyggelighed",
+   "dansk"
+  ],
+  "blurb": "Du lukker Roskilde Bibliotek om aftenen ved at kontrollere vinduer og døre, sikre at biblioteket er tomt for brugere og sætte alarmen. Du håndterer afleverede materialer og reserveringer i sorteringsrummet og passer sorteringsanlægget ved søndagsvagter.",
+  "deadlineAt": "2027-01-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation.",
+  "openToAll": true
+ },
+ "e2497e0c802c25a5596e889895604e5e3d2aa405": {
+  "fam": "finance",
+  "sec": [
+   "social",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "lovforståelse",
+   "sagsbehandling",
+   "beregning af ydelser",
+   "skriftlig formulering",
+   "digitale fagsystemer"
+  ],
+  "blurb": "Du behandler sager om sygedagpenge og reducerede sygedagpenge, beregner og udbetaler ydelser og registrerer i kommunens fagsystemer. Du skriver afgørelser og vejleder borgere telefonisk og digitalt om deres ydelser.",
+  "deadlineAt": "2027-01-12T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, samfundsvidenskab.",
+  "openToAll": false
  }
 }

@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-26 14:34 UTC
+# Jobindsamling 2026-12-26 21:20 UTC
 
-985 studiejob gemt. AI-kald i denne kørsel: 2, oversættelser: 1.
+1045 studiejob gemt. AI-kald i denne kørsel: 200, oversættelser: 37.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -135,7 +135,7 @@
 | Stevns Kommune | emply | 0 | 0 | 20 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Tønder Kommune | emply | 0 | 0 | 34 opslag på joblisten, 0 ligner studiejob |
+| Tønder Kommune | emply | 0 | 0 | 30 opslag på joblisten, 0 ligner studiejob |
 | Varde Kommune | emply | 2 | 2 | 30 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 7 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
@@ -151,6 +151,6 @@
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 0 | 0 | fejl: HTTPError |
-| StuderendeOnline.dk | studerendeonline | 975 | 901 | 1048 af 1048 opslag hentet, 975 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 975 | 966 | 1048 af 1048 opslag hentet, 975 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
