@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-26 21:20 UTC
+# Jobindsamling 2026-12-27 14:47 UTC
 
-1045 studiejob gemt. AI-kald i denne kørsel: 200, oversættelser: 37.
+1020 studiejob gemt. AI-kald i denne kørsel: 200, oversættelser: 9.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@
 | KPMG Danmark | hrmanager | 13 | 0 |  |
 | BDO Danmark | emply | 2 | 2 | 33 opslag på joblisten, 2 ligner studiejob |
 | twoday | teamtailor | 7 | 0 |  |
-| Columbus | teamtailor | 72 | 0 |  |
+| Columbus | teamtailor | 73 | 0 |  |
 | Templafy | teamtailor | 2 | 0 |  |
 | Queue-it | teamtailor | 4 | 0 |  |
 | NIRAS | hrmanager | 15 | 0 |  |
@@ -81,7 +81,7 @@
 | HK | hrmanager | 12 | 2 |  |
 | Aarhus Kommune | hrmanager | 251 | 5 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
-| Aalborg Kommune | emply | 5 | 4 | 154 opslag på joblisten, 5 ligner studiejob |
+| Aalborg Kommune | emply | 5 | 4 | 156 opslag på joblisten, 5 ligner studiejob |
 | Frederiksberg Kommune | emply | 4 | 3 | 84 opslag på joblisten, 4 ligner studiejob |
 | Hvidovre Kommune | hrmanager | 52 | 0 |  |
 | Brøndby Kommune | emply | 0 | 0 | 37 opslag på joblisten, 0 ligner studiejob |
@@ -115,7 +115,7 @@
 | Faxe Kommune | hrmanager | 42 | 0 |  |
 | Fredericia Kommune | emply | 0 | 0 | 57 opslag på joblisten, 0 ligner studiejob |
 | Frederikshavn Kommune | emply | 1 | 1 | 34 opslag på joblisten, 1 ligner studiejob |
-| Faaborg-Midtfyn Kommune | hrmanager | 41 | 0 |  |
+| Faaborg-Midtfyn Kommune | hrmanager | 42 | 0 |  |
 | Glostrup Kommune | emply | 1 | 1 | 35 opslag på joblisten, 1 ligner studiejob |
 | Greve Kommune | hrmanager | 0 | 0 |  |
 | Guldborgsund Kommune | emply | 0 | 0 | 25 opslag på joblisten, 0 ligner studiejob |
@@ -123,21 +123,21 @@
 | Halsnæs Kommune | emply | 0 | 0 | 21 opslag på joblisten, 0 ligner studiejob |
 | Hedensted Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Hjørring Kommune | hrmanager | 0 | 0 |  |
-| Ikast-Brande Kommune | emply | 0 | 0 | 54 opslag på joblisten, 0 ligner studiejob |
+| Ikast-Brande Kommune | emply | 0 | 0 | 53 opslag på joblisten, 0 ligner studiejob |
 | Lemvig Kommune | emply | 0 | 0 | 19 opslag på joblisten, 0 ligner studiejob |
 | Mariagerfjord Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Morsø Kommune | emply | 0 | 0 | 15 opslag på joblisten, 0 ligner studiejob |
-| Nordfyns Kommune | emply | 0 | 0 | 27 opslag på joblisten, 0 ligner studiejob |
+| Nordfyns Kommune | emply | 0 | 0 | 26 opslag på joblisten, 0 ligner studiejob |
 | Nyborg Kommune | emply | 1 | 1 | 22 opslag på joblisten, 1 ligner studiejob |
 | Odder Kommune | hrmanager | 18 | 0 |  |
 | Ringkøbing-Skjern Kommune | emply | 0 | 0 | 45 opslag på joblisten, 0 ligner studiejob |
 | Solrød Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
-| Stevns Kommune | emply | 0 | 0 | 20 opslag på joblisten, 0 ligner studiejob |
+| Stevns Kommune | emply | 0 | 0 | 19 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Tønder Kommune | emply | 0 | 0 | 30 opslag på joblisten, 0 ligner studiejob |
+| Tønder Kommune | emply | 0 | 0 | 34 opslag på joblisten, 0 ligner studiejob |
 | Varde Kommune | emply | 2 | 2 | 30 opslag på joblisten, 2 ligner studiejob |
-| Tandlægen.dk | hrmanager | 7 | 0 |  |
+| Tandlægen.dk | hrmanager | 8 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Aleris | hrmanager | 3 | 0 |  |
 | Lidl Danmark | sitemap | 0 | 0 |  |
@@ -150,7 +150,7 @@
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
-| Accura | hrmanager | 0 | 0 | fejl: HTTPError |
-| StuderendeOnline.dk | studerendeonline | 975 | 966 | 1048 af 1048 opslag hentet, 975 er studiejob eller praktik i Danmark |
+| Accura | hrmanager | 8 | 1 |  |
+| StuderendeOnline.dk | studerendeonline | 967 | 948 | 1043 af 1043 opslag hentet, 967 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
