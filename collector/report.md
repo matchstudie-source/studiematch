@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-27 14:47 UTC
+# Jobindsamling 2026-12-27 22:02 UTC
 
-1020 studiejob gemt. AI-kald i denne kørsel: 200, oversættelser: 9.
+1009 studiejob gemt. AI-kald i denne kørsel: 200, oversættelser: 9.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@
 | Carelink | evergreen | 1 | 1 |  |
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 11 | 1 |  |
-| Region Syddanmark | hrmanager | 315 | 6 |  |
+| Region Syddanmark | hrmanager | 316 | 6 |  |
 | Novo Nordisk | rmk | 17 | 4 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
@@ -53,7 +53,7 @@
 | NKT | sitemap | 0 | 0 |  |
 | Velux | workday | 0 | 0 | fejl: HTTPError |
 | Bang & Olufsen | sitemap | 0 | 0 |  |
-| Matas | emply | 1 | 1 | 26 opslag på joblisten, 1 ligner studiejob |
+| Matas | emply | 1 | 1 | 25 opslag på joblisten, 1 ligner studiejob |
 | Nationalbanken | workday | 0 | 0 | fejl: HTTPError |
 | Statslige arbejdsgivere | hrmanager | 500 | 17 |  |
 | Saxo Bank | workday | 0 | 0 | fejl: HTTPError |
@@ -84,7 +84,7 @@
 | Aalborg Kommune | emply | 5 | 4 | 156 opslag på joblisten, 5 ligner studiejob |
 | Frederiksberg Kommune | emply | 4 | 3 | 84 opslag på joblisten, 4 ligner studiejob |
 | Hvidovre Kommune | hrmanager | 52 | 0 |  |
-| Brøndby Kommune | emply | 0 | 0 | 37 opslag på joblisten, 0 ligner studiejob |
+| Brøndby Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Næstved Kommune | emply | 2 | 0 | 62 opslag på joblisten, 2 ligner studiejob |
 | Holbæk Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Svendborg Kommune | emply | 0 | 0 | 42 opslag på joblisten, 0 ligner studiejob |
@@ -134,7 +134,7 @@
 | Solrød Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
 | Stevns Kommune | emply | 0 | 0 | 19 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
-| Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
+| Syddjurs Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Tønder Kommune | emply | 0 | 0 | 34 opslag på joblisten, 0 ligner studiejob |
 | Varde Kommune | emply | 2 | 2 | 30 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 8 | 0 |  |
@@ -151,6 +151,6 @@
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 967 | 948 | 1043 af 1043 opslag hentet, 967 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 967 | 932 | 1043 af 1043 opslag hentet, 967 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
