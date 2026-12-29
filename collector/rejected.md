@@ -39,6 +39,7 @@ Bruges til at tjekke, om filteret er for strengt.
 | Kræftens Bekæmpelse | Postdoctoral Fellows and PhD Students - Genome Stress and Cell State - Nussenzweig Group | ikke et studiejob |
 | StuderendeOnline.dk | Ung-til-ung underviser til meningsfuldt studiejob (Region Syddanmark) | ikke et studiejob |
 | StuderendeOnline.dk | Studierelevant sommerferiejob for medicinstuderende på Onkologisk Ambulatorium, Afd. R | ikke et studiejob |
+| StuderendeOnline.dk | Engineering Student Worker– Subsea Components (m/f/d) | ikke et studiejob |
 | StuderendeOnline.dk | Rådet for Sikker Trafik søger: ung-til-ung underviser til meningsfuldt studiejob | ikke et studiejob |
 | StuderendeOnline.dk | Student Assistant (Gap year position) for Management Support at Novo Nordisk Engineering (Denmark - Virum) | ikke et studiejob |
 | StuderendeOnline.dk | Teilzeit - Sales Advisor Werkstudent (M/W/D) | ikke et studiejob |
