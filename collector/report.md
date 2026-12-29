@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-29 16:16 UTC
+# Jobindsamling 2026-12-29 23:10 UTC
 
-987 studiejob gemt. AI-kald i denne kørsel: 168, oversættelser: 8.
+995 studiejob gemt. AI-kald i denne kørsel: 12, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | AutoProff | greenhouse | 12 | 0 |  |
 | Worksome | greenhouse | 0 | 0 | fejl: ConnectionError |
 | Veo | lever | 27 | 2 |  |
-| SEB | lever | 100 | 0 |  |
+| SEB | lever | 99 | 0 |  |
 | Devoteam | smartrecruiters | 100 | 1 |  |
 | Københavns Universitet | careerpage | 0 | 0 |  |
 | Danske Regioner | emply | 0 | 0 | 3 opslag på joblisten, 0 ligner studiejob |
@@ -93,7 +93,7 @@
 | Roskilde Universitet | hrmanager | 1 | 0 |  |
 | IT-Universitetet | hrmanager | 11 | 0 |  |
 | Københavns Professionshøjskole | emply | 7 | 6 | 21 opslag på joblisten, 7 ligner studiejob |
-| Statslige arbejdsgivere | hrmanager | 0 | 0 | fejl: HTTPError |
+| Statslige arbejdsgivere | hrmanager | 47 | 2 |  |
 | VIA University College | emply | 3 | 1 | 24 opslag på joblisten, 3 ligner studiejob |
 | UCN | emply | 1 | 0 | 2 opslag på joblisten, 1 ligner studiejob |
 | Erhvervsakademi København | emply | 4 | 2 | 7 opslag på joblisten, 4 ligner studiejob |
@@ -135,7 +135,7 @@
 | Stevns Kommune | emply | 0 | 0 | 20 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Tønder Kommune | emply | 0 | 0 | 36 opslag på joblisten, 0 ligner studiejob |
+| Tønder Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Varde Kommune | emply | 2 | 2 | 29 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 6 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 2 opslag på joblisten, 0 ligner studiejob |
@@ -150,7 +150,7 @@
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
-| Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 971 | 909 | 1046 af 1046 opslag hentet, 971 er studiejob eller praktik i Danmark |
+| Accura | hrmanager | 0 | 0 | fejl: HTTPError |
+| StuderendeOnline.dk | studerendeonline | 978 | 907 | 1054 af 1054 opslag hentet, 978 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |

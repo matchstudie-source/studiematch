@@ -918,45 +918,40 @@
   "co": "Region Syddanmark",
   "city": "Odense",
   "region": "fyn",
-  "hMin": 6,
-  "hMax": 18,
-  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "plus",
   "fam": "health",
   "sec": [
-   "research"
+   "social",
+   "education"
   ],
   "famConf": "text",
-  "skills": [
-   "laboratoriearbejde",
-   "selvstændighed",
-   "omhyggelighed",
-   "tjekliste",
-   "registrering"
-  ],
+  "skills": [],
   "industry": "Sundhed og region",
   "postedAt": "2026-12-15T23:47:48+00:00",
   "deadlineAt": "2026-12-29T23:59:59+00:00",
   "src": "Virksomhedens rekrutteringssystem",
-  "blurb": "Du skifter formalin på de cirka 9.900 opbevarede hjerner i de gamle anatomilokaler på SDU og gennemgår hjernerne efter en tjekliste. Arbejdet udføres selvstændigt, og du oplæres i håndtering og registrering.",
+  "blurb": "Opslaget mangler beskrivelse af arbejdsopgaverne, så den konkrete rolle er ukendt; det er et studentermedhjælperjob ved Hjernesamlingen OPEN i Odense.",
   "req": null,
   "onlySchools": [],
   "reqStudies": [],
   "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=198&ProjectId=238275&DepartmentId=21872&MediaId=5",
   "enrichedBy": "ai",
   "studies": [
-   "bioanalytiker",
-   "laborant",
-   "biomedicin",
-   "farmaci",
-   "kemi",
-   "biologi"
+   "psykologi",
+   "sygepleje",
+   "ergoterapi",
+   "fysioterapi",
+   "socialrådgivning",
+   "pædagogik"
   ],
-  "why": "Arbejdet kræver laboratoriefaglig omhu og kendskab til prøvehåndtering, som bioanalytiker- og laborantuddannelserne giver.",
+  "why": "Hjernesamlingen er et sundheds- og socialt tilbud, så sundheds- og socialfaglige uddannelser passer bedst, men det er usikkert uden opslagets tekst.",
   "openToAll": false,
   "id": "xe0f03b55be38",
   "live": true,
-  "blurbEn": "You replace formalin in the approx. 9,900 preserved brains in the old anatomy labs at SDU and review the brains using a checklist. The work is done independently, and you will be trained in handling and recording.",
-  "whyEn": "The work requires laboratory expertise and knowledge of sample handling, as provided by the biomedical analyst and laboratory technician programmes."
+  "blurbEn": "The posting does not describe the tasks, so the specific role is unknown. It is a student assistant job at Hjernesamlingen OPEN in Odense.",
+  "whyEn": "Hjernesamlingen is a health and social services provider, so health and social care degrees are the best fit, but this is uncertain without the full posting."
  },
  {
   "title": "P&O Student Assistant",
@@ -4448,6 +4443,99 @@
   "whyEn": "The job requires quantitative methods, data analysis and programming, which students in statistics, data science and mathematics programmes especially have."
  },
  {
+  "title": "Studentermedhjælper som content creator til læreruddannelsens Instagram",
+  "kind": "studiejob",
+  "co": "Professionshøjskolen Absalon",
+  "city": "Vordingborg",
+  "region": "ssj",
+  "hMin": 10,
+  "hMax": 10,
+  "danish": "plus",
+  "fam": "marketing",
+  "sec": [
+   "education"
+  ],
+  "famConf": "title",
+  "skills": [
+   "content creation",
+   "Instagram",
+   "visuel kommunikation",
+   "IT-systemer",
+   "kommunikation"
+  ],
+  "industry": "Uddannelse og forskning",
+  "postedAt": "2026-11-23T12:48:40+00:00",
+  "deadlineAt": "2026-12-30T23:59:00+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du laver billeder, stories og reels til læreruddannelsens Instagram i Vordingborg og planlægger opslag i en indholdskalender sammen med kolleger og en ledelseskonsulent. Målet er at engagere følgere og understøtte rekruttering til læreruddannelsen.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194564&DepartmentId=9367&MediaId=5",
+  "enrichedBy": "ai",
+  "studies": [
+   "medievidenskab",
+   "kommunikation",
+   "journalistik",
+   "grafisk design",
+   "pædagogik",
+   "læreruddannelse"
+  ],
+  "why": "Jobbet kræver kreativ kommunikation, visuel formidling og kendskab til læreruddannelsen, som medie-, kommunikations- og designstuderende typisk har styrker i.",
+  "openToAll": false,
+  "id": "xcec901f0277c",
+  "live": true,
+  "blurbEn": "You create images, stories, and reels for the teacher education programme's Instagram in Vordingborg and plan posts in a content calendar together with colleagues and a leadership consultant. The goal is to engage followers and support recruitment to the teacher education programme.",
+  "whyEn": "The job requires creative communication, visual storytelling, and knowledge of teacher education, which media, communication, and design students typically excel at."
+ },
+ {
+  "title": "To studentermedhjælpere til kommunikation og markedsføring på HF & VUC København Syd",
+  "kind": "studiejob",
+  "co": "HF & VUC København Syd",
+  "city": "Hvidovre",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "marketing",
+  "sec": [
+   "bi",
+   "software"
+  ],
+  "famConf": "title",
+  "skills": [
+   "grafisk design",
+   "Adobe InDesign og Photoshop",
+   "Umbraco",
+   "sociale medier",
+   "digital markedsføring"
+  ],
+  "industry": "Uddannelse og forskning",
+  "postedAt": "2026-12-08T12:03:34+00:00",
+  "deadlineAt": "2027-01-07T23:59:00+00:00",
+  "src": "Virksomhedens rekrutteringssystem",
+  "blurb": "Du producerer indhold til hjemmeside, sociale medier og nyhedsbreve samt grafisk materiale som brochurer og flyers. Du hjælper også med at planlægge og analysere markedsføringskampagner og vedligeholde skolens hjemmeside i Umbraco.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194599&DepartmentId=9318&MediaId=5",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "markedsføring",
+   "multimediedesign",
+   "digital kommunikation",
+   "medievidenskab",
+   "journalistik"
+  ],
+  "why": "Opgaverne kræver sproglig og visuel formidling samt kendskab til markedsføring, digitale medier og kommunikationsarbejde.",
+  "openToAll": false,
+  "id": "x587000a94923",
+  "live": true,
+  "blurbEn": "You produce content for the website, social media and newsletters, as well as graphic material such as brochures and flyers. You also help plan and analyze marketing campaigns and maintain the school's website in Umbraco.",
+  "whyEn": "The tasks require linguistic and visual communication skills, plus knowledge of marketing, digital media and communications work."
+ },
+ {
   "title": "Studentermedhjælper søges til VIA Design og Business – contentproduktion til Instagram",
   "kind": "studiejob",
   "co": "VIA University College",
@@ -5350,36 +5438,6 @@
   "live": true,
   "blurbEn": "You support recruitment processes with job postings, candidate administration in Workday, reference checks, and LinkedIn sourcing. You also help plan employer branding activities such as career fairs and student events.",
   "whyEn": "Recruitment and employer branding require insight into personnel, organization, and communication, which these programs provide."
- },
- {
-  "title": "Uopfordret ansøgning til Aarhus (Alle stillinger)",
-  "kind": "studiejob",
-  "co": "Accura",
-  "city": "Aarhus",
-  "region": "oj",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "no",
-  "fam": "legal",
-  "sec": [
-   "hr",
-   "customer"
-  ],
-  "famConf": "text",
-  "skills": [],
-  "industry": "Advokat",
-  "postedAt": "2025-12-18T13:12:13+00:00",
-  "deadlineAt": "2050-01-01T23:59:59+00:00",
-  "src": "Virksomhedens rekrutteringssystem",
-  "blurb": "Har du lyst til at opleve dagligdagen i advokatbranchen på vores kontor i Aarhus enten som jurist, studentermedhjælper, staben, office supporter, afdelingssupporter eller sekretær?",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=149&ProjectId=176030&DepartmentId=10606&MediaId=5",
-  "enrichedBy": "regler",
-  "id": "xd18595b2d307",
-  "live": true,
-  "blurbEn": "Would you like to experience everyday life in the legal profession at our office in Aarhus, as a lawyer, student assistant, staff member, office support, department support or secretary?"
  },
  {
   "openToAll": false,
@@ -6608,78 +6666,6 @@
    "computer",
    "data science",
    "informatik",
-   "naturvidenskab",
-   "biologi",
-   "kemi",
-   "fysik",
-   "geografi",
-   "geologi",
-   "molekylær",
-   "medicin",
-   "sygepleje",
-   "farmaci",
-   "sundhed",
-   "folkesundhed",
-   "fysioterapeut",
-   "ergoterapeut",
-   "bioanalytiker",
-   "jordemoder",
-   "radiograf",
-   "tandpleje",
-   "odontologi",
-   "ingeniør",
-   "teknologi",
-   "teknik",
-   "engineering"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for IT, naturvidenskab, medicin og sundhed.",
-  "catFam": true,
-  "title": "Standards and Systems Intern",
-  "kind": "praktik",
-  "co": "Genmab",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "no",
-  "fam": "software",
-  "sec": [
-   "health",
-   "research"
-  ],
-  "famConf": "title",
-  "skills": [
-   "CRF-design",
-   "edit check-validering",
-   "dokumentationsstyring",
-   "analytiske evner",
-   "kommunikation"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du hjælper med at vedligeholde standarder for kliniske data, herunder CRF-design, validering af edit checks og ServiceNow-anmodninger om EDC-adgang. Du arbejder også med dokumentation i eTMF og opdaterer afdelingens SharePoint og procesdokumenter.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3177528/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x1ed55e74f939",
-  "live": true,
-  "whyEn": "The employer is looking for students in IT, natural sciences, medicine and health.",
-  "blurbEn": "You help maintain standards for clinical data, including CRF design, validation of edit checks, and ServiceNow requests for EDC access. You also work with documentation in eTMF and update the department's SharePoint and process documents."
- },
- {
-  "studies": [
-   "it",
-   "datalogi",
-   "software",
-   "datamatiker",
-   "computer",
-   "data science",
-   "informatik",
    "humanistisk",
    "humaniora",
    "historie",
@@ -6970,50 +6956,6 @@
   "whyEn": "The employer is looking for students in economics and auditing, social science, mathematics and physics."
  },
  {
-  "studies": [
-   "administration",
-   "administrationsøkonom",
-   "offentlig administration"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for administration.",
-  "catFam": true,
-  "title": "Studentermedhjælpere til Politiadministrativ Enhed",
-  "kind": "studiejob",
-  "co": "Rigspolitiet",
-  "city": "Aarhus",
-  "region": "oj",
-  "hMin": 15,
-  "hMax": 15,
-  "danish": "required",
-  "fam": "operations",
-  "sec": [
-   "legal"
-  ],
-  "famConf": "title",
-  "skills": [
-   "transskribering",
-   "systematisk arbejde",
-   "detaljeorientering",
-   "arkivering",
-   "skærmarbejde"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": "2027-01-05T00:00:00+00:00",
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du klargør straffesager til videre behandling, transskriberer afhøringer og laver arkiveringsarbejde. Arbejdet er rutinepræget og kræver koncentration og tålmodighed.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3181563/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x2309fe2e33f3",
-  "live": true,
-  "blurbEn": "You prepare criminal cases for further processing, transcribe interviews and do filing work. The work is routine and requires concentration and patience.",
-  "whyEn": "The employer is looking for students in administration."
- },
- {
   "openToAll": false,
   "catFam": true,
   "title": "Studentermedhjælp til udvikling af Online Educational Resource i Bæredygtig IT",
@@ -7156,56 +7098,6 @@
   "live": true,
   "blurbEn": "You help develop sports and exercise offers for students and administer them, including room bookings. You coordinate with instructors and collaborate with AU-Sports member associations.",
   "whyEn": "The job requires an interest in sport and movement and the ability to plan and coordinate, which suits sports and health science and administrative degrees."
- },
- {
-  "openToAll": false,
-  "catFam": true,
-  "title": "Laboratory Operations Improvement Intern",
-  "kind": "praktik",
-  "co": "Genmab",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "no",
-  "fam": "operations",
-  "sec": [
-   "research",
-   "software"
-  ],
-  "famConf": "title",
-  "skills": [
-   "Lean 5S",
-   "SAP",
-   "MRP",
-   "Excel",
-   "dataanalyse"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du hjælper laboratorieledelsen med at implementere Lean 5S, organisere laboratorieområder og forbedre lagerstyring i SAP og MRP. Du laver også kapacitets- og pladsanalyser og registrerer laboratorieudstyr.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3182489/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "studies": [
-   "biologi",
-   "biotek",
-   "biokemi",
-   "mikrobiologi",
-   "produktionsteknik",
-   "supply chain management",
-   "driftsøkonomi",
-   "ingeniør"
-  ],
-  "why": "Jobbet kræver laboratoriebaggrund og interesse for biotekprocesser, mens lagerstyring og Lean passer til drifts- og ingeniøruddannelser.",
-  "id": "xa6b201a69ec8",
-  "live": true,
-  "blurbEn": "You help the laboratory management implement Lean 5S, organize laboratory areas, and improve inventory management in SAP and MRP. You also carry out capacity and space analyses and register laboratory equipment.",
-  "whyEn": "The job requires a laboratory background and interest in biotech processes, while inventory management and Lean suit operations and engineering programs."
  },
  {
   "studies": [
@@ -7475,8 +7367,8 @@
   "openToAll": false,
   "id": "x778657ca6ecb",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology.",
-  "blurbEn": "You create dashboards, reports, and visualizations that make complex data easier to understand. You also explore how AI and digital tools can simplify workflows in packaging engineering, and help with project planning and internal workshops."
+  "blurbEn": "You create dashboards, reports, and visualizations that make complex data easier to understand. You also explore how AI and digital tools can simplify workflows in packaging engineering, and help with project planning and internal workshops.",
+  "whyEn": "The employer is looking for students in engineering and technology."
  },
  {
   "studies": [
@@ -7573,127 +7465,6 @@
   "whyEn": "The employer is looking for students in law."
  },
  {
-  "openToAll": false,
-  "catFam": true,
-  "title": "Clinical & Statistical Programming Intern",
-  "kind": "praktik",
-  "co": "Genmab",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "no",
-  "fam": "software",
-  "sec": [
-   "health",
-   "research"
-  ],
-  "famConf": "title",
-  "skills": [
-   "SAS",
-   "R",
-   "Python",
-   "dataanalyse",
-   "kodevalidering"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du skriver, tester og validerer programmer, der producerer analysedatasæt, tabeller og figurer til kliniske studier. Du arbejder også på et afsluttende projekt, fx automatisering, værktøjsudvikling eller evaluering af AI-assisteret kodning.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3187684/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "studies": [
-   "statistik",
-   "matematik",
-   "datalogi",
-   "bioinformatik",
-   "datavidenskab",
-   "biostatistik"
-  ],
-  "why": "Jobbet kræver statistik-, datalogi- eller bioinformatikfaglighed og programmering i SAS, R eller Python.",
-  "id": "x3fd62963cc35",
-  "live": true,
-  "blurbEn": "You write, test, and validate programs that produce analysis datasets, tables, and figures for clinical studies. You also work on a final project, e.g., automation, tool development, or evaluation of AI-assisted coding.",
-  "whyEn": "The job requires a background in statistics, computer science, or bioinformatics, and programming in SAS, R, or Python."
- },
- {
-  "studies": [
-   "ha",
-   "erhvervsøkonomi",
-   "business",
-   "marketing",
-   "markedsføring",
-   "cand.merc",
-   "handel",
-   "global business",
-   "it",
-   "datalogi",
-   "software",
-   "datamatiker",
-   "computer",
-   "data science",
-   "informatik",
-   "medicin",
-   "sygepleje",
-   "farmaci",
-   "sundhed",
-   "folkesundhed",
-   "fysioterapeut",
-   "ergoterapeut",
-   "bioanalytiker",
-   "jordemoder",
-   "radiograf",
-   "tandpleje",
-   "odontologi",
-   "kemi",
-   "bioteknologi",
-   "biokemi",
-   "materiale"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for marketing og business, IT, medicin og sundhed.",
-  "catFam": true,
-  "title": "Field & Marketing Operations Intern",
-  "kind": "praktik",
-  "co": "Genmab",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "no",
-  "fam": "marketing",
-  "sec": [
-   "research",
-   "bi"
-  ],
-  "famConf": "title",
-  "skills": [
-   "projektkoordinering",
-   "dataanalyse",
-   "procesforbedring",
-   "Microsoft Excel",
-   "PowerPoint"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du hjælper Genmabs amerikanske team med at forbedre processer, leverandørstyring og feltkommunikation. Du analyserer operationelle data og laver rapporter og præsentationer til ledelsen.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3188297/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x1c3efc1a688b",
-  "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, IT, medicine and health.",
-  "blurbEn": "You help Genmab's US team improve processes, supplier management, and field communication. You analyze operational data and create reports and presentations for management."
- },
- {
   "studies": [
    "kommunikation",
    "journalistik",
@@ -7741,6 +7512,991 @@
   "live": true,
   "blurbEn": "You conduct interviews with respondents, either in person at events, in shopping centres, or on the street (hall tests), or by phone and online from home. The work involves collecting data for opinion polls and analyses.",
   "whyEn": "The employer is looking for students in language and communication."
+ },
+ {
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "fødevare",
+   "veterinær",
+   "ernæring"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, fødevarer og veterinær.",
+  "catFam": true,
+  "title": "Intern, Human Rights - Aarhus",
+  "kind": "praktik",
+  "co": "Arla Foods amba",
+  "city": "København",
+  "region": "oj",
+  "hMin": 40,
+  "hMax": 40,
+  "danish": "no",
+  "fam": "marketing",
+  "sec": [
+   "hr",
+   "product"
+  ],
+  "famConf": "title",
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "Word",
+   "kommunikation",
+   "teamarbejde"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper Trade Excellence-teamet med at planlægge og gennemføre promotions i samarbejde med Brand Management og eksterne bureauer. Du laver konkurrenceanalyser, evaluerer tidligere kampagner og udarbejder salgsfolders, annoncer og POS-materiale i en 6-måneders praktik i Düsseldorf fra 1. marts 202",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/2944171/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x450385ba5840",
+  "live": true,
+  "blurbEn": "You help the Trade Excellence team plan and carry out promotions together with Brand Management and external agencies. You do competitor analysis, evaluate past campaigns, and prepare sales brochures, ads, and POS materials in a 6-month internship in Düsseldorf starting 1 March 202",
+  "whyEn": "The employer is looking for students in marketing and business, food, and veterinary science."
+ },
+ {
+  "studies": [
+   "jura",
+   "erhvervsjura",
+   "law"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for jura.",
+  "catFam": true,
+  "title": "Studentermedhjælper til ledelsessekretariatet i Syd- og Sønderjyllands Politi i Esbjerg",
+  "kind": "studiejob",
+  "co": "Rigspolitiet",
+  "city": "Esbjerg",
+  "region": "svj",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "legal",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "sagsbehandling",
+   "juridisk analyse",
+   "aktindsigt",
+   "samarbejde",
+   "sikkerhedsgodkendelse"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2026-12-31T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du besvarer aktindsigter og behandler tilholdssager i ledelsessekretariatet på hovedstationen i Esbjerg. Jobbet giver indblik i fuldmægtigarbejdet inden for Justitsministeriets område.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3175437/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x2bf969878d00",
+  "live": true,
+  "blurbEn": "You handle access-to-information requests and restraining order cases in the management secretariat at the Esbjerg main station. The job gives insight into the work of civil servants within the Ministry of Justice's area.",
+  "whyEn": "The employer is looking for students in law."
+ },
+ {
+  "openToAll": false,
+  "catFam": true,
+  "title": "Student Worker, R&D Procurement",
+  "kind": "studiejob",
+  "co": "Genmab",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 15,
+  "hMax": 15,
+  "danish": "no",
+  "fam": "operations",
+  "sec": [
+   "finance",
+   "hr"
+  ],
+  "famConf": "title",
+  "skills": [
+   "Excel",
+   "Microsoft Office",
+   "SharePoint",
+   "Opfølgning",
+   "Organisering"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du holder styr på kontraktunderskrifter, budgetoversigter og træningsregistrering for indkøbsteamet i en biotekvirksomhed. Du opdaterer også teamets SharePoint og er med til at forbedre administrative processer.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3180206/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "ha",
+   "økonomi",
+   "finansiering",
+   "biokemi",
+   "data science",
+   "datalogi",
+   "international virksomhedsledelse"
+  ],
+  "why": "Jobbet kræver overblik over kontrakter, budgetter og administrative processer i en life science-virksomhed, hvilket passer til økonomi- og erhvervsuddannelser samt naturvidenskabelige uddannelser med ",
+  "id": "x662593bd77a9",
+  "live": true,
+  "blurbEn": "You keep track of contract signatures, budget overviews, and training records for the procurement team at a biotech company. You also update the team's SharePoint and help improve administrative processes.",
+  "whyEn": "The job requires an overview of contracts, budgets, and administrative processes in a life science company, which suits students of economics, business, and vocational programmes as well as science degrees with"
+ },
+ {
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, medicin og sundhed.",
+  "catFam": true,
+  "title": "Patient Engagement & Professional Relations Intern",
+  "kind": "praktik",
+  "co": "Genmab",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "no",
+  "fam": "health",
+  "sec": [
+   "research"
+  ],
+  "famConf": "title",
+  "skills": [
+   "kommunikation",
+   "præsentation",
+   "organisering",
+   "Microsoft Office",
+   "compliance"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper med at få patienternes perspektiv ind i Genmabs arbejde ved at koordinere patient- og fagforeningsprogrammer og skrive dagsordener og referater til rådgivende grupper. Du forbereder også baggrundsmateriale til møder på onkologiske kongresser og har et afsluttende sommerprojekt.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3183379/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x928f7bbc6c04",
+  "live": true,
+  "blurbEn": "You help bring the patient perspective into Genmab's work by coordinating patient and patient-advocacy group programmes and writing agendas and minutes for advisory groups. You also prepare background material for meetings at oncology congresses and have a final summer project.",
+  "whyEn": "The employer is looking for students in marketing and business, medicine, and health."
+ },
+ {
+  "catFam": true,
+  "title": "Fundraiser søges til Brugsforeningen Langeland",
+  "kind": "studiejob",
+  "co": "Coop Danmark",
+  "city": "København",
+  "region": "sjy",
+  "hMin": 8,
+  "hMax": 10,
+  "danish": "required",
+  "fam": "public",
+  "sec": [
+   "salesops"
+  ],
+  "famConf": "title",
+  "skills": [
+   "fundraising",
+   "ansøgningsskrivning",
+   "relationsopbygning",
+   "kommunikation",
+   "rapportering"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-02-01T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du finder fundraising-puljer og fonde, skriver ansøgninger og står for relationer til donorer, virksomheder og samarbejdspartnere. Du laver også kommunikation om fundraising og følger op på de indsamlede midler.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3184451/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "erhvervsøkonomi",
+   "markedsføringsøkonomi",
+   "statskundskab",
+   "journalistik",
+   "international udvikling",
+   "cand.merc",
+   "socialt arbejde"
+  ],
+  "why": "Jobbet kræver skriftlig kommunikation, ansøgningsskrivning og evnen til at opbygge relationer til organisationer og samarbejdspartnere.",
+  "openToAll": false,
+  "id": "x2260225be79d",
+  "live": true,
+  "blurbEn": "You find fundraising pools and foundations, write grant applications, and manage relationships with donors, companies, and partners. You also produce fundraising communications and follow up on the funds raised.",
+  "whyEn": "The job requires written communication skills, grant writing, and the ability to build relationships with organizations and partners."
+ },
+ {
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration.",
+  "catFam": true,
+  "title": "Student Assistant for Cartridge-based Delivery Solutions",
+  "kind": "studiejob",
+  "co": "Novo Nordisk A/S",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 20,
+  "hMax": 20,
+  "danish": "plus",
+  "fam": "health",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "engelsk kommunikation",
+   "Excel",
+   "PowerPoint",
+   "projektkoordinering",
+   "opfølgning på aktiviteter"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2026-12-31T23:59:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper med koordinering, planlægning og kommunikation i afdelingen, blandt andet ved at forberede præsentationer, mødemateriale og workshops. Du følger op på aftalte handlinger og deadlines og kan bidrage til små forbedringer af processer og værktøjer.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3184919/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x1053b7639f94",
+  "live": true,
+  "whyEn": "The employer is looking for students in administration.",
+  "blurbEn": "You help with coordination, planning and communication in the department, including preparing presentations, meeting materials and workshops. You follow up on agreed actions and deadlines and can contribute to small improvements in processes and tools."
+ },
+ {
+  "openToAll": false,
+  "catFam": true,
+  "title": "Global Medical Affairs Strategy Intern – Gynecologic Oncology",
+  "kind": "praktik",
+  "co": "Genmab",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "no",
+  "fam": "pmo",
+  "sec": [
+   "hr",
+   "health"
+  ],
+  "famConf": "title",
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "projektstyring",
+   "dashboards og trackers",
+   "præsentation"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du støtter den globale Medical Affairs-strategi for gynækologisk onkologi med projektplaner, kongresplanlægning og opfølgning på videnskabelige aktiviteter. Du analyserer konkurrenters publikationer og præsenterer et afsluttende projekt for ledelsen.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3187819/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "studies": [
+   "farmaci",
+   "biokemi",
+   "molekylærbiologi",
+   "medicin",
+   "biomedicin",
+   "kemi"
+  ],
+  "why": "Jobbet kræver en naturvidenskabelig kandidatbaggrund med interesse for medicin, onkologi og den farmaceutiske branche.",
+  "id": "x1abd8b4b9be6",
+  "live": true,
+  "blurbEn": "You support the global Medical Affairs strategy for gynaecologic oncology with project plans, congress planning, and follow-up on scientific activities. You analyse competitors' publications and present a final project to management.",
+  "whyEn": "The job requires a master's degree in science with an interest in medicine, oncology, and the pharmaceutical industry."
+ },
+ {
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business, naturvidenskab, medicin og sundhed.",
+  "catFam": true,
+  "title": "Clinical Trial Delivery Strategy & Business Effectiveness Intern",
+  "kind": "praktik",
+  "co": "Genmab",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "no",
+  "fam": "hr",
+  "sec": [
+   "software",
+   "marketing"
+  ],
+  "famConf": "title",
+  "skills": [
+   "analyse",
+   "præsentation",
+   "dataanalyse",
+   "procesoptimering",
+   "kommunikation"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du støtter projekter om strategi og drift i klinisk studiegennemførelse, fx ved at kortlægge processer, finde flaskehalse og udarbejde KPI'er og dashboards. Du hjælper også med research, benchmarking og præsentationsmateriale til ledelsen.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3187820/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x7bd0db2c2da8",
+  "live": true,
+  "blurbEn": "You support projects on strategy and operations in clinical trial conduct, for example by mapping processes, identifying bottlenecks, and developing KPIs and dashboards. You also help with research, benchmarking, and presentation material for management.",
+  "whyEn": "The employer is looking for students in marketing and business, natural sciences, medicine, and health."
+ },
+ {
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, humaniora, naturvidenskab.",
+  "catFam": true,
+  "title": "Centre for Early Childhood Cognition is looking for a student assistant",
+  "kind": "studiejob",
+  "co": "Københavns Universitet",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 12,
+  "hMax": 12,
+  "danish": "required",
+  "fam": "social",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "dataindsamling",
+   "kommunikation med familier",
+   "opmærksomhed på detaljer",
+   "engelsk",
+   "dansk"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper med dataindsamling, når familier med børn på 12-36 måneder besøger laboratoriet, og du står for test-sessioner, dataregistrering og administrative opgaver. Du kan også komme til at kode video, behandle spørgeskemadata og holde kontakt til familierne.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189156/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x6d935c0d885b",
+  "live": true,
+  "blurbEn": "You help collect data when families with children aged 12–36 months visit the lab, and you run test sessions, register data and handle administrative tasks. You may also code video, process questionnaire data and keep in touch with families.",
+  "whyEn": "The employer is looking for students in education and teaching, humanities, and natural sciences."
+ },
+ {
+  "studies": [
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for naturvidenskab, medicin og sundhed.",
+  "catFam": true,
+  "title": "Student wanted for an international research centre",
+  "kind": "studiejob",
+  "co": "Københavns Universitet",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 8,
+  "hMax": 8,
+  "danish": "no",
+  "fam": "research",
+  "sec": [
+   "social"
+  ],
+  "famConf": "title",
+  "skills": [
+   "kommunikation med børn og foræ",
+   "samarbejde",
+   "præcision og organisering",
+   "pålidelighed",
+   "MRI-erfaring"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper med at planlægge og gennemføre MR-scanninger af spædbørn på 3-18 måneder på Hvidovre Hospital. Du informerer forsøgsdeltagere, klargør testrummet og kontrollerer udstyret efter hver session.",
+  "req": null,
+  "onlySchools": [
+   "ku"
+  ],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189158/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x4dceb6b8b2d0",
+  "live": true,
+  "whyEn": "The employer is looking for students in natural science, medicine, and health.",
+  "blurbEn": "You help plan and carry out MRI scans of infants aged 3–18 months at Hvidovre Hospital. You inform study participants, prepare the scanning room and check the equipment after each session."
+ },
+ {
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration.",
+  "catFam": true,
+  "title": "Studentermedarbejder til fremtidens fjernkøling",
+  "kind": "studiejob",
+  "co": "HOFOR",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 10,
+  "hMax": 15,
+  "danish": "required",
+  "fam": "customer",
+  "sec": [
+   "finance",
+   "salesops"
+  ],
+  "famConf": "title",
+  "skills": [
+   "tal- og dataforståelse",
+   "detaljesans",
+   "samarbejdsevner",
+   "struktur",
+   "løsningsorientering"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-12T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du løser afgrænsede planlægnings- og projektopgaver, primært inden for salg og kundeservice, og laver økonomiske beregninger og kundeopfølgning. Du opdaterer også præsentationsmateriale, skriver procedurebeskrivelser og deltager i møder og besigtigelser af lokationer i byen.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189198/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x65be5e839a63",
+  "live": true,
+  "whyEn": "The employer is looking for students in administration.",
+  "blurbEn": "You handle defined planning and project tasks, mainly in sales and customer service, including financial calculations and customer follow-up. You also update presentation materials, write procedure descriptions and take part in meetings and site visits around the city."
+ },
+ {
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, teknik og teknologi.",
+  "catFam": true,
+  "title": "Bliv studentermedhjælper i Process Automation",
+  "kind": "studiejob",
+  "co": "Nykredit",
+  "city": "Nordhavn",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "plus",
+  "fam": "software",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "Microsoft Power Platform",
+   "low-code",
+   "Power Apps",
+   "problemanalyse",
+   "kommunikation"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du modtager og behandler ændringsønsker til formularer og breve bygget i Power Platform og hjælper brugerne med at følge retningslinjerne. Du sparrer også med forretningen om, hvordan platformen kan løse konkrete udfordringer.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189288/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x77ac524c9cf9",
+  "live": true,
+  "whyEn": "The employer is looking for students in IT, engineering and technology.",
+  "blurbEn": "You receive and process change requests for forms and letters built in Power Platform and help users follow the guidelines. You also discuss with the business how the platform can solve specific challenges."
+ },
+ {
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business.",
+  "catFam": true,
+  "title": "Student Assistant | Careers at Weld",
+  "kind": "studiejob",
+  "co": "Weld",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "no",
+  "fam": "hr",
+  "sec": [
+   "marketing"
+  ],
+  "famConf": "title",
+  "skills": [
+   "content creation",
+   "CRM",
+   "dataanalyse",
+   "budgettering og forecasting",
+   "kundefeedback"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper med indhold, digital markedsføring og optimering af brugerrejser samt med leadhåndtering, salgsstrategier og CRM. Du indsamler også kundefeedback, arbejder med fastholdelse og bidrager til budgettering, forecasting og finansielle analyser.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3159754/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x326c2abf9e7d",
+  "live": true,
+  "whyEn": "The employer is looking for students in marketing and business.",
+  "blurbEn": "You help with content, digital marketing and optimizing user journeys, as well as lead management, sales strategies and CRM. You also collect customer feedback, work on retention and contribute to budgeting, forecasting and financial analysis."
+ },
+ {
+  "studies": [
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for produktion og logistik.",
+  "catFam": true,
+  "title": "Glade og humørfyldte medarbejdere til Matas",
+  "kind": "studiejob",
+  "co": "MOMENT A/S",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "required",
+  "fam": "marketing",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "plukning",
+   "pakning",
+   "ordenssans",
+   "nøjagtighed",
+   "teamwork"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du plukker og pakker ordrer til Matas' webshop i deres lager i Lynge og lægger varer på plads. Arbejdet foregår i morgen-, eftermiddags- og aftentimer, og du bliver oplært i opgaverne.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3127645/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": true,
+  "id": "x482abfcd7300",
+  "live": true,
+  "whyEn": "The employer is looking for students in production and logistics.",
+  "blurbEn": "You pick and pack orders for Matas' webshop at their warehouse in Lynge and put goods away. The work takes place during morning, afternoon and evening shifts, and you will be trained in the tasks."
+ },
+ {
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
+  "catFam": true,
+  "title": "Engagerede eksamensvagter til Odense",
+  "kind": "studiejob",
+  "co": "MOMENT A/S",
+  "city": "Odense",
+  "region": "fyn",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "required",
+  "fam": "education",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "ansvarlighed",
+   "tålmodighed",
+   "regelforståelse",
+   "serviceindstilling",
+   "grundlæggende it"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du fører tilsyn ved skriftlige og mundtlige eksaminer, tjekker de studerendes fremmøde, uddeler opgaver og sikrer, at eksamensreglerne overholdes. Du kan også få vagter som gangvagt, hvor du holder ro omkring lokalerne, og hjælper de studerende med praktiske spørgsmål.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3178829/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": true,
+  "id": "x97e1a2e77b1d",
+  "live": true,
+  "blurbEn": "You supervise written and oral exams, check students' attendance, distribute tasks, and make sure exam rules are followed. You may also be assigned corridor duty, keeping the premises quiet and helping students with practical questions.",
+  "whyEn": "The employer is looking for students in pedagogy and teaching."
+ },
+ {
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "catFam": true,
+  "title": "Solopraksis på Amager søger 3 medicinstuderende",
+  "kind": "studiejob",
+  "co": "Studerendes Almen Medicinske Selskab (SAMS)",
+  "city": "Amager",
+  "region": "kbh",
+  "hMin": 0,
+  "hMax": 0,
+  "danish": "required",
+  "fam": "health",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "kommunikation",
+   "formidling af information",
+   "patientkonsultation",
+   "WinPLC",
+   "selvstændighed"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du holder selvstændige konsultationer i en solopraksis på Amager i tæt samarbejde med den praktiserende læge. Der er krav om tre vagter om måneden, og hver vagt er 7 timer.",
+  "req": "medicin",
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189324/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x42ebd4521178",
+  "live": true,
+  "whyEn": "The employer is looking for students in medicine and health.",
+  "blurbEn": "You conduct independent consultations in a solo practice in Amager, working closely with the general practitioner. You are required to work three shifts per month, each lasting 7 hours."
+ },
+ {
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, medicin og sundhed.",
+  "catFam": true,
+  "title": "Medicinstuderende søges hurtigst muligt til sygevikariat i lægepraksis i Køge",
+  "kind": "studiejob",
+  "co": "Studerendes Almen Medicinske Selskab (SAMS)",
+  "city": "Køge",
+  "region": "sj",
+  "hMin": 20,
+  "hMax": 25,
+  "danish": "required",
+  "fam": "health",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "blodprøvetagning",
+   "EKG",
+   "spirometri",
+   "vaccination",
+   "blodtryksmåling"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": null,
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du hjælper i en sololægepraksis med kliniske undersøgelser som blodprøvetagning, EKG, spirometri og vaccinationer under lægelig supervision. Der indgår også administrative opgaver.",
+  "req": "medicin",
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189325/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x097e2f3d50e4",
+  "live": true,
+  "whyEn": "The employer is looking for students in administration, medicine, and health.",
+  "blurbEn": "You assist in a solo GP practice with clinical examinations such as blood sampling, ECG, spirometry and vaccinations under medical supervision. Administrative tasks are also included."
+ },
+ {
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "catFam": true,
+  "title": "Stud.med. søges til praksis i Odense N",
+  "kind": "studiejob",
+  "co": "Studerendes Almen Medicinske Selskab (SAMS)",
+  "city": "Odense",
+  "region": "fyn",
+  "hMin": 8,
+  "hMax": 8,
+  "danish": "required",
+  "fam": "health",
+  "sec": [],
+  "famConf": "title",
+  "skills": [
+   "blodprøvetagning",
+   "EKG",
+   "blodtryksmåling",
+   "telefonvisitation",
+   "vagtplanlægning"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du tager telefonvisitation og laver forprøver, vaccinationer og simple konsultationer i en almen praksis i Odense N. Du hjælper også med praktiske opgaver og er med til at planlægge holdets vagter.",
+  "req": "medicin",
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189326/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "xfe84b4886611",
+  "live": true,
+  "whyEn": "The employer is looking for students in medicine and health.",
+  "blurbEn": "You handle telephone triage and carry out preliminary tests, vaccinations and simple consultations in a general practice in Odense N. You also help with practical tasks and plan the team's shifts."
+ },
+ {
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, sprog og kommunikation, teknik og teknologi.",
+  "catFam": true,
+  "title": "Registration Intern (Algiers Algeria)",
+  "kind": "praktik",
+  "co": "FN Byen",
+  "city": "København",
+  "region": "kbh",
+  "hMin": 40,
+  "hMax": 40,
+  "danish": "no",
+  "fam": "engineering",
+  "sec": [
+   "education",
+   "social"
+  ],
+  "famConf": "title",
+  "skills": [
+   "arabisk",
+   "fransk",
+   "engelsk",
+   "Microsoft Outlook, SharePoint ",
+   "analytiske færdigheder"
+  ],
+  "industry": "Jobportal for studerende",
+  "postedAt": null,
+  "deadlineAt": "2027-01-09T00:00:00+00:00",
+  "src": "StuderendeOnline.dk",
+  "blurb": "Du støtter registreringen af asylansøgere og flygtninge i Algier ved at følge SOP'er, forny dokumentation og arkivere og digitalisere sagsfiler. Du deltager også i rådgivning og modtagelse og kan tolke ved samtaler, når det er muligt.",
+  "req": null,
+  "onlySchools": [],
+  "reqStudies": [],
+  "url": "https://studerendeonline.dk/job/3189334/?utm_source=studiematch.dk",
+  "enrichedBy": "ai",
+  "openToAll": false,
+  "id": "x5a4d940056b7",
+  "live": true,
+  "whyEn": "The employer is looking for students in IT, languages and communication, engineering and technology.",
+  "blurbEn": "You support the registration of asylum seekers and refugees in Algiers by following SOPs, renewing documentation, and archiving and digitizing case files. You also take part in counselling and reception and can interpret during interviews when possible."
  },
  {
   "studies": [
@@ -8115,54 +8871,6 @@
  {
   "studies": [
    "jura",
-   "statskundskab",
-   "international udvikling",
-   "miljøvidenskab",
-   "bæredygtighedsstudier",
-   "cand.merc",
-   "global business engineering"
-  ],
-  "why": "Jobbet kræver analyse af sociale og miljømæssige risici i en virksomhed, hvilket passer til jura, samfundsfag og bæredygtighedsfag.",
-  "title": "Intern, Human Rights - Aarhus",
-  "kind": "praktik",
-  "co": "Arla Foods amba",
-  "city": "København",
-  "region": "oj",
-  "hMin": 30,
-  "hMax": 30,
-  "danish": "no",
-  "fam": "sustain",
-  "sec": [
-   "legal",
-   "research"
-  ],
-  "famConf": "text",
-  "skills": [
-   "engelsk kommunikation",
-   "due diligence",
-   "risikovurdering",
-   "dokumentation",
-   "præsentationer"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du laver desktop-research, dokumentation og rapportering til menneskerettighedsrisici og due diligence-projekter i Arlas globale team. Du hjælper også med træningsmateriale, præsentationer og mødeadministration.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/2944171/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x450385ba5840",
-  "live": true,
-  "blurbEn": "You carry out desk research, documentation and reporting on human rights risks and due diligence projects in Arla's global team. You also help with training materials, presentations and meeting administration.",
-  "whyEn": "The job requires analysis of social and environmental risks in a company, which suits law, social science and sustainability studies."
- },
- {
-  "studies": [
-   "jura",
    "erhvervsjura",
    "law",
    "kommunikation",
@@ -8259,8 +8967,8 @@
   "openToAll": false,
   "id": "xa78d9f37fd5e",
   "live": true,
-  "whyEn": "The employer is looking for students in administration.",
-  "blurbEn": "You help various departments with administrative tasks such as data entry, documents, correspondence, and meeting coordination. You can also support project teams with research, data collection, and presentations."
+  "blurbEn": "You help various departments with administrative tasks such as data entry, documents, correspondence, and meeting coordination. You can also support project teams with research, data collection, and presentations.",
+  "whyEn": "The employer is looking for students in administration."
  },
  {
   "studies": [
@@ -8303,8 +9011,8 @@
   "openToAll": false,
   "id": "xe785a79ee532",
   "live": true,
-  "whyEn": "The employer is looking for students in administration.",
-  "blurbEn": "You help with administrative and ad hoc tasks in cytostatics production, including managing large amounts of data in Excel. The work is routine and scheduled on weekdays between 6 a.m. and 6 p.m."
+  "blurbEn": "You help with administrative and ad hoc tasks in cytostatics production, including managing large amounts of data in Excel. The work is routine and scheduled on weekdays between 6 a.m. and 6 p.m.",
+  "whyEn": "The employer is looking for students in administration."
  },
  {
   "studies": [
@@ -8366,8 +9074,8 @@
   "openToAll": false,
   "id": "xb30b93e85717",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, marketing and business, and social science.",
-  "blurbEn": "You plan and run career fairs, student events, and other employer branding activities, and produce content for social media. You also help People & Development with administrative tasks, such as recruitment and onboarding."
+  "blurbEn": "You plan and run career fairs, student events, and other employer branding activities, and produce content for social media. You also help People & Development with administrative tasks, such as recruitment and onboarding.",
+  "whyEn": "The employer is looking for students in administration, marketing and business, and social science."
  },
  {
   "studies": [
@@ -8411,8 +9119,8 @@
   "openToAll": false,
   "id": "x2c788ca9a20d",
   "live": true,
-  "whyEn": "The employer is looking for students in administration and law.",
-  "blurbEn": "You carry out legal research, notes, and draft advice on employment law. You review employment contracts and termination agreements and assist in cases involving dismissals and disputes."
+  "blurbEn": "You carry out legal research, notes, and draft advice on employment law. You review employment contracts and termination agreements and assist in cases involving dismissals and disputes.",
+  "whyEn": "The employer is looking for students in administration and law."
  },
  {
   "studies": [
@@ -8472,8 +9180,8 @@
   "openToAll": false,
   "id": "xc41eac433125",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, languages and communication, and social sciences.",
-  "blurbEn": "You help with internal communication on platforms such as Viva Engage, write newsletters and posts, and create guides and flyers. You also contribute to member service, event planning, and practical administrative tasks."
+  "blurbEn": "You help with internal communication on platforms such as Viva Engage, write newsletters and posts, and create guides and flyers. You also contribute to member service, event planning, and practical administrative tasks.",
+  "whyEn": "The employer is looking for students in administration, languages and communication, and social sciences."
  },
  {
   "studies": [
@@ -12574,55 +13282,6 @@
   "live": true,
   "blurbEn": "You take part in monthly reviews and budget follow-up and assist with forecasts, budgets and financial analyses. You maintain financial databases and Excel models and may take part in ad hoc tasks across the organisation.",
   "whyEn": "The employer is looking for students in economics and auditing, marketing and business, social science."
- },
- {
-  "openToAll": false,
-  "catFam": true,
-  "title": "Student Worker, Development Operations",
-  "kind": "studiejob",
-  "co": "Genmab",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "no",
-  "fam": "operations",
-  "sec": [
-   "finance",
-   "hr"
-  ],
-  "famConf": "title",
-  "skills": [
-   "R",
-   "Python",
-   "CDISC",
-   "statistisk programmering",
-   "dokumentation"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du hjælper Clinical and Statistical Programming med at udvikle og teste små interne værktøjer i R eller Python og arbejder med CDISC-metadata. Du laver også kvalitetskontrol af programmeringsoutput og hjælper med QMS-dokumenter og forberedelse til audits.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3182491/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "studies": [
-   "datalogi",
-   "statistik",
-   "biostatistik",
-   "bioinformatik",
-   "data science",
-   "biotek",
-   "matematik"
-  ],
-  "why": "Jobbet kræver statistisk programmering og interesse for data i en klinisk kontekst, hvilket passer godt til datalogi, statistik og biostatistik.",
-  "id": "x0c107cd07976",
-  "live": true,
-  "blurbEn": "You help Clinical and Statistical Programming develop and test small internal tools in R or Python and work with CDISC metadata. You also perform quality control of programming output and assist with QMS documents and audit preparation.",
-  "whyEn": "The job requires statistical programming and an interest in data in a clinical context, which fits well with data science, statistics and biostatistics."
  },
  {
   "studies": [
@@ -17165,73 +17824,6 @@
  },
  {
   "studies": [
-   "økonomi",
-   "revision",
-   "regnskab",
-   "finans",
-   "finansøkonom",
-   "erhvervsøkonomi",
-   "ha",
-   "cand.merc",
-   "it",
-   "datalogi",
-   "software",
-   "datamatiker",
-   "computer",
-   "data science",
-   "informatik",
-   "ingeniør",
-   "teknologi",
-   "teknik",
-   "engineering",
-   "statskundskab",
-   "samfundsvidenskab",
-   "sociologi",
-   "politik",
-   "antropologi",
-   "samfundsfag",
-   "socialvidenskab"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, IT, teknik og teknologi.",
-  "catFam": true,
-  "title": "Bliv studentermedhjælper i Market & Liquidity Risk",
-  "kind": "studiejob",
-  "co": "Nykredit",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 15,
-  "hMax": 15,
-  "danish": "plus",
-  "fam": "bi",
-  "sec": [
-   "finance"
-  ],
-  "famConf": "title",
-  "skills": [
-   "SQL",
-   "Python",
-   "dataanalyse",
-   "risikostyring",
-   "finansielle markeder"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du overvåger og kvalitetssikrer koncernens markeds-, modparts- og likviditetsrisici og følger op på datafejl. Du laver databehandling, analyser og rapportering til direktion og bestyrelse.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3184552/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x127ee505cf78",
-  "live": true,
-  "blurbEn": "You monitor and quality-assure the group's market, counterparty and liquidity risks and follow up on data errors. You carry out data processing, analyses and reporting for the executive management and board of directors.",
-  "whyEn": "The employer is looking for students in economics and auditing, IT, engineering, and technology."
- },
- {
-  "studies": [
    "kommunikation",
    "journalistik",
    "medie",
@@ -21707,53 +22299,6 @@
   "whyEn": "The employer is looking for students in language and communication, humanities, food, and veterinary science."
  },
  {
-  "studies": [
-   "økonomi",
-   "revision",
-   "regnskab",
-   "finans",
-   "finansøkonom",
-   "erhvervsøkonomi",
-   "ha",
-   "cand.merc"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision.",
-  "catFam": true,
-  "title": "Praktikant inden for Økonomi, Bogføring og Revision – Horsens",
-  "kind": "praktik",
-  "co": "Datadein ApS",
-  "city": "Horsens",
-  "region": "mvj",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "plus",
-  "fam": "finance",
-  "sec": [],
-  "famConf": "title",
-  "skills": [
-   "bogføring",
-   "moms",
-   "afstemning af konti",
-   "Excel",
-   "regnskabssystemer"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": "2027-03-16T00:00:00+00:00",
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du bogfører bilag, afstemmer bankkonti, debitorer og kreditorer og klargør momsopgørelser for kunderne. Du deltager også i måneds- og årsregnskaber samt assistance til revisionsopgaver på kontoret i Horsens.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3181082/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "xb6e3fd95459a",
-  "live": true,
-  "blurbEn": "You record accounting vouchers, reconcile bank accounts, debtors, and creditors, and prepare VAT returns for clients. You also take part in monthly and annual accounts and assist with audit tasks at the Horsens office.",
-  "whyEn": "The employer is looking for students in economics and auditing."
- },
- {
   "openToAll": false,
   "catFam": true,
   "title": "Kreativ studentermedhjælper med flair for grafisk design og digital kommunikation til Madskoler",
@@ -24575,49 +25120,6 @@
   "live": true,
   "blurbEn": "You work with bookkeeping, accounts receivable and payable management, reconciliations, and tax for BDO's clients in financial outsourcing. You may also help with payroll processing and advisory work.",
   "whyEn": "The employer is looking for students in economics and auditing, social science."
- },
- {
-  "studies": [
-   "pædagog",
-   "lærer",
-   "pædagogik",
-   "undervisning"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning.",
-  "catFam": true,
-  "title": "Engagerede eksamensvagter til Odense",
-  "kind": "studiejob",
-  "co": "MOMENT A/S",
-  "city": "Odense",
-  "region": "fyn",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "required",
-  "fam": "education",
-  "sec": [],
-  "famConf": "title",
-  "skills": [
-   "ansvarlighed",
-   "tålmodighed",
-   "regelforståelse",
-   "serviceindstilling",
-   "grundlæggende it"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du fører tilsyn ved skriftlige og mundtlige eksaminer, tjekker de studerendes fremmøde, uddeler opgaver og sikrer, at eksamensreglerne overholdes. Du kan også få vagter som gangvagt, hvor du holder ro omkring lokalerne, og hjælper de studerende med praktiske spørgsmål.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3178829/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": true,
-  "id": "x97e1a2e77b1d",
-  "live": true,
-  "blurbEn": "You supervise written and oral exams, check students' attendance, distribute tasks, and make sure exam rules are followed. You may also be assigned corridor duty, keeping the premises quiet and helping students with practical questions.",
-  "whyEn": "The employer is looking for students in pedagogy and teaching."
  },
  {
   "openToAll": false,
@@ -31203,8 +31705,8 @@
   "openToAll": false,
   "id": "x3a9f48d0c728",
   "live": true,
-  "whyEn": "The employer is looking for students in technology and engineering, production, and logistics.",
-  "blurbEn": "You monitor production processes and perform quality control on the ABL90 production in Brønshøj, and you assess deviations against requirement specifications and drawings. You also take part in process optimization with lean tools and in testing design updates, where you prepare protocols and reports"
+  "blurbEn": "You monitor production processes and perform quality control on the ABL90 production in Brønshøj, and you assess deviations against requirement specifications and drawings. You also take part in process optimization with lean tools and in testing design updates, where you prepare protocols and reports",
+  "whyEn": "The employer is looking for students in technology and engineering, production, and logistics."
  },
  {
   "studies": [
@@ -37804,62 +38306,6 @@
  },
  {
   "studies": [
-   "kommunikation",
-   "journalistik",
-   "medie",
-   "sprog",
-   "engelsk",
-   "tysk",
-   "fransk",
-   "spansk",
-   "humanistisk",
-   "humaniora",
-   "historie",
-   "filosofi",
-   "kultur",
-   "dansk",
-   "arkitekt",
-   "design",
-   "kunst"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, arkitektur, kunst og design.",
-  "catFam": true,
-  "title": "Studentermedhjælper som content creator til læreruddannelsens Instagram",
-  "kind": "studiejob",
-  "co": "Professionshøjskolen Absalon",
-  "city": "Vordingborg",
-  "region": "sj",
-  "hMin": 10,
-  "hMax": 10,
-  "danish": "required",
-  "fam": "marketing",
-  "sec": [],
-  "famConf": "title",
-  "skills": [
-   "content creation",
-   "visuel kommunikation",
-   "Instagram",
-   "tekstforfatning",
-   "IT-systemer"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": "2026-12-30T00:00:00+00:00",
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du laver billeder, stories, reels og tekstopslag til læreruddannelsens Instagram i Vordingborg. Du planlægger og producerer indhold sammen med andre content creators efter en fælles indholdskalender.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3165577/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "xba99202652f6",
-  "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design.",
-  "blurbEn": "You create images, stories, reels, and text posts for the teacher training program's Instagram in Vordingborg. You plan and produce content together with other content creators according to a shared content calendar."
- },
- {
-  "studies": [
    "naturvidenskab",
    "biologi",
    "kemi",
@@ -40155,55 +40601,6 @@
   "live": true,
   "blurbEn": "You plan and produce social media content and help develop ideas and concepts for campaigns and videos. You write texts for online and offline platforms, edit simple videos and images, and follow up on how the efforts perform.",
   "whyEn": "The job requires professional knowledge of communication, content production, and marketing of content on social media."
- },
- {
-  "studies": [
-   "ha",
-   "erhvervsøkonomi",
-   "business",
-   "marketing",
-   "markedsføring",
-   "cand.merc",
-   "handel",
-   "global business"
-  ],
-  "why": "Arbejdsgiveren søger studerende inden for marketing og business.",
-  "catFam": true,
-  "title": "Student Assistant | Careers at Weld",
-  "kind": "studiejob",
-  "co": "Weld",
-  "city": "København",
-  "region": "kbh",
-  "hMin": 0,
-  "hMax": 0,
-  "danish": "no",
-  "fam": "hr",
-  "sec": [
-   "marketing"
-  ],
-  "famConf": "title",
-  "skills": [
-   "dataanalyse",
-   "crm",
-   "digital marketing",
-   "budgetering",
-   "kundefeedback"
-  ],
-  "industry": "Jobportal for studerende",
-  "postedAt": null,
-  "deadlineAt": null,
-  "src": "StuderendeOnline.dk",
-  "blurb": "Du hjælper med indhold, digitale marketingstrategier og optimering af brugerrejser samt med lead-håndtering, salgsstrategi og CRM. Du arbejder også med kundeengagement, fastholdelse og støtte til budgettering, forecasting og finansiel analyse.",
-  "req": null,
-  "onlySchools": [],
-  "reqStudies": [],
-  "url": "https://studerendeonline.dk/job/3159754/?utm_source=studiematch.dk",
-  "enrichedBy": "ai",
-  "openToAll": false,
-  "id": "x326c2abf9e7d",
-  "live": true,
-  "blurbEn": "You help with content, digital marketing strategies, and optimizing customer journeys, as well as lead management, sales strategy, and CRM. You also work on customer engagement, retention, and support for budgeting, forecasting, and financial analysis.",
-  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "studies": [
@@ -44346,8 +44743,8 @@
   "openToAll": false,
   "id": "x4f642433f0c8",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, engineering and technology.",
-  "blurbEn": "You support product managers with business cases, financial analyses, and product roadmaps across portfolios. You also produce market and technology analyses and Power BI reports on product management processes."
+  "blurbEn": "You support product managers with business cases, financial analyses, and product roadmaps across portfolios. You also produce market and technology analyses and Power BI reports on product management processes.",
+  "whyEn": "The employer is looking for students in marketing and business, engineering and technology."
  },
  {
   "catFam": true,
@@ -44464,8 +44861,8 @@
   "openToAll": false,
   "id": "x9ad20cc35130",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication, social sciences.",
-  "blurbEn": "You follow products from sketch to store by managing orders, samples, and supplier relations in ERP systems. You negotiate lead times and prices and make sure production runs according to plan."
+  "blurbEn": "You follow products from sketch to store by managing orders, samples, and supplier relations in ERP systems. You negotiate lead times and prices and make sure production runs according to plan.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication, social sciences."
  },
  {
   "title": "PRAKTIKANT I CAFÉ & BUTIK • RANDERS REGNSKOV  I det omfang, der er plads, er det muligt for elever at komme i ulønnet praktik i Randers Regnskov.",
@@ -44650,8 +45047,8 @@
   "openToAll": false,
   "id": "x102b9e35aee4",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, economics and auditing, social science.",
-  "blurbEn": "You support advisory work for corporate clients on pension schemes and health insurance, or work with claims and administration of business insurance. You collaborate closely with specialists, advisors, and clients."
+  "blurbEn": "You support advisory work for corporate clients on pension schemes and health insurance, or work with claims and administration of business insurance. You collaborate closely with specialists, advisors, and clients.",
+  "whyEn": "The employer is looking for students in administration, economics and auditing, social science."
  },
  {
   "studies": [
@@ -44707,8 +45104,8 @@
   "openToAll": false,
   "id": "x529b71a5032f",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You build and improve internal trading systems, analytics tools, and dashboards together with experienced developers. You integrate market data from external providers and work directly with traders and analysts on their needs."
+  "blurbEn": "You build and improve internal trading systems, analytics tools, and dashboards together with experienced developers. You integrate market data from external providers and work directly with traders and analysts on their needs.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -44771,8 +45168,8 @@
   "openToAll": false,
   "id": "x1383abc2dbbf",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, economics and auditing, and engineering and technology.",
-  "blurbEn": "You prepare payroll, invoicing, and monthly reports and help draft procedures in a new quality management system. You also coordinate internal events, obtain quotes, and do smaller analyses for an engineering firm in Stilling."
+  "blurbEn": "You prepare payroll, invoicing, and monthly reports and help draft procedures in a new quality management system. You also coordinate internal events, obtain quotes, and do smaller analyses for an engineering firm in Stilling.",
+  "whyEn": "The employer is looking for students in administration, economics and auditing, and engineering and technology."
  },
  {
   "studies": [
@@ -44834,8 +45231,8 @@
   "openToAll": false,
   "id": "xfc10ebda6fd9",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You write and publish posts on the company's Danish LinkedIn profile and update the website with customer cases. You translate and adapt Swedish marketing material for Danish customers and send emails to existing customers."
+  "blurbEn": "You write and publish posts on the company's Danish LinkedIn profile and update the website with customer cases. You translate and adapt Swedish marketing material for Danish customers and send emails to existing customers.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -44884,8 +45281,8 @@
   "openToAll": false,
   "id": "x74f47e90dda3",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You help develop and maintain C++ software for embedded systems in a defence and aviation project. You take part in task planning and technical problem-solving alongside experienced engineers."
+  "blurbEn": "You help develop and maintain C++ software for embedded systems in a defence and aviation project. You take part in task planning and technical problem-solving alongside experienced engineers.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -44928,8 +45325,8 @@
   "openToAll": false,
   "id": "x7b575a7f35af",
   "live": true,
-  "whyEn": "The employer is looking for students in HR.",
-  "blurbEn": "You draft employment contracts, terminations, warnings, and training agreements, and manage courses and personnel files. You also check suppliers' payroll and timesheets, as well as certificates in relevant systems."
+  "blurbEn": "You draft employment contracts, terminations, warnings, and training agreements, and manage courses and personnel files. You also check suppliers' payroll and timesheets, as well as certificates in relevant systems.",
+  "whyEn": "The employer is looking for students in HR."
  },
  {
   "catFam": true,
@@ -45035,8 +45432,8 @@
   "openToAll": false,
   "id": "x998c62c2fbb1",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You assist the development team with front-end tasks, such as improving the user interface, accessibility, and system testing. You implement code that is deployed at customers' sites."
+  "blurbEn": "You assist the development team with front-end tasks, such as improving the user interface, accessibility, and system testing. You implement code that is deployed at customers' sites.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -45095,8 +45492,8 @@
   "openToAll": false,
   "id": "xc1ea9960d383",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You work on back-end tasks in PHP and Laravel, such as new features and integrations, performance improvements, and modernising existing code. Your code is deployed at the company's customers."
+  "blurbEn": "You work on back-end tasks in PHP and Laravel, such as new features and integrations, performance improvements, and modernising existing code. Your code is deployed at the company's customers.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "catFam": true,
@@ -45189,8 +45586,8 @@
   "openToAll": false,
   "id": "x4a36a828c3b3",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, architecture, art and design.",
-  "blurbEn": "You serve guests at the ticket desk and in the shop, keep the public areas clean and welcoming, and handle digital film screenings and bar service at special events. At times you also work with guest services at the open-air cinema at Filmtaget."
+  "blurbEn": "You serve guests at the ticket desk and in the shop, keep the public areas clean and welcoming, and handle digital film screenings and bar service at special events. At times you also work with guest services at the open-air cinema at Filmtaget.",
+  "whyEn": "The employer is looking for students in language and communication, architecture, art and design."
  },
  {
   "studies": [
@@ -45238,8 +45635,8 @@
   "openToAll": false,
   "id": "x097a586e74cb",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication.",
-  "blurbEn": "You support volunteer seniors in Sesam's four senior clubs in Copenhagen and help start a new club in Vanløse. You also do outreach work, coordinate with partners, and prepare communication materials."
+  "blurbEn": "You support volunteer seniors in Sesam's four senior clubs in Copenhagen and help start a new club in Vanløse. You also do outreach work, coordinate with partners, and prepare communication materials.",
+  "whyEn": "The employer is looking for students in language and communication."
  },
  {
   "studies": [
@@ -45280,8 +45677,8 @@
   "openToAll": false,
   "id": "x99c34a36a298",
   "live": true,
-  "whyEn": "The employer is looking for students in architecture, art and design.",
-  "blurbEn": "You work in an architecture team alongside experienced architects on housing, educational, and landscape projects. You help develop projects within urban planning, user involvement, and sustainability."
+  "blurbEn": "You work in an architecture team alongside experienced architects on housing, educational, and landscape projects. You help develop projects within urban planning, user involvement, and sustainability.",
+  "whyEn": "The employer is looking for students in architecture, art and design."
  },
  {
   "studies": [
@@ -45322,8 +45719,8 @@
   "openToAll": false,
   "id": "xf9ee9534020d",
   "live": true,
-  "whyEn": "The employer is looking for students in architecture, art and design.",
-  "blurbEn": "You work in an architecture team on housing, educational, and landscape projects and contribute to designing and developing the projects. The internship lasts at least 5 months and starts in February or September."
+  "blurbEn": "You work in an architecture team on housing, educational, and landscape projects and contribute to designing and developing the projects. The internship lasts at least 5 months and starts in February or September.",
+  "whyEn": "The employer is looking for students in architecture, art and design."
  },
  {
   "title": "Bygningskonstruktørpraktikant i Aarhus, Silkeborg eller Herning",
@@ -45406,8 +45803,8 @@
   "openToAll": false,
   "id": "xad3f48788c57",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "You work in a project team on building construction and get your own tasks while collaborating closely with the rest of the team. The posting does not state a fixed application deadline, as interviews are held on an ongoing basis."
+  "blurbEn": "You work in a project team on building construction and get your own tasks while collaborating closely with the rest of the team. The posting does not state a fixed application deadline, as interviews are held on an ongoing basis.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -45474,8 +45871,8 @@
   "openToAll": false,
   "id": "x9d0448effe29",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, marketing and business, languages and communication.",
-  "blurbEn": "You coordinate the company's internal communication, write newsletters and LinkedIn posts, and maintain the website in WordPress. You plan webinars and events, handle merch purchasing, and serve as liaison to an external digital agency."
+  "blurbEn": "You coordinate the company's internal communication, write newsletters and LinkedIn posts, and maintain the website in WordPress. You plan webinars and events, handle merch purchasing, and serve as liaison to an external digital agency.",
+  "whyEn": "The employer is looking for students in administration, marketing and business, languages and communication."
  },
  {
   "studies": [
@@ -45523,8 +45920,8 @@
   "openToAll": false,
   "id": "x92eef1535925",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You help the marketing manager with online and offline campaigns, including organic and paid posts on Facebook and Instagram, as well as ads in Google Ads. You also create content for email marketing and write blog articles."
+  "blurbEn": "You help the marketing manager with online and offline campaigns, including organic and paid posts on Facebook and Instagram, as well as ads in Google Ads. You also create content for email marketing and write blog articles.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "catFam": true,
@@ -45613,8 +46010,8 @@
   "openToAll": false,
   "id": "x7b1d43a325a2",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology.",
-  "blurbEn": "You'll be assigned to one or more consulting projects, working in a team on mechanical engineering development and idea generation. You may take responsibility for a defined task, with guidance from experienced colleagues."
+  "blurbEn": "You'll be assigned to one or more consulting projects, working in a team on mechanical engineering development and idea generation. You may take responsibility for a defined task, with guidance from experienced colleagues.",
+  "whyEn": "The employer is looking for students in engineering and technology."
  },
  {
   "catFam": true,
@@ -45708,8 +46105,8 @@
   "openToAll": false,
   "id": "x61d629477bf7",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology, construction, and building design.",
-  "blurbEn": "You help with planning, managing contracts and daily coordination at construction sites in the Greater Copenhagen area. You work from the head office in Glostrup and are often out at the construction sites."
+  "blurbEn": "You help with planning, managing contracts and daily coordination at construction sites in the Greater Copenhagen area. You work from the head office in Glostrup and are often out at the construction sites.",
+  "whyEn": "The employer is looking for students in engineering and technology, construction, and building design."
  },
  {
   "studies": [
@@ -45758,8 +46155,8 @@
   "openToAll": false,
   "id": "x53e6c35dd71d",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You systematically call business leaders, research the right contacts and book qualified meetings for the sales team. About a third of your time goes to research, analysing which customers convert best, and supporting Google Ads and LinkedIn."
+  "blurbEn": "You systematically call business leaders, research the right contacts and book qualified meetings for the sales team. About a third of your time goes to research, analysing which customers convert best, and supporting Google Ads and LinkedIn.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "studies": [
@@ -45819,8 +46216,8 @@
   "openToAll": false,
   "id": "x3c4349b37961",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You take over websites, content and social media across the group's companies and plan campaigns based on a trade fair calendar. You write articles and brochures that explain technical knowledge for non-specialists, and create visual content mainly using AI tools."
+  "blurbEn": "You take over websites, content and social media across the group's companies and plan campaigns based on a trade fair calendar. You write articles and brochures that explain technical knowledge for non-specialists, and create visual content mainly using AI tools.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -45868,8 +46265,8 @@
   "openToAll": false,
   "id": "xaf37efcb4580",
   "live": true,
-  "whyEn": "The employer is looking for students in social sciences.",
-  "blurbEn": "You review and revise the company's ISO 9001 procedures, interview employees and write process descriptions. The task may later expand to ISO 14001 and ESG reporting, and you take part in external audits at customers and suppliers."
+  "blurbEn": "You review and revise the company's ISO 9001 procedures, interview employees and write process descriptions. The task may later expand to ISO 14001 and ESG reporting, and you take part in external audits at customers and suppliers.",
+  "whyEn": "The employer is looking for students in social sciences."
  },
  {
   "openToAll": false,
@@ -45962,8 +46359,8 @@
   "openToAll": false,
   "id": "xbd2afc263e6b",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "You screen buildings for reuse potential and register building materials in the field. You also develop digital tools and spreadsheets for circular construction."
+  "blurbEn": "You screen buildings for reuse potential and register building materials in the field. You also develop digital tools and spreadsheets for circular construction.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -46009,8 +46406,8 @@
   "openToAll": false,
   "id": "xd9c53aa6d5a2",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing.",
-  "blurbEn": "You follow the advisers' work at the bank and help with various tasks in customer relationships. You apply your theoretical knowledge in practice alongside experienced colleagues."
+  "blurbEn": "You follow the advisers' work at the bank and help with various tasks in customer relationships. You apply your theoretical knowledge in practice alongside experienced colleagues.",
+  "whyEn": "The employer is looking for students in economics and auditing."
  },
  {
   "studies": [
@@ -46058,8 +46455,8 @@
   "openToAll": false,
   "id": "xa07b187598aa",
   "live": true,
-  "whyEn": "The employer is looking for students in administration and IT.",
-  "blurbEn": "You map manual workflows in the company's quotation and administration department and build automated flows in Power Automate and Power Apps. You maintain data and fix errors in the data flows between the two departments."
+  "blurbEn": "You map manual workflows in the company's quotation and administration department and build automated flows in Power Automate and Power Apps. You maintain data and fix errors in the data flows between the two departments.",
+  "whyEn": "The employer is looking for students in administration and IT."
  },
  {
   "catFam": true,
@@ -46170,8 +46567,8 @@
   "openToAll": false,
   "id": "xbae843d14eac",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, languages and communication, and humanities.",
-  "blurbEn": "You write articles about women's everyday lives, finances and health, and create content for newsletters, social media and video. You also take an active role in dialogue with readers, for example through columns."
+  "blurbEn": "You write articles about women's everyday lives, finances and health, and create content for newsletters, social media and video. You also take an active role in dialogue with readers, for example through columns.",
+  "whyEn": "The employer is looking for students in IT, languages and communication, and humanities."
  },
  {
   "studies": [
@@ -46280,8 +46677,8 @@
   "openToAll": false,
   "id": "xcf8396362698",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences.",
-  "blurbEn": "You carry out research, background analyses and media monitoring, and take part in client meetings. You contribute to communication, public affairs and press strategies for the agency's clients."
+  "blurbEn": "You carry out research, background analyses and media monitoring, and take part in client meetings. You contribute to communication, public affairs and press strategies for the agency's clients.",
+  "whyEn": "The employer is looking for students in language and communication, humanities and social sciences."
  },
  {
   "studies": [
@@ -46332,8 +46729,8 @@
   "openToAll": false,
   "id": "x453c0edc5f40",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology, electrical, mechanical and design.",
-  "blurbEn": "You work on electrical design tasks (LV/MV) such as control panels, cable layout and power supply systems, and carry out grid quality and stability analyses and simulations. You also contribute to concept development, technical advice and documentation in project groups."
+  "blurbEn": "You work on electrical design tasks (LV/MV) such as control panels, cable layout and power supply systems, and carry out grid quality and stability analyses and simulations. You also contribute to concept development, technical advice and documentation in project groups.",
+  "whyEn": "The employer is looking for students in engineering and technology, electrical, mechanical and design."
  },
  {
   "studies": [
@@ -46431,8 +46828,8 @@
   "openToAll": false,
   "id": "x8d47e3a331bf",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You test new features in Trackman's web applications from a user perspective and document findings and bugs, which you communicate to developers and product teams. You also help maintain test documentation and take part in team meetings."
+  "blurbEn": "You test new features in Trackman's web applications from a user perspective and document findings and bugs, which you communicate to developers and product teams. You also help maintain test documentation and take part in team meetings.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -46476,8 +46873,8 @@
   "openToAll": false,
   "id": "x821ad5af1a08",
   "live": true,
-  "whyEn": "The employer is looking for students in pedagogy and teaching.",
-  "blurbEn": "You work as a substitute educator at residential homes and in day-care institutions in Zealand, typically on day, evening, night or weekend shifts. Tasks and workplaces vary, and you choose shifts based on your calendar."
+  "blurbEn": "You work as a substitute educator at residential homes and in day-care institutions in Zealand, typically on day, evening, night or weekend shifts. Tasks and workplaces vary, and you choose shifts based on your calendar.",
+  "whyEn": "The employer is looking for students in pedagogy and teaching."
  },
  {
   "studies": [
@@ -46568,8 +46965,8 @@
   "openToAll": false,
   "id": "xe1a4f162eaeb",
   "live": true,
-  "whyEn": "The employer is looking for students in production and logistics.",
-  "blurbEn": "Students can do an internship, a project collaboration, or write a bachelor's or master's thesis with the company on real-world problems. The application must describe purpose, subject area, duration, period, content, and requirements from the programme."
+  "blurbEn": "Students can do an internship, a project collaboration, or write a bachelor's or master's thesis with the company on real-world problems. The application must describe purpose, subject area, duration, period, content, and requirements from the programme.",
+  "whyEn": "The employer is looking for students in production and logistics."
  },
  {
   "studies": [
@@ -46615,8 +47012,8 @@
   "openToAll": false,
   "id": "x3e0ee6034e40",
   "live": true,
-  "whyEn": "The employer is looking for students in production and logistics.",
-  "blurbEn": "You document and map supply chain processes from order to delivery and identify bottlenecks and unnecessary workflows. You work with MRP planning and help assess where processes can be automated and what data needs arise when developing a WMS."
+  "blurbEn": "You document and map supply chain processes from order to delivery and identify bottlenecks and unnecessary workflows. You work with MRP planning and help assess where processes can be automated and what data needs arise when developing a WMS.",
+  "whyEn": "The employer is looking for students in production and logistics."
  },
  {
   "studies": [
@@ -46675,8 +47072,8 @@
   "openToAll": false,
   "id": "x7d714ac298a3",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science, mathematics and physics.",
-  "blurbEn": "You build forecast models and analyses of revenue and payments, and work with machine learning and AI agents. You link deviations in the figures to what they mean for the business."
+  "blurbEn": "You build forecast models and analyses of revenue and payments, and work with machine learning and AI agents. You link deviations in the figures to what they mean for the business.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science, mathematics and physics."
  },
  {
   "title": "Søg praktik- eller elevplads - OBH Rådgivende ingeniører",
@@ -46766,8 +47163,8 @@
   "openToAll": false,
   "id": "x47d50b092aed",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, marketing and business.",
-  "blurbEn": "You handle customer inquiries and help evaluate and improve customer service and customer journeys. You also handle administrative, financial, and marketing tasks, as well as ad hoc and event tasks."
+  "blurbEn": "You handle customer inquiries and help evaluate and improve customer service and customer journeys. You also handle administrative, financial, and marketing tasks, as well as ad hoc and event tasks.",
+  "whyEn": "The employer is looking for students in administration, marketing and business."
  },
  {
   "catFam": true,
@@ -46864,8 +47261,8 @@
   "openToAll": false,
   "id": "x3c425c6ca8d9",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology, construction, and building design.",
-  "blurbEn": "You work on design and structural calculations for steel structures and take part in bid preparation and project management. The work takes place in the office, in production in Hobro, and at construction sites during assembly."
+  "blurbEn": "You work on design and structural calculations for steel structures and take part in bid preparation and project management. The work takes place in the office, in production in Hobro, and at construction sites during assembly.",
+  "whyEn": "The employer is looking for students in engineering and technology, construction, and building design."
  },
  {
   "studies": [
@@ -46911,8 +47308,8 @@
   "openToAll": false,
   "id": "xdac3e4fb8fcd",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You identify and qualify leads and contact managers at Danish companies by phone and email to present Cand's solutions. You also advise business leaders on talent development."
+  "blurbEn": "You identify and qualify leads and contact managers at Danish companies by phone and email to present Cand's solutions. You also advise business leaders on talent development.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "catFam": true,
@@ -47011,8 +47408,8 @@
   "openToAll": false,
   "id": "x87d13476f3c4",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, economics, and auditing.",
-  "blurbEn": "You assist property administrators and controllers with changes of ownership, administrator responses, consumption statements, and notices of housing and common expenses. You also work with bookkeeping and reconciliations and speak with owners, cooperative members, and tenants."
+  "blurbEn": "You assist property administrators and controllers with changes of ownership, administrator responses, consumption statements, and notices of housing and common expenses. You also work with bookkeeping and reconciliations and speak with owners, cooperative members, and tenants.",
+  "whyEn": "The employer is looking for students in administration, economics, and auditing."
  },
  {
   "studies": [
@@ -47056,8 +47453,8 @@
   "openToAll": false,
   "id": "xbbee98219e16",
   "live": true,
-  "whyEn": "The employer is looking for students in pedagogy and teaching.",
-  "blurbEn": "You step in as an hourly-paid substitute at short notice and support children and young people with special needs during day, evening, and weekend shifts. Tasks include pedagogical and practical work as well as 1:1 support."
+  "blurbEn": "You step in as an hourly-paid substitute at short notice and support children and young people with special needs during day, evening, and weekend shifts. Tasks include pedagogical and practical work as well as 1:1 support.",
+  "whyEn": "The employer is looking for students in pedagogy and teaching."
  },
  {
   "studies": [
@@ -47099,8 +47496,8 @@
   "openToAll": false,
   "id": "x62cf15ec2559",
   "live": true,
-  "whyEn": "The employer is looking for students in climate, environment, and energy.",
-  "blurbEn": "You check that documentation and supplier data meet applicable requirements, and follow up on missing material between sales, production, and suppliers. You work in the IT system Dalux and can help improve workflows."
+  "blurbEn": "You check that documentation and supplier data meet applicable requirements, and follow up on missing material between sales, production, and suppliers. You work in the IT system Dalux and can help improve workflows.",
+  "whyEn": "The employer is looking for students in climate, environment, and energy."
  },
  {
   "studies": [
@@ -47141,8 +47538,8 @@
   "openToAll": false,
   "id": "x014df7966cba",
   "live": true,
-  "whyEn": "The employer is looking for students in administration.",
-  "blurbEn": "You handle administrative and practical tasks in the organisation, coordinate planning and projects, and support members in membercare. You also work with IT and digital tools."
+  "blurbEn": "You handle administrative and practical tasks in the organisation, coordinate planning and projects, and support members in membercare. You also work with IT and digital tools.",
+  "whyEn": "The employer is looking for students in administration."
  },
  {
   "studies": [
@@ -47194,8 +47591,8 @@
   "openToAll": false,
   "id": "x4e5fd537107f",
   "live": true,
-  "whyEn": "The employer is looking for students in medicine and health.",
-  "blurbEn": "You assign clients to psychologists, match them, and guide them safely through the treatment process. You support psychologists in specific client cases and speak with partners, e.g. insurance companies."
+  "blurbEn": "You assign clients to psychologists, match them, and guide them safely through the treatment process. You support psychologists in specific client cases and speak with partners, e.g. insurance companies.",
+  "whyEn": "The employer is looking for students in medicine and health."
  },
  {
   "openToAll": false,
@@ -47307,8 +47704,8 @@
   "openToAll": false,
   "id": "x45fabe213fd5",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You plan and create content for Facebook and LinkedIn, photograph and edit images and short videos in Canva, and follow up with analyses of results. You also answer enquiries on social media."
+  "blurbEn": "You plan and create content for Facebook and LinkedIn, photograph and edit images and short videos in Canva, and follow up with analyses of results. You also answer enquiries on social media.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -47368,8 +47765,8 @@
   "openToAll": false,
   "id": "xfe7d37f50a31",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You write emails and email flows in ActiveCampaign for VS Klub and Gated Content, and set up forms with confirmation emails. You help plan the email strategy and annual calendar and analyse the results."
+  "blurbEn": "You write emails and email flows in ActiveCampaign for VS Klub and Gated Content, and set up forms with confirmation emails. You help plan the email strategy and annual calendar and analyse the results.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -47417,8 +47814,8 @@
   "openToAll": true,
   "id": "x567c625983f9",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You find new leads, update and clean data in the CRM system, and call companies to clarify information. You support two salespeople with practical sales tasks and can take part in customer meetings."
+  "blurbEn": "You find new leads, update and clean data in the CRM system, and call companies to clarify information. You support two salespeople with practical sales tasks and can take part in customer meetings.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "studies": [
@@ -47474,8 +47871,8 @@
   "openToAll": false,
   "id": "xdb44e7526841",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, pedagogy and teaching, and social science.",
-  "blurbEn": "You are part of the secretariat under Børn & Kultur in Esbjerg Municipality and help with projects, reports, and communication materials. You also conduct surveys, interviews, and data processing, as well as case summaries and notes for the political committees."
+  "blurbEn": "You are part of the secretariat under Børn & Kultur in Esbjerg Municipality and help with projects, reports, and communication materials. You also conduct surveys, interviews, and data processing, as well as case summaries and notes for the political committees.",
+  "whyEn": "The employer is looking for students in administration, pedagogy and teaching, and social science."
  },
  {
   "studies": [
@@ -47517,8 +47914,8 @@
   "openToAll": false,
   "id": "xd08fc6b65afd",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "You get your own construction tasks in one of three tracks: bid calculation, construction site, or ICT, with support from a mentor and a training plan. The internship starts with an introduction day and ends with an evaluation."
+  "blurbEn": "You get your own construction tasks in one of three tracks: bid calculation, construction site, or ICT, with support from a mentor and a training plan. The internship starts with an introduction day and ends with an evaluation.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -47569,8 +47966,8 @@
   "openToAll": false,
   "id": "xdf4223d09636",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You work on client projects with digital solutions alongside consultants, and you are assigned to a project where you solve development tasks. More responsibility follows as your skills grow."
+  "blurbEn": "You work on client projects with digital solutions alongside consultants, and you are assigned to a project where you solve development tasks. More responsibility follows as your skills grow.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -47616,8 +48013,8 @@
   "openToAll": false,
   "id": "xf657c56e91c8",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You set up, optimize and monitor ads on Google, Meta and LinkedIn for e-commerce and B2B clients, together with three Paid specialists. You write ad copy, prepare reports and may join client meetings."
+  "blurbEn": "You set up, optimize and monitor ads on Google, Meta and LinkedIn for e-commerce and B2B clients, together with three Paid specialists. You write ad copy, prepare reports and may join client meetings.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "studies": [
@@ -47664,8 +48061,8 @@
   "openToAll": false,
   "id": "xfd2e14ecedb9",
   "live": true,
-  "whyEn": "The employer is looking for students in law and social sciences.",
-  "blurbEn": "You work in the insolvency and debt collection department alongside the lawyers, handling bankruptcy, reconstruction and debt collection cases. You receive ongoing training on the tasks."
+  "blurbEn": "You work in the insolvency and debt collection department alongside the lawyers, handling bankruptcy, reconstruction and debt collection cases. You receive ongoing training on the tasks.",
+  "whyEn": "The employer is looking for students in law and social sciences."
  },
  {
   "studies": [
@@ -47712,8 +48109,8 @@
   "openToAll": false,
   "id": "xe04259cfb4c0",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology, construction, and building design.",
-  "blurbEn": "You take part in daily advisory work, including condition assessments, maintenance plans and technical reviews, mainly of older buildings. You also follow renovation projects from planning to completion."
+  "blurbEn": "You take part in daily advisory work, including condition assessments, maintenance plans and technical reviews, mainly of older buildings. You also follow renovation projects from planning to completion.",
+  "whyEn": "The employer is looking for students in engineering and technology, construction, and building design."
  },
  {
   "studies": [
@@ -47763,8 +48160,8 @@
   "openToAll": false,
   "id": "x4e99259950a9",
   "live": true,
-  "whyEn": "The employer is looking for students in medicine and health.",
-  "blurbEn": "You work as a substitute nurse on nursing shifts for PlejeVikars clients in the healthcare sector. You choose where and when you work by signing up in your calendar."
+  "blurbEn": "You work as a substitute nurse on nursing shifts for PlejeVikars clients in the healthcare sector. You choose where and when you work by signing up in your calendar.",
+  "whyEn": "The employer is looking for students in medicine and health."
  },
  {
   "studies": [
@@ -47809,8 +48206,8 @@
   "openToAll": false,
   "id": "xcb6c8a85c79f",
   "live": true,
-  "whyEn": "The employer is looking for students in IT.",
-  "blurbEn": "You work with IT infrastructure operations for the financial sector and receive tasks that match your interests, with a mentor by your side. Tasks are agreed on an ongoing basis with you."
+  "blurbEn": "You work with IT infrastructure operations for the financial sector and receive tasks that match your interests, with a mentor by your side. Tasks are agreed on an ongoing basis with you.",
+  "whyEn": "The employer is looking for students in IT."
  },
  {
   "title": "Løbende stillingsopslag: Studentermedhjælpere til Facility Services",
@@ -47950,8 +48347,8 @@
   "openToAll": false,
   "id": "x80665f655e56",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You help the QA team ensure the quality of Trackman's golf and sports products, including reporting and troubleshooting issues for stakeholders. You also attend daily status meetings and write notes and minutes."
+  "blurbEn": "You help the QA team ensure the quality of Trackman's golf and sports products, including reporting and troubleshooting issues for stakeholders. You also attend daily status meetings and write notes and minutes.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -48006,8 +48403,8 @@
   "openToAll": false,
   "id": "x582e5c860714",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You produce and plan content for social media and press releases for Fairhuset Aarhus, and help create events and workshops for young people. You work on target group analysis and strategy for which platforms to use and when."
+  "blurbEn": "You produce and plan content for social media and press releases for Fairhuset Aarhus, and help create events and workshops for young people. You work on target group analysis and strategy for which platforms to use and when.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -48049,8 +48446,8 @@
   "openToAll": false,
   "id": "x5f2d350a3e88",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "The intern gets their own tasks in bid calculation, construction site/prefabrication or IT, with support from a mentor. A training plan is followed up during the internship, which ends with an evaluation."
+  "blurbEn": "The intern gets their own tasks in bid calculation, construction site/prefabrication or IT, with support from a mentor. A training plan is followed up during the internship, which ends with an evaluation.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -48107,8 +48504,8 @@
   "openToAll": false,
   "id": "x833e763c770d",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, IT, engineering, and technology.",
-  "blurbEn": "You book supplier invoices and operating costs in a large finance team. You also assist ad hoc in Finance Operations, working closely with the Group Financial Manager."
+  "blurbEn": "You book supplier invoices and operating costs in a large finance team. You also assist ad hoc in Finance Operations, working closely with the Group Financial Manager.",
+  "whyEn": "The employer is looking for students in economics and auditing, IT, engineering, and technology."
  },
  {
   "studies": [
@@ -48154,8 +48551,8 @@
   "openToAll": false,
   "id": "xb2c04cd99693",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "You screen new projects and investments, prepare accounting and market analyses, and write decision papers for property deals. You also help with documents such as local plans, municipal plans and data rooms."
+  "blurbEn": "You screen new projects and investments, prepare accounting and market analyses, and write decision papers for property deals. You also help with documents such as local plans, municipal plans and data rooms.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -48215,8 +48612,8 @@
   "openToAll": false,
   "id": "x968ed1fedc9a",
   "live": true,
-  "whyEn": "The employer is looking for students in natural science, medicine, and health.",
-  "blurbEn": "You register and prepare samples, run analyses on laboratory instruments, and restock supplies and clean the lab. You receive training and work alongside other students in a student team."
+  "blurbEn": "You register and prepare samples, run analyses on laboratory instruments, and restock supplies and clean the lab. You receive training and work alongside other students in a student team.",
+  "whyEn": "The employer is looking for students in natural science, medicine, and health."
  },
  {
   "studies": [
@@ -48271,8 +48668,8 @@
   "openToAll": false,
   "id": "xb46452e7d37f",
   "live": true,
-  "whyEn": "The employer is looking for students in natural science, agriculture and nature, chemistry, and biotech.",
-  "blurbEn": "You receive and register soil and construction material samples and prepare them for analysis on GC-FID and GC-MS. The work mainly takes place in evening and weekend hours, when you work independently in the lab."
+  "blurbEn": "You receive and register soil and construction material samples and prepare them for analysis on GC-FID and GC-MS. The work mainly takes place in evening and weekend hours, when you work independently in the lab.",
+  "whyEn": "The employer is looking for students in natural science, agriculture and nature, chemistry, and biotech."
  },
  {
   "catFam": true,
@@ -48357,8 +48754,8 @@
   "openToAll": false,
   "id": "x11903ea1c14c",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "You join a project team on construction cases and gain insight into planning, coordination, quality assurance and daily work on the construction site. The internship is arranged together with you based on your interests and education."
+  "blurbEn": "You join a project team on construction cases and gain insight into planning, coordination, quality assurance and daily work on the construction site. The internship is arranged together with you based on your interests and education.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -48410,8 +48807,8 @@
   "openToAll": false,
   "id": "x4f4e22d9e34e",
   "live": true,
-  "whyEn": "The employer is looking for students in medicine and health.",
-  "blurbEn": "You drive to older clients' homes and carry out training according to programs developed by physiotherapists. You motivate the client and work closely with the physiotherapists on the course of training."
+  "blurbEn": "You drive to older clients' homes and carry out training according to programs developed by physiotherapists. You motivate the client and work closely with the physiotherapists on the course of training.",
+  "whyEn": "The employer is looking for students in medicine and health."
  },
  {
   "openToAll": false,
@@ -48504,8 +48901,8 @@
   "openToAll": false,
   "id": "x43de1e0ecc83",
   "live": true,
-  "whyEn": "The employer is looking for students in social sciences.",
-  "blurbEn": "You work with communication, including graphics, web and social media, and with workforce analyses. You may also help with administration and HR tasks."
+  "blurbEn": "You work with communication, including graphics, web and social media, and with workforce analyses. You may also help with administration and HR tasks.",
+  "whyEn": "The employer is looking for students in social sciences."
  },
  {
   "studies": [
@@ -48558,8 +48955,8 @@
   "openToAll": false,
   "id": "xcf70d8428368",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science.",
-  "blurbEn": "You help with smaller bookkeeping tasks, accounting assistance and administration for small and medium-sized companies. You join various audit teams, meet clients and get guidance from experienced colleagues."
+  "blurbEn": "You help with smaller bookkeeping tasks, accounting assistance and administration for small and medium-sized companies. You join various audit teams, meet clients and get guidance from experienced colleagues.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science."
  },
  {
   "title": "Praktik og opgaveskrivning for studerende ved universiteterne",
@@ -48790,8 +49187,8 @@
   "openToAll": false,
   "id": "xea7b6e55358e",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, food and veterinary science, engineering, and technology.",
-  "blurbEn": "You run and develop the company's employee intranet and create news and content for internal and external channels such as LinkedIn and Facebook. You also support HR with communication tasks, e.g. writing job ads."
+  "blurbEn": "You run and develop the company's employee intranet and create news and content for internal and external channels such as LinkedIn and Facebook. You also support HR with communication tasks, e.g. writing job ads.",
+  "whyEn": "The employer is looking for students in language and communication, food and veterinary science, engineering, and technology."
  },
  {
   "catFam": true,
@@ -48890,8 +49287,8 @@
   "openToAll": false,
   "id": "xc50946a3a229",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, social science.",
-  "blurbEn": "You do smaller bookkeeping tasks and help with accounts and administrative tasks for small and medium-sized companies. You are part of several audit teams and have a fair amount of customer contact."
+  "blurbEn": "You do smaller bookkeeping tasks and help with accounts and administrative tasks for small and medium-sized companies. You are part of several audit teams and have a fair amount of customer contact.",
+  "whyEn": "The employer is looking for students in economics and auditing, social science."
  },
  {
   "studies": [
@@ -48940,8 +49337,8 @@
   "openToAll": false,
   "id": "x9c9f4cbd7444",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You work closely with an experienced IT developer, and you agree on the content of the internship together. You get to know open source tools such as Java, Spring Boot and React."
+  "blurbEn": "You work closely with an experienced IT developer, and you agree on the content of the internship together. You get to know open source tools such as Java, Spring Boot and React.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -48992,8 +49389,8 @@
   "openToAll": false,
   "id": "x5a82f7bc70aa",
   "live": true,
-  "whyEn": "The employer is looking for students in food and veterinary, agriculture, and nature, climate, environment, and energy.",
-  "blurbEn": "You work in a small team focused on nutrition and health, and you can join projects or dive deep into a topic. Typical tasks include content for ernaeringsfokus.dk, running events and Madskoler, and developing materials."
+  "blurbEn": "You work in a small team focused on nutrition and health, and you can join projects or dive deep into a topic. Typical tasks include content for ernaeringsfokus.dk, running events and Madskoler, and developing materials.",
+  "whyEn": "The employer is looking for students in food and veterinary, agriculture, and nature, climate, environment, and energy."
  },
  {
   "catFam": true,
@@ -49138,8 +49535,8 @@
   "openToAll": false,
   "id": "x9fc83c2f0285",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You do research tasks, write and version texts for press work, newsletters and social media, and have contact with journalists. In your daily work you brainstorm with Epicent's PR specialists."
+  "blurbEn": "You do research tasks, write and version texts for press work, newsletters and social media, and have contact with journalists. In your daily work you brainstorm with Epicent's PR specialists.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -49197,8 +49594,8 @@
   "openToAll": false,
   "id": "xe6f127014d85",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You work in the development team on software projects, e.g. data models for business analysis, JIRA dashboards and prototypes for automated testing of embedded software. You get a mentor and work alongside experienced developers."
+  "blurbEn": "You work in the development team on software projects, e.g. data models for business analysis, JIRA dashboards and prototypes for automated testing of embedded software. You get a mentor and work alongside experienced developers.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -49251,8 +49648,8 @@
   "openToAll": false,
   "id": "x6baf548bce58",
   "live": true,
-  "whyEn": "The employer is looking for students in humanities, production and logistics, and machinery and design.",
-  "blurbEn": "You do watch duty on board one of Scandlines' ferries and take part in daily operations on the bridge and in the engine room during the internship periods. The internship alternates with school periods on land."
+  "blurbEn": "You do watch duty on board one of Scandlines' ferries and take part in daily operations on the bridge and in the engine room during the internship periods. The internship alternates with school periods on land.",
+  "whyEn": "The employer is looking for students in humanities, production and logistics, and machinery and design."
  },
  {
   "openToAll": false,
@@ -49357,8 +49754,8 @@
   "openToAll": false,
   "id": "x034732a2c200",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design.",
-  "blurbEn": "You develop, produce and evaluate content for Frej's social media, and handle press work and reportage about the organisation's work with green food. You also contribute ideas and take part in communication advisory on projects."
+  "blurbEn": "You develop, produce and evaluate content for Frej's social media, and handle press work and reportage about the organisation's work with green food. You also contribute ideas and take part in communication advisory on projects.",
+  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design."
  },
  {
   "studies": [
@@ -49416,8 +49813,8 @@
   "openToAll": false,
   "id": "xc9c917179d55",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design.",
-  "blurbEn": "You create graphic design for internal and external communication, e.g. presentations, templates, social media and wayfinding on architecture projects. You are involved in the whole process, from brief and concept to rendering and delivery."
+  "blurbEn": "You create graphic design for internal and external communication, e.g. presentations, templates, social media and wayfinding on architecture projects. You are involved in the whole process, from brief and concept to rendering and delivery.",
+  "whyEn": "The employer is looking for students in language and communication, humanities, architecture, art and design."
  },
  {
   "studies": [
@@ -49473,8 +49870,8 @@
   "openToAll": false,
   "id": "xb880714e5f99",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, IT.",
-  "blurbEn": "You help clients implement Microsoft Business Central and their ERP solutions and advise on changes to their systems. You take part in client meetings and workshops and learn the consultant role with a fixed manager and a team."
+  "blurbEn": "You help clients implement Microsoft Business Central and their ERP solutions and advise on changes to their systems. You take part in client meetings and workshops and learn the consultant role with a fixed manager and a team.",
+  "whyEn": "The employer is looking for students in economics and auditing, IT."
  },
  {
   "studies": [
@@ -49517,8 +49914,8 @@
   "openToAll": false,
   "id": "xbb4ceed59656",
   "live": true,
-  "whyEn": "The employer is looking for students in law.",
-  "blurbEn": "You assist with legal research, analyses and memos, prepare hearings and client meetings, and draft or review legal documents and contracts. You take part in projects on transactions, dispute resolution and corporate legal advice alongside experienced lawyers."
+  "blurbEn": "You assist with legal research, analyses and memos, prepare hearings and client meetings, and draft or review legal documents and contracts. You take part in projects on transactions, dispute resolution and corporate legal advice alongside experienced lawyers.",
+  "whyEn": "The employer is looking for students in law."
  },
  {
   "studies": [
@@ -49561,8 +49958,8 @@
   "openToAll": false,
   "id": "x205ee349c1bc",
   "live": true,
-  "whyEn": "The employer is looking for students in law.",
-  "blurbEn": "You do legal research, analyses and memos and help prepare hearings and client meetings. You review and draft legal documents and contracts and take part in projects on transactions, disputes and company law."
+  "blurbEn": "You do legal research, analyses and memos and help prepare hearings and client meetings. You review and draft legal documents and contracts and take part in projects on transactions, disputes and company law.",
+  "whyEn": "The employer is looking for students in law."
  },
  {
   "catFam": true,
@@ -49649,8 +50046,8 @@
   "openToAll": false,
   "id": "xfaaccb9185e9",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "You work in the project team reviewing projects and calculating quotes. You liaise with clients and partners and take part in quality management, document handling and sparring on product development."
+  "blurbEn": "You work in the project team reviewing projects and calculating quotes. You liaise with clients and partners and take part in quality management, document handling and sparring on product development.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -49705,8 +50102,8 @@
   "openToAll": false,
   "id": "xe49e43fed9b6",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, architecture, arts and design, engineering, and technology.",
-  "blurbEn": "You take part in brainstorming and concept development and design communication from start to finish across platforms, e.g. posts, apps, graphics and events. The tasks are for clients such as Coca-Cola and Scandic Hotels."
+  "blurbEn": "You take part in brainstorming and concept development and design communication from start to finish across platforms, e.g. posts, apps, graphics and events. The tasks are for clients such as Coca-Cola and Scandic Hotels.",
+  "whyEn": "The employer is looking for students in IT, architecture, arts and design, engineering, and technology."
  },
  {
   "studies": [
@@ -49773,8 +50170,8 @@
   "openToAll": false,
   "id": "x7ad1ddd2dacd",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, IT, languages and communication.",
-  "blurbEn": "You create content for social media, run the editorial operations of SoMe accounts, and do research and analyses for campaigns. You also help plan events and manage influencer collaborations."
+  "blurbEn": "You create content for social media, run the editorial operations of SoMe accounts, and do research and analyses for campaigns. You also help plan events and manage influencer collaborations.",
+  "whyEn": "The employer is looking for students in marketing and business, IT, languages and communication."
  },
  {
   "studies": [
@@ -49836,8 +50233,8 @@
   "openToAll": false,
   "id": "x4e811d2429d8",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You write press releases, social media posts, and text for video and brochures for 2–4 clients, and take part from strategy to execution. You prepare press contact, run events and manage influencer collaborations."
+  "blurbEn": "You write press releases, social media posts, and text for video and brochures for 2–4 clients, and take part from strategy to execution. You prepare press contact, run events and manage influencer collaborations.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -49888,8 +50285,8 @@
   "openToAll": false,
   "id": "x671a63209922",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You learn best practices in software development and work on the company's internal tools, e.g. a booking system. Later in the placement you may join client projects with sparring and quality assurance from your mentor."
+  "blurbEn": "You learn best practices in software development and work on the company's internal tools, e.g. a booking system. Later in the placement you may join client projects with sparring and quality assurance from your mentor.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -49940,8 +50337,8 @@
   "openToAll": false,
   "id": "x15bbc2cdda3c",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, engineering and technology.",
-  "blurbEn": "You build and set up websites from design files using HTML, CSS, JavaScript and PHP. You solve smaller internal projects and, toward the end of the placement, may join client projects under your mentor's quality assurance."
+  "blurbEn": "You build and set up websites from design files using HTML, CSS, JavaScript and PHP. You solve smaller internal projects and, toward the end of the placement, may join client projects under your mentor's quality assurance.",
+  "whyEn": "The employer is looking for students in IT, engineering and technology."
  },
  {
   "studies": [
@@ -49988,8 +50385,8 @@
   "openToAll": false,
   "id": "x5107a85c8f4f",
   "live": true,
-  "whyEn": "The employer is looking for students in engineering and technology, chemistry and biotech.",
-  "blurbEn": "You work on a development project in AAK's R&D department in Aarhus, as an intern, bachelor's student or master's student. You get a supervisor and a workplace, and the project must be able to create value for the company."
+  "blurbEn": "You work on a development project in AAK's R&D department in Aarhus, as an intern, bachelor's student or master's student. You get a supervisor and a workplace, and the project must be able to create value for the company.",
+  "whyEn": "The employer is looking for students in engineering and technology, chemistry and biotech."
  },
  {
   "studies": [
@@ -50040,8 +50437,8 @@
   "openToAll": true,
   "id": "xcc080f548b21",
   "live": true,
-  "whyEn": "The employer is looking for students in administration, marketing and business.",
-  "blurbEn": "You identify needs among families and students, find a suitable tutor, and sell tutoring packages, including upselling. You supervise the tutors and handle customer service cases on an ongoing basis so the sessions are carried out to everyone's satisfaction."
+  "blurbEn": "You identify needs among families and students, find a suitable tutor, and sell tutoring packages, including upselling. You supervise the tutors and handle customer service cases on an ongoing basis so the sessions are carried out to everyone's satisfaction.",
+  "whyEn": "The employer is looking for students in administration, marketing and business."
  },
  {
   "studies": [
@@ -50087,8 +50484,8 @@
   "openToAll": true,
   "id": "x6141cecb1a4d",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication.",
-  "blurbEn": "You write texts for GoTutor's website, blog and social media, e.g. blog posts, landing pages and SoMe posts. You also work with digital content analysis, and the texts must be measurable by visits and Google ranking."
+  "blurbEn": "You write texts for GoTutor's website, blog and social media, e.g. blog posts, landing pages and SoMe posts. You also work with digital content analysis, and the texts must be measurable by visits and Google ranking.",
+  "whyEn": "The employer is looking for students in language and communication."
  },
  {
   "studies": [
@@ -50141,8 +50538,8 @@
   "openToAll": false,
   "id": "xf97823dd41e0",
   "live": true,
-  "whyEn": "The employer is looking for students in medicine and health.",
-  "blurbEn": "You staff a stand at your educational institution once a month and help fellow students with questions about student membership in DSA. You promote DSA's talks, help plan one event and make sure DSA's materials are visible."
+  "blurbEn": "You staff a stand at your educational institution once a month and help fellow students with questions about student membership in DSA. You promote DSA's talks, help plan one event and make sure DSA's materials are visible.",
+  "whyEn": "The employer is looking for students in medicine and health."
  },
  {
   "studies": [
@@ -50201,8 +50598,8 @@
   "openToAll": false,
   "id": "xd4e04a4c93ba",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You handle IT support, computer setup and user administration, as well as operation and security of systems. You document and standardize work processes according to ISO 27000 and can contribute to the website, intranet and coding."
+  "blurbEn": "You handle IT support, computer setup and user administration, as well as operation and security of systems. You document and standardize work processes according to ISO 27000 and can contribute to the website, intranet and coding.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -50251,8 +50648,8 @@
   "openToAll": false,
   "id": "x2653903f48ff",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business.",
-  "blurbEn": "You work on an internship or project assignment within production, finance, IT or sustainability at an international aluminium company. The placement lasts 3–6 months and is tailored to your study plan."
+  "blurbEn": "You work on an internship or project assignment within production, finance, IT or sustainability at an international aluminium company. The placement lasts 3–6 months and is tailored to your study plan.",
+  "whyEn": "The employer is looking for students in marketing and business."
  },
  {
   "openToAll": false,
@@ -50405,8 +50802,8 @@
   "openToAll": false,
   "id": "x01640a2dcb56",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You produce content for the agency's own channels, e.g. website, social media and ads. You also help develop the marketing strategy together with the director and the social media team."
+  "blurbEn": "You produce content for the agency's own channels, e.g. website, social media and ads. You also help develop the marketing strategy together with the director and the social media team.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -50452,8 +50849,8 @@
   "openToAll": false,
   "id": "xc2b2abd9a589",
   "live": true,
-  "whyEn": "The employer is looking for students in administration and law.",
-  "blurbEn": "You search legal literature and case law, write memos and drafts of procedural submissions and agreement documents, and may take part in client meetings and court hearings. Tasks are shared across the firm, and working hours are typically 1–2 days a week."
+  "blurbEn": "You search legal literature and case law, write memos and drafts of procedural submissions and agreement documents, and may take part in client meetings and court hearings. Tasks are shared across the firm, and working hours are typically 1–2 days a week.",
+  "whyEn": "The employer is looking for students in administration and law."
  },
  {
   "studies": [
@@ -50509,8 +50906,8 @@
   "openToAll": false,
   "id": "xa8da287911e5",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication.",
-  "blurbEn": "You create content for LinkedIn and other digital channels, update the website and write newsletters. You work with employer branding and prepare for and attend trade fairs."
+  "blurbEn": "You create content for LinkedIn and other digital channels, update the website and write newsletters. You work with employer branding and prepare for and attend trade fairs.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication."
  },
  {
   "studies": [
@@ -50564,8 +50961,8 @@
   "openToAll": false,
   "id": "x1ece461cff5e",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication, humanities.",
-  "blurbEn": "You call trade companies to sign them up for Nordic Media's digital newsletters and introduce new clients to their B2B media. You work in AboTeam to develop the subscription business."
+  "blurbEn": "You call trade companies to sign them up for Nordic Media's digital newsletters and introduce new clients to their B2B media. You work in AboTeam to develop the subscription business.",
+  "whyEn": "The employer is looking for students in language and communication, humanities."
  },
  {
   "studies": [
@@ -50626,8 +51023,8 @@
   "openToAll": false,
   "id": "xded830362d39",
   "live": true,
-  "whyEn": "The employer is looking for students in economics and auditing, marketing and business, social science.",
-  "blurbEn": "You learn to implement and customize Dynamics 365 Business Central, especially the finance and accounting modules, for customers. You take part in customer dialogue and advise on budgeting, accounting flows and digitalization together with experienced consultants."
+  "blurbEn": "You learn to implement and customize Dynamics 365 Business Central, especially the finance and accounting modules, for customers. You take part in customer dialogue and advise on budgeting, accounting flows and digitalization together with experienced consultants.",
+  "whyEn": "The employer is looking for students in economics and auditing, marketing and business, social science."
  },
  {
   "studies": [
@@ -50681,8 +51078,8 @@
   "openToAll": false,
   "id": "x28e3944ad78b",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, production, and logistics.",
-  "blurbEn": "You contact potential and existing customers by phone, email and LinkedIn and hold initial sales conversations to identify needs. You update the CRM system, support customer meetings and sales presentations, and suggest ideas for better sales strategies."
+  "blurbEn": "You contact potential and existing customers by phone, email and LinkedIn and hold initial sales conversations to identify needs. You update the CRM system, support customer meetings and sales presentations, and suggest ideas for better sales strategies.",
+  "whyEn": "The employer is looking for students in marketing and business, production, and logistics."
  },
  {
   "studies": [
@@ -50736,8 +51133,8 @@
   "openToAll": false,
   "id": "x4e66e990a744",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication.",
-  "blurbEn": "You write texts, do graphic design tasks and update websites for e-commerce solutions. You also work with social media and advertising and help colleagues with daily tasks."
+  "blurbEn": "You write texts, do graphic design tasks and update websites for e-commerce solutions. You also work with social media and advertising and help colleagues with daily tasks.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication."
  },
  {
   "studies": [
@@ -50791,8 +51188,8 @@
   "openToAll": false,
   "id": "x3495d8890d2f",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, languages and communication.",
-  "blurbEn": "You write SEO texts and other content for websites for customers in various industries. You also create social media content and take part in the company's daily tasks."
+  "blurbEn": "You write SEO texts and other content for websites for customers in various industries. You also create social media content and take part in the company's daily tasks.",
+  "whyEn": "The employer is looking for students in marketing and business, languages and communication."
  },
  {
   "studies": [
@@ -50854,8 +51251,8 @@
   "openToAll": false,
   "id": "x85b3f57a0b2c",
   "live": true,
-  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology.",
-  "blurbEn": "You build and maintain data flows (ETL), monitor and troubleshoot them, and optimize data storage and retrieval together with the Data Engineering team. You also collaborate with other departments to design scalable data solutions."
+  "blurbEn": "You build and maintain data flows (ETL), monitor and troubleshoot them, and optimize data storage and retrieval together with the Data Engineering team. You also collaborate with other departments to design scalable data solutions.",
+  "whyEn": "The employer is looking for students in IT, natural science, engineering and technology."
  },
  {
   "studies": [
@@ -50899,8 +51296,8 @@
   "openToAll": false,
   "id": "x660d046f1949",
   "live": true,
-  "whyEn": "The employer is looking for students in pedagogy and teaching.",
-  "blurbEn": "You guide young people on part-time jobs, hold workshops at schools and youth institutions, and write grant applications for social initiatives. You analyze questionnaires, create social media content and support the organization's volunteers."
+  "blurbEn": "You guide young people on part-time jobs, hold workshops at schools and youth institutions, and write grant applications for social initiatives. You analyze questionnaires, create social media content and support the organization's volunteers.",
+  "whyEn": "The employer is looking for students in pedagogy and teaching."
  },
  {
   "studies": [
@@ -50946,8 +51343,8 @@
   "openToAll": false,
   "id": "xc99db4abf139",
   "live": true,
-  "whyEn": "The employer is looking for students in social sciences.",
-  "blurbEn": "You help the small volunteer secretariat with awareness work, events and projects about Central America. The tasks vary, and you may also work with networks, volunteers and members in Denmark."
+  "blurbEn": "You help the small volunteer secretariat with awareness work, events and projects about Central America. The tasks vary, and you may also work with networks, volunteers and members in Denmark.",
+  "whyEn": "The employer is looking for students in social sciences."
  },
  {
   "studies": [
@@ -50993,8 +51390,8 @@
   "openToAll": true,
   "id": "x3a7b5629366d",
   "live": true,
-  "whyEn": "The employer is looking for students in language and communication.",
-  "blurbEn": "You present Pandasia's products in weekly livestreams on social media. You also answer viewers' questions and comments live."
+  "blurbEn": "You present Pandasia's products in weekly livestreams on social media. You also answer viewers' questions and comments live.",
+  "whyEn": "The employer is looking for students in language and communication."
  },
  {
   "studies": [
@@ -51054,8 +51451,8 @@
   "openToAll": false,
   "id": "xe4e2d7d73bd5",
   "live": true,
-  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities.",
-  "blurbEn": "You shoot and edit videos for Pandasia's social media and help develop creative campaigns. You work closely with the marketing team on content and marketing strategy."
+  "blurbEn": "You shoot and edit videos for Pandasia's social media and help develop creative campaigns. You work closely with the marketing team on content and marketing strategy.",
+  "whyEn": "The employer is looking for students in marketing and business, language and communication, and humanities."
  },
  {
   "studies": [
@@ -51100,8 +51497,8 @@
   "openToAll": false,
   "id": "xfa108c1e4282",
   "live": true,
-  "whyEn": "The employer is looking for students in construction and building engineering.",
-  "blurbEn": "You work with building construction both in the office and on construction sites, including project management, design, quotations and planning. You learn from experienced building designers and gain experience with many different types of tasks."
+  "blurbEn": "You work with building construction both in the office and on construction sites, including project management, design, quotations and planning. You learn from experienced building designers and gain experience with many different types of tasks.",
+  "whyEn": "The employer is looking for students in construction and building engineering."
  },
  {
   "studies": [
@@ -51149,8 +51546,8 @@
   "openToAll": true,
   "id": "xc80802e40adb",
   "live": true,
-  "whyEn": "The employer is looking for students in IT.",
-  "blurbEn": "You answer phone and email inquiries from users of a driving test booking system and Mit Sygefravær, log errors and follow them up. You also help build and organize support documentation."
+  "blurbEn": "You answer phone and email inquiries from users of a driving test booking system and Mit Sygefravær, log errors and follow them up. You also help build and organize support documentation.",
+  "whyEn": "The employer is looking for students in IT."
  },
  {
   "studies": [
@@ -51198,8 +51595,8 @@
   "openToAll": false,
   "id": "x80a7cbab6f33",
   "live": true,
-  "whyEn": "The employer is looking for students in food and veterinary science, chemistry, and biotech.",
-  "blurbEn": "You take part in projects in the laboratory and pilot facilities in Gråsten, e.g. process and product optimization or application testing. You gain insight into food production and how Essentia's proteins are used by customers."
+  "blurbEn": "You take part in projects in the laboratory and pilot facilities in Gråsten, e.g. process and product optimization or application testing. You gain insight into food production and how Essentia's proteins are used by customers.",
+  "whyEn": "The employer is looking for students in food and veterinary science, chemistry, and biotech."
  },
  {
   "studies": [
@@ -51240,8 +51637,8 @@
   "openToAll": false,
   "id": "x99454553c83a",
   "live": true,
-  "whyEn": "The employer is looking for students in architecture, art and design.",
-  "blurbEn": "You work in the competitions department on Danish and international architecture projects in a design-oriented, fast-paced environment. The position is full-time for 6 months and paid."
+  "blurbEn": "You work in the competitions department on Danish and international architecture projects in a design-oriented, fast-paced environment. The position is full-time for 6 months and paid.",
+  "whyEn": "The employer is looking for students in architecture, art and design."
  },
  {
   "catFam": true,

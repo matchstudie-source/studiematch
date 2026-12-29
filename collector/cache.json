@@ -149157,5 +149157,395 @@
   ],
   "why": "Stærkstrøm, elkraftsystemer og værktøjer som MatLab og PowerFactory kræver en elektroteknisk eller energiteknisk baggrund.",
   "openToAll": false
+ },
+ "759ee982b38fb5040d22b5f33027d77bca82ee58": {
+  "fam": "health",
+  "sec": [
+   "social",
+   "education"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Opslaget mangler beskrivelse af arbejdsopgaverne, så den konkrete rolle er ukendt; det er et studentermedhjælperjob ved Hjernesamlingen OPEN i Odense.",
+  "deadlineAt": "2026-12-29T23:59:59+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "psykologi",
+   "sygepleje",
+   "ergoterapi",
+   "fysioterapi",
+   "socialrådgivning",
+   "pædagogik"
+  ],
+  "why": "Hjernesamlingen er et sundheds- og socialt tilbud, så sundheds- og socialfaglige uddannelser passer bedst, men det er usikkert uden opslagets tekst.",
+  "openToAll": false
+ },
+ "47ee97889e62828d0cd1f8198d9287afad44d0ea": {
+  "fam": "health",
+  "sec": [],
+  "danish": "plus",
+  "hMin": 20,
+  "hMax": 20,
+  "skills": [
+   "engelsk kommunikation",
+   "Excel",
+   "PowerPoint",
+   "projektkoordinering",
+   "opfølgning på aktiviteter"
+  ],
+  "blurb": "Du hjælper med koordinering, planlægning og kommunikation i afdelingen, blandt andet ved at forberede præsentationer, mødemateriale og workshops. Du følger op på aftalte handlinger og deadlines og kan bidrage til små forbedringer af processer og værktøjer.",
+  "deadlineAt": "2026-12-31T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration.",
+  "openToAll": false
+ },
+ "506aa103670b704386fcbb53980aa24d5f5349f0": {
+  "fam": "social",
+  "sec": [],
+  "danish": "required",
+  "hMin": 12,
+  "hMax": 12,
+  "skills": [
+   "dataindsamling",
+   "kommunikation med familier",
+   "opmærksomhed på detaljer",
+   "engelsk",
+   "dansk"
+  ],
+  "blurb": "Du hjælper med dataindsamling, når familier med børn på 12-36 måneder besøger laboratoriet, og du står for test-sessioner, dataregistrering og administrative opgaver. Du kan også komme til at kode video, behandle spørgeskemadata og holde kontakt til familierne.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "pædagog",
+   "lærer",
+   "pædagogik",
+   "undervisning",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for pædagogik og undervisning, humaniora, naturvidenskab.",
+  "openToAll": false
+ },
+ "f5d7bd5a9515d2c967f468afa5c4b3986c304bbe": {
+  "fam": "research",
+  "sec": [
+   "social"
+  ],
+  "danish": "no",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "kommunikation med børn og foræ",
+   "samarbejde",
+   "præcision og organisering",
+   "pålidelighed",
+   "MRI-erfaring"
+  ],
+  "blurb": "Du hjælper med at planlægge og gennemføre MR-scanninger af spædbørn på 3-18 måneder på Hvidovre Hospital. Du informerer forsøgsdeltagere, klargør testrummet og kontrollerer udstyret efter hver session.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "naturvidenskab",
+   "biologi",
+   "kemi",
+   "fysik",
+   "geografi",
+   "geologi",
+   "molekylær",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for naturvidenskab, medicin og sundhed.",
+  "openToAll": false
+ },
+ "ef8863aef7fe3c86e8147a3fc3a367e6661b5e5d": {
+  "fam": "customer",
+  "sec": [
+   "finance",
+   "salesops"
+  ],
+  "danish": "required",
+  "hMin": 10,
+  "hMax": 15,
+  "skills": [
+   "tal- og dataforståelse",
+   "detaljesans",
+   "samarbejdsevner",
+   "struktur",
+   "løsningsorientering"
+  ],
+  "blurb": "Du løser afgrænsede planlægnings- og projektopgaver, primært inden for salg og kundeservice, og laver økonomiske beregninger og kundeopfølgning. Du opdaterer også præsentationsmateriale, skriver procedurebeskrivelser og deltager i møder og besigtigelser af lokationer i byen.",
+  "deadlineAt": "2027-01-12T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration.",
+  "openToAll": false
+ },
+ "975c267d4eca8a670b1bd6061472e038df7972e1": {
+  "fam": "software",
+  "sec": [],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Microsoft Power Platform",
+   "low-code",
+   "Power Apps",
+   "problemanalyse",
+   "kommunikation"
+  ],
+  "blurb": "Du modtager og behandler ændringsønsker til formularer og breve bygget i Power Platform og hjælper brugerne med at følge retningslinjerne. Du sparrer også med forretningen om, hvordan platformen kan løse konkrete udfordringer.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, teknik og teknologi.",
+  "openToAll": false
+ },
+ "558ccad5d185bf3de23392f5f266f1bf1d2b9e55": {
+  "fam": "hr",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "content creation",
+   "CRM",
+   "dataanalyse",
+   "budgettering og forecasting",
+   "kundefeedback"
+  ],
+  "blurb": "Du hjælper med indhold, digital markedsføring og optimering af brugerrejser samt med leadhåndtering, salgsstrategier og CRM. Du indsamler også kundefeedback, arbejder med fastholdelse og bidrager til budgettering, forecasting og finansielle analyser.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ha",
+   "erhvervsøkonomi",
+   "business",
+   "marketing",
+   "markedsføring",
+   "cand.merc",
+   "handel",
+   "global business"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for marketing og business.",
+  "openToAll": false
+ },
+ "7951ed3bf3463aa678dfc5d16bcf3c6c88b0d355": {
+  "fam": "marketing",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "plukning",
+   "pakning",
+   "ordenssans",
+   "nøjagtighed",
+   "teamwork"
+  ],
+  "blurb": "Du plukker og pakker ordrer til Matas' webshop i deres lager i Lynge og lægger varer på plads. Arbejdet foregår i morgen-, eftermiddags- og aftentimer, og du bliver oplært i opgaverne.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for produktion og logistik.",
+  "openToAll": true
+ },
+ "4af0fe17ff1fcfd5fd17ac2e16c72a50b0f651be": {
+  "fam": "health",
+  "sec": [],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "kommunikation",
+   "formidling af information",
+   "patientkonsultation",
+   "WinPLC",
+   "selvstændighed"
+  ],
+  "blurb": "Du holder selvstændige konsultationer i en solopraksis på Amager i tæt samarbejde med den praktiserende læge. Der er krav om tre vagter om måneden, og hver vagt er 7 timer.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "eb8e3669a95b56cb75f5be48baddee174c05ff9d": {
+  "fam": "health",
+  "sec": [],
+  "danish": "required",
+  "hMin": 20,
+  "hMax": 25,
+  "skills": [
+   "blodprøvetagning",
+   "EKG",
+   "spirometri",
+   "vaccination",
+   "blodtryksmåling"
+  ],
+  "blurb": "Du hjælper i en sololægepraksis med kliniske undersøgelser som blodprøvetagning, EKG, spirometri og vaccinationer under lægelig supervision. Der indgår også administrative opgaver.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "administration",
+   "administrationsøkonom",
+   "offentlig administration",
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for administration, medicin og sundhed.",
+  "openToAll": false
+ },
+ "d92226e853c52a3494c65adda98548f1df9150d3": {
+  "fam": "health",
+  "sec": [],
+  "danish": "required",
+  "hMin": 8,
+  "hMax": 8,
+  "skills": [
+   "blodprøvetagning",
+   "EKG",
+   "blodtryksmåling",
+   "telefonvisitation",
+   "vagtplanlægning"
+  ],
+  "blurb": "Du tager telefonvisitation og laver forprøver, vaccinationer og simple konsultationer i en almen praksis i Odense N. Du hjælper også med praktiske opgaver og er med til at planlægge holdets vagter.",
+  "deadlineAt": "2027-01-18T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed.",
+  "openToAll": false
+ },
+ "99fde1895e1dadb58744b7fc1d133a1d6e2ff25f": {
+  "fam": "engineering",
+  "sec": [
+   "education",
+   "social"
+  ],
+  "danish": "no",
+  "hMin": 40,
+  "hMax": 40,
+  "skills": [
+   "arabisk",
+   "fransk",
+   "engelsk",
+   "Microsoft Outlook, SharePoint ",
+   "analytiske færdigheder"
+  ],
+  "blurb": "Du støtter registreringen af asylansøgere og flygtninge i Algier ved at følge SOP'er, forny dokumentation og arkivere og digitalisere sagsfiler. Du deltager også i rådgivning og modtagelse og kan tolke ved samtaler, når det er muligt.",
+  "deadlineAt": "2027-01-09T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, sprog og kommunikation, teknik og teknologi.",
+  "openToAll": false
  }
 }
