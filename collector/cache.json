@@ -149584,5 +149584,128 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi, produktion og logistik, maskin og design.",
   "openToAll": false
+ },
+ "bf033bbda4d0e4d116f3c1789c43efffdaef5e33": {
+  "fam": "finance",
+  "sec": [
+   "bi",
+   "operations"
+  ],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "Power BI",
+   "dataanalyse",
+   "rapportering"
+  ],
+  "blurb": "Du udarbejder og vedligeholder løbende rapportering og performanceopfølgning og understøtter controlling af økonomiske og operationelle nøgletal. Du indsamler og kvalitetssikrer data fra forskellige systemer og laver ad hoc-analyser for teamet.",
+  "deadlineAt": "2027-01-11T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "erhvervsøkonomi",
+   "økonomi",
+   "cand.merc",
+   "ha",
+   "statistik",
+   "matematik-økonomi",
+   "datalogi"
+  ],
+  "why": "Jobbet kræver analytisk arbejde med tal, data og controlling, hvilket er kernen i økonomiske uddannelser.",
+  "openToAll": false
+ },
+ "ec7a6bc1a06ac9d1299c9e0b3805a7825467a05f": {
+  "fam": "engineering",
+  "sec": [
+   "hr",
+   "software"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [],
+  "blurb": "Job DescriptionOperations Engineer, InfrastructureAs an Operations Engineer in Netcompany Infrastructure, you will have the opportunity to work with the technologies that power large-scale IT solutions.",
+  "deadlineAt": null,
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "it",
+   "datalogi",
+   "software",
+   "datamatiker",
+   "computer",
+   "data science",
+   "informatik",
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for IT, teknik og teknologi."
+ },
+ "2900bea7bde84c20ad56ac11d59104272eba5e53": {
+  "fam": "hr",
+  "sec": [
+   "marketing"
+  ],
+  "danish": "no",
+  "hMin": 14,
+  "hMax": 14,
+  "skills": [
+   "Office-pakken",
+   "engelsk i skrift og tale",
+   "personaleadministration",
+   "lønadministration",
+   "journalisering"
+  ],
+  "blurb": "Du udarbejder ansættelsesbeviser og oretter medarbejdere i HR-systemet SDU HCM. Du registrerer også refusioner og vederlag som honorarer og censorvederlag i lønsystemet og vedligeholder data.",
+  "deadlineAt": "2027-01-13T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "hr",
+   "human resource"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for HR.",
+  "openToAll": false
+ },
+ "6054027bf1db5df7974422e933fbc55261d0d8e9": {
+  "fam": "bi",
+  "sec": [
+   "finance"
+  ],
+  "danish": "plus",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Excel",
+   "PowerPoint",
+   "Power BI",
+   "dataanalyse",
+   "rapportering"
+  ],
+  "blurb": "Du udarbejder og vedligeholder løbende rapporter og performanceopfølgning på økonomiske og operationelle nøgletal. Du indsamler og kvalitetssikrer data fra forskellige systemer og hjælper med ad hoc-analyser og forbedring af rapporteringsprocesser.",
+  "deadlineAt": "2027-01-10T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "økonomi",
+   "revision",
+   "regnskab",
+   "finans",
+   "finansøkonom",
+   "erhvervsøkonomi",
+   "ha",
+   "cand.merc",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
+  "openToAll": false
  }
 }

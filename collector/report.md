@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-30 15:25 UTC
+# Jobindsamling 2026-12-30 23:17 UTC
 
-983 studiejob gemt. AI-kald i denne kørsel: 1, oversættelser: 1.
+983 studiejob gemt. AI-kald i denne kørsel: 4, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@
 | Statslige arbejdsgivere | hrmanager | 500 | 17 |  |
 | Saxo Bank | workday | 0 | 0 | fejl: HTTPError |
 | Lunar | teamtailor | 26 | 0 |  |
-| Pleo | ashby | 21 | 0 |  |
+| Pleo | ashby | 20 | 0 |  |
 | PFA | sitemap | 0 | 0 |  |
 | ATP | hrmanager | 26 | 1 |  |
 | PKA | hrmanager | 0 | 0 |  |
@@ -66,7 +66,7 @@
 | Gjensidige | rmk | 2 | 1 |  |
 | LB Forsikring | emply | 0 | 0 | 8 opslag på joblisten, 0 ligner studiejob |
 | KPMG Danmark | hrmanager | 13 | 0 |  |
-| BDO Danmark | emply | 2 | 2 | 30 opslag på joblisten, 2 ligner studiejob |
+| BDO Danmark | emply | 2 | 2 | 32 opslag på joblisten, 2 ligner studiejob |
 | twoday | teamtailor | 7 | 0 |  |
 | Columbus | teamtailor | 76 | 0 |  |
 | Templafy | teamtailor | 2 | 0 |  |
@@ -81,9 +81,9 @@
 | HK | hrmanager | 14 | 2 |  |
 | Aarhus Kommune | hrmanager | 249 | 5 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
-| Aalborg Kommune | emply | 5 | 4 | 160 opslag på joblisten, 5 ligner studiejob |
+| Aalborg Kommune | emply | 5 | 4 | 161 opslag på joblisten, 5 ligner studiejob |
 | Frederiksberg Kommune | emply | 3 | 3 | 84 opslag på joblisten, 3 ligner studiejob |
-| Hvidovre Kommune | hrmanager | 52 | 0 |  |
+| Hvidovre Kommune | hrmanager | 53 | 0 |  |
 | Brøndby Kommune | emply | 0 | 0 | 38 opslag på joblisten, 0 ligner studiejob |
 | Næstved Kommune | emply | 2 | 0 | 67 opslag på joblisten, 2 ligner studiejob |
 | Holbæk Kommune | emply | 0 | 0 | ingen jobliste fundet |
@@ -108,22 +108,22 @@
 | Coloplast | rmk | 3 | 1 |  |
 | Everllence | rmk | 4 | 3 |  |
 | Ascendis Pharma | workable | 21 | 1 |  |
-| Ballerup Kommune | emply | 2 | 2 | 51 opslag på joblisten, 2 ligner studiejob |
+| Ballerup Kommune | emply | 2 | 2 | 49 opslag på joblisten, 2 ligner studiejob |
 | Novo Nordisk Fonden | workable | 9 | 0 |  |
 | Albertslund Kommune | emply | 0 | 0 | 34 opslag på joblisten, 0 ligner studiejob |
 | Billund Kommune | hrmanager | 21 | 0 |  |
-| Faxe Kommune | hrmanager | 44 | 0 |  |
+| Faxe Kommune | hrmanager | 43 | 0 |  |
 | Fredericia Kommune | emply | 0 | 0 | 54 opslag på joblisten, 0 ligner studiejob |
 | Frederikshavn Kommune | emply | 1 | 1 | 38 opslag på joblisten, 1 ligner studiejob |
 | Faaborg-Midtfyn Kommune | hrmanager | 41 | 0 |  |
-| Glostrup Kommune | emply | 1 | 1 | 37 opslag på joblisten, 1 ligner studiejob |
+| Glostrup Kommune | emply | 1 | 1 | 39 opslag på joblisten, 1 ligner studiejob |
 | Greve Kommune | hrmanager | 0 | 0 |  |
-| Guldborgsund Kommune | emply | 0 | 0 | 30 opslag på joblisten, 0 ligner studiejob |
+| Guldborgsund Kommune | emply | 0 | 0 | 29 opslag på joblisten, 0 ligner studiejob |
 | Haderslev Kommune | emply | 0 | 0 | 40 opslag på joblisten, 0 ligner studiejob |
 | Halsnæs Kommune | emply | 0 | 0 | 21 opslag på joblisten, 0 ligner studiejob |
 | Hedensted Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Hjørring Kommune | hrmanager | 0 | 0 |  |
-| Ikast-Brande Kommune | emply | 0 | 0 | 53 opslag på joblisten, 0 ligner studiejob |
+| Ikast-Brande Kommune | emply | 0 | 0 | 54 opslag på joblisten, 0 ligner studiejob |
 | Lemvig Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
 | Mariagerfjord Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Morsø Kommune | emply | 0 | 0 | 15 opslag på joblisten, 0 ligner studiejob |
@@ -142,15 +142,15 @@
 | Aleris | hrmanager | 3 | 0 |  |
 | Lidl Danmark | sitemap | 0 | 0 |  |
 | REMA 1000 | hrmanager | 84 | 0 |  |
-| Magasin | teamtailor | 18 | 2 |  |
+| Magasin | teamtailor | 19 | 2 |  |
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 10 | 0 |  |
 | Danske Spil | teamtailor | 4 | 1 |  |
-| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
+| Topdanmark | workday | 2 | 2 |  |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 972 | 900 | 1048 af 1048 opslag hentet, 972 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 964 | 893 | 1039 af 1039 opslag hentet, 964 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
