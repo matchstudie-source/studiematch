@@ -149547,5 +149547,42 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for IT, sprog og kommunikation, teknik og teknologi.",
   "openToAll": false
+ },
+ "4cadb81b8b47d0045a808bca5f2afa7eae46414f": {
+  "fam": "engineering",
+  "sec": [
+   "pmo",
+   "operations"
+  ],
+  "danish": "plus",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "teknisk forståelse",
+   "SAP",
+   "teknisk projektledelse",
+   "analyse af produktionsudstyr",
+   "samarbejde på tværs"
+  ],
+  "blurb": "Du kortlægger produktionsudstyr, sliddele og vedligeholdsbehov og opbygger maskinstruktur, reservedele og vedligeholdsintervaller i SAP. Du udarbejder en model for implementering og drift og overdrager den til teknikerteamet.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "logistik",
+   "produktion",
+   "supply chain",
+   "transport",
+   "global business",
+   "operations",
+   "maskin",
+   "mekanik",
+   "produktudvikling"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi, produktion og logistik, maskin og design.",
+  "openToAll": false
  }
 }
