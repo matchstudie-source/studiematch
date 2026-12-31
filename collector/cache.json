@@ -149707,5 +149707,215 @@
   ],
   "why": "Arbejdsgiveren søger studerende inden for økonomi og revision, samfundsvidenskab.",
   "openToAll": false
+ },
+ "83e5c40a6be52cae136d0b85c74b096600d92866": {
+  "fam": "health",
+  "sec": [],
+  "danish": "required",
+  "hMin": 15,
+  "hMax": 15,
+  "skills": [
+   "Løn",
+   "R",
+   "Dokumentation"
+  ],
+  "blurb": "Er du fodterapeut med flair for aflastning og lyst til tværfagligt samarbejde?Sårambulatoriet i Holbæk søger en statsautoriseret fodterapeut til en fast stilling på ca.",
+  "deadlineAt": "2027-01-20T00:00:00+00:00",
+  "enrichedBy": "regler",
+  "skip": true,
+  "studies": [
+   "medicin",
+   "sygepleje",
+   "farmaci",
+   "sundhed",
+   "folkesundhed",
+   "fysioterapeut",
+   "ergoterapeut",
+   "bioanalytiker",
+   "jordemoder",
+   "radiograf",
+   "tandpleje",
+   "odontologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for medicin og sundhed."
+ },
+ "12a0c19883bbb6b5cefaedf2acbe720c5b16728a": {
+  "fam": "product",
+  "sec": [
+   "engineering",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "arkitektonisk grundviden",
+   "problem-solving",
+   "research",
+   "BIM",
+   "Revit"
+  ],
+  "blurb": "Du arbejder i et designteam på projekter som boliger, hospitaler og broer, hvor du bl.a. tegner, modellerer, detaljerer og registrerer eksisterende bygninger. Du får en mentor og deltager i interne oplæg om bæredygtighed, BIM og byplanlægning.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "arkitektur",
+   "bygningskonstruktion",
+   "byplanlægning",
+   "bygningsingeniør",
+   "landskabsarkitektur"
+  ],
+  "why": "Jobbet kræver arkitektonisk grundviden og tekniske færdigheder, som primært opbygges på uddannelser inden for arkitektur, bygning og byplanlægning.",
+  "openToAll": false
+ },
+ "4de220756013c7ba370a92d10e7f9304e0ed1e4c": {
+  "fam": "engineering",
+  "sec": [
+   "product",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "problemløsning",
+   "teknisk forståelse",
+   "BIM",
+   "Revit",
+   "informationssøgning"
+  ],
+  "blurb": "Du arbejder i et designteam med tegning, modellering og detaljering af bygninger, og kan deltage i tilsyn på igangværende byggepladser. Du får en mentor og deltager i interne oplæg om bæredygtighed, udbud og restaurering.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "bygningskonstruktør",
+   "arkitektur",
+   "byggeteknologi",
+   "bygningsingeniør",
+   "civilingeniør byggeri",
+   "byggeledelse",
+   "landskabsarkitektur"
+  ],
+  "why": "Jobbet kræver teknisk viden om bygningsdetaljer, konstruktion og byggeprocesser, som kernefagene i disse uddannelser dækker.",
+  "openToAll": false
+ },
+ "517c5e6b321f47ab68efe058d13ff3a071e057b3": {
+  "fam": "product",
+  "sec": [
+   "engineering",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "problemløsning",
+   "kreativ tænkning",
+   "teknisk forståelse",
+   "researchfærdigheder",
+   "BIM"
+  ],
+  "blurb": "Du arbejder i et designteam sammen med arkitekter, byplanlæggere og ingeniører, fx med at tegne, registrere eksisterende bygninger, føre tilsyn på byggepladser og modellere og detaljere bygninger. Du får en mentor, der følger dig gennem praktikken.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "arkitektur",
+   "landskabsarkitektur",
+   "byplanlægning",
+   "bygningskonstruktion",
+   "bygningsingeniør",
+   "geografi"
+  ],
+  "why": "Opgaverne kræver faglig viden om arkitektur, landskab og byplanlægning, som de nævnte uddannelser giver.",
+  "openToAll": false
+ },
+ "d03ce7b4228747dc63a78c158797196fdc1d908c": {
+  "fam": "product",
+  "sec": [
+   "engineering",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "problemløsning",
+   "teknisk forståelse",
+   "kreativitet",
+   "research og informationssøgnin",
+   "arkitektonisk grundviden"
+  ],
+  "blurb": "Du arbejder i et designteam sammen med erfarne arkitekter og ingeniører og bruger din faglige viden på projekterne. Opgaverne kan fx være at tegne, registrere eksisterende bygninger, føre tilsyn på byggepladser eller modellere og detaljere bygninger.",
+  "deadlineAt": "2027-05-01T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "arkitektur",
+   "bygningskonstruktion",
+   "byplanlægning",
+   "landskabsarkitektur",
+   "bygningsingeniør"
+  ],
+  "why": "Jobbet kræver viden om arkitektur, byggeri og byplanlægning, som er kernen i disse uddannelser.",
+  "openToAll": false
+ },
+ "b431d8f1ce290bcde3f771c4cb066fad128ff116": {
+  "fam": "product",
+  "sec": [
+   "engineering",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "problemløsning",
+   "kreativ tænkning",
+   "teknisk forståelse",
+   "researchfærdigheder",
+   "arkitektonisk viden"
+  ],
+  "blurb": "Du arbejder i et designteam på et arkitektfirma sammen med erfarne arkitekter, rådgivere og ingeniører, bl.a. med tegninger, modellering, registrering af eksisterende bygninger og opfølgning på byggepladser. Du får en mentor, der følger dig gennem praktikken.",
+  "deadlineAt": "2027-05-01T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "landskabsarkitektur",
+   "byplanlægning",
+   "arkitektur",
+   "bygningsingeniør",
+   "bæredygtigt byggeri"
+  ],
+  "why": "Jobbet kræver faglig viden om landskab, by og bygninger, som man får på landskabsarkitektur, byplanlægning og arkitektur.",
+  "openToAll": false
+ },
+ "4f0056bb63f7ce1607c3fea970cb7523aa6d7236": {
+  "fam": "engineering",
+  "sec": [
+   "product",
+   "bi"
+  ],
+  "danish": "no",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "Revit",
+   "BIM",
+   "bygningskonstruktion",
+   "problemløsning",
+   "skitsering"
+  ],
+  "blurb": "Du bruger din tekniske viden fra studiet i projekter hos Arkitema, fx ved at tegne og detaljere bygninger, registrere eksisterende bygningsmasser og følge byggepladser. Du arbejder i et designteam med en mentor og deltager i interne oplæg om bl.a. bæredygtighed, BIM og udbud.",
+  "deadlineAt": "2027-05-01T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "bygningskonstruktør",
+   "arkitektur",
+   "bygningsingeniør",
+   "byggeledelse",
+   "bygningsteknologi",
+   "byplanlægning",
+   "landskabsarkitektur"
+  ],
+  "why": "Jobbet kræver teknisk viden om bygningskonstruktion og arbejde med tegning, detaljering og byggeri, hvilket passer til bygningskonstruktører og beslægtede bygningsuddannelser.",
+  "openToAll": false
  }
 }

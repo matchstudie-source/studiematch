@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-31 15:35 UTC
+# Jobindsamling 2026-12-31 23:05 UTC
 
-956 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
+955 studiejob gemt. AI-kald i denne kørsel: 7, oversættelser: 1.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -79,7 +79,7 @@
 | 3 Danmark | teamtailor | 18 | 1 |  |
 | ISS | rmk | 1 | 0 |  |
 | HK | hrmanager | 14 | 2 |  |
-| Aarhus Kommune | hrmanager | 245 | 5 |  |
+| Aarhus Kommune | hrmanager | 245 | 4 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
 | Aalborg Kommune | emply | 5 | 4 | 161 opslag på joblisten, 5 ligner studiejob |
 | Frederiksberg Kommune | emply | 3 | 3 | 84 opslag på joblisten, 3 ligner studiejob |
@@ -136,7 +136,7 @@
 | Struer Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Tønder Kommune | emply | 0 | 0 | 36 opslag på joblisten, 0 ligner studiejob |
-| Varde Kommune | emply | 2 | 2 | 28 opslag på joblisten, 2 ligner studiejob |
+| Varde Kommune | emply | 1 | 1 | 25 opslag på joblisten, 1 ligner studiejob |
 | Tandlægen.dk | hrmanager | 6 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 2 opslag på joblisten, 0 ligner studiejob |
 | Aleris | hrmanager | 3 | 0 |  |
@@ -146,11 +146,11 @@
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 10 | 0 |  |
 | Danske Spil | teamtailor | 4 | 1 |  |
-| Topdanmark | workday | 2 | 2 |  |
+| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 953 | 882 | 1027 af 1027 opslag hentet, 953 er studiejob eller praktik i Danmark |
-| Nemlig.com | hrmanager | 7 | 0 |  |
+| StuderendeOnline.dk | studerendeonline | 938 | 868 | 1009 af 1009 opslag hentet, 938 er studiejob eller praktik i Danmark |
+| Nemlig.com | hrmanager | 5 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
