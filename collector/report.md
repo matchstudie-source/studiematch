@@ -1,6 +1,6 @@
-# Jobindsamling 2026-12-30 23:17 UTC
+# Jobindsamling 2026-12-31 15:35 UTC
 
-983 studiejob gemt. AI-kald i denne kørsel: 4, oversættelser: 1.
+956 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -32,16 +32,16 @@
 | Carelink | evergreen | 1 | 1 |  |
 | SundVikar | evergreen | 1 | 1 |  |
 | Redpill Linpro | teamtailor | 11 | 1 |  |
-| Region Syddanmark | hrmanager | 321 | 5 |  |
-| Novo Nordisk | rmk | 17 | 4 |  |
+| Region Syddanmark | hrmanager | 316 | 5 |  |
+| Novo Nordisk | rmk | 18 | 5 |  |
 | Novonesis | workday | 0 | 0 | fejl: HTTPError |
 | LEO Pharma | rmk | 1 | 0 |  |
 | Demant | rmk | 5 | 3 |  |
 | GN Group | workday | 0 | 0 | fejl: HTTPError |
 | Bavarian Nordic | workday | 0 | 0 | fejl: HTTPError |
-| ALK | teamtailor | 43 | 0 |  |
+| ALK | teamtailor | 42 | 0 |  |
 | Vestas | rmk | 3 | 2 |  |
-| Energinet | hrmanager | 48 | 1 |  |
+| Energinet | hrmanager | 47 | 1 |  |
 | Norlys | sitemap | 0 | 0 |  |
 | Andel | hrmanager | 11 | 0 |  |
 | HOFOR | hrmanager | 23 | 4 |  |
@@ -79,7 +79,7 @@
 | 3 Danmark | teamtailor | 18 | 1 |  |
 | ISS | rmk | 1 | 0 |  |
 | HK | hrmanager | 14 | 2 |  |
-| Aarhus Kommune | hrmanager | 249 | 5 |  |
+| Aarhus Kommune | hrmanager | 245 | 5 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
 | Aalborg Kommune | emply | 5 | 4 | 161 opslag på joblisten, 5 ligner studiejob |
 | Frederiksberg Kommune | emply | 3 | 3 | 84 opslag på joblisten, 3 ligner studiejob |
@@ -87,13 +87,13 @@
 | Brøndby Kommune | emply | 0 | 0 | 38 opslag på joblisten, 0 ligner studiejob |
 | Næstved Kommune | emply | 2 | 0 | 67 opslag på joblisten, 2 ligner studiejob |
 | Holbæk Kommune | emply | 0 | 0 | ingen jobliste fundet |
-| Svendborg Kommune | emply | 0 | 0 | 43 opslag på joblisten, 0 ligner studiejob |
+| Svendborg Kommune | emply | 0 | 0 | 42 opslag på joblisten, 0 ligner studiejob |
 | Politiet | rmk | 24 | 13 |  |
 | Forbrugerrådet Tænk | hrmanager | 3 | 0 |  |
 | Roskilde Universitet | hrmanager | 1 | 0 |  |
 | IT-Universitetet | hrmanager | 11 | 0 |  |
 | Københavns Professionshøjskole | emply | 7 | 6 | 21 opslag på joblisten, 7 ligner studiejob |
-| Statslige arbejdsgivere | hrmanager | 47 | 2 |  |
+| Statslige arbejdsgivere | hrmanager | 46 | 1 |  |
 | VIA University College | emply | 3 | 1 | 24 opslag på joblisten, 3 ligner studiejob |
 | UCN | emply | 1 | 0 | 2 opslag på joblisten, 1 ligner studiejob |
 | Erhvervsakademi København | emply | 4 | 2 | 7 opslag på joblisten, 4 ligner studiejob |
@@ -120,10 +120,10 @@
 | Greve Kommune | hrmanager | 0 | 0 |  |
 | Guldborgsund Kommune | emply | 0 | 0 | 29 opslag på joblisten, 0 ligner studiejob |
 | Haderslev Kommune | emply | 0 | 0 | 40 opslag på joblisten, 0 ligner studiejob |
-| Halsnæs Kommune | emply | 0 | 0 | 21 opslag på joblisten, 0 ligner studiejob |
+| Halsnæs Kommune | emply | 0 | 0 | 22 opslag på joblisten, 0 ligner studiejob |
 | Hedensted Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Hjørring Kommune | hrmanager | 0 | 0 |  |
-| Ikast-Brande Kommune | emply | 0 | 0 | 54 opslag på joblisten, 0 ligner studiejob |
+| Ikast-Brande Kommune | emply | 0 | 0 | 55 opslag på joblisten, 0 ligner studiejob |
 | Lemvig Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
 | Mariagerfjord Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Morsø Kommune | emply | 0 | 0 | 15 opslag på joblisten, 0 ligner studiejob |
@@ -136,7 +136,7 @@
 | Struer Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Tønder Kommune | emply | 0 | 0 | 36 opslag på joblisten, 0 ligner studiejob |
-| Varde Kommune | emply | 2 | 2 | 29 opslag på joblisten, 2 ligner studiejob |
+| Varde Kommune | emply | 2 | 2 | 28 opslag på joblisten, 2 ligner studiejob |
 | Tandlægen.dk | hrmanager | 6 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 2 opslag på joblisten, 0 ligner studiejob |
 | Aleris | hrmanager | 3 | 0 |  |
@@ -151,6 +151,6 @@
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 964 | 893 | 1039 af 1039 opslag hentet, 964 er studiejob eller praktik i Danmark |
+| StuderendeOnline.dk | studerendeonline | 953 | 882 | 1027 af 1027 opslag hentet, 953 er studiejob eller praktik i Danmark |
 | Nemlig.com | hrmanager | 7 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
