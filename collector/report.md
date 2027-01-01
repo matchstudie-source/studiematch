@@ -1,6 +1,6 @@
-# Jobindsamling 2027-01-01 16:14 UTC
+# Jobindsamling 2027-01-01 23:03 UTC
 
-942 studiejob gemt. AI-kald i denne kørsel: 4, oversættelser: 1.
+932 studiejob gemt. AI-kald i denne kørsel: 0, oversættelser: 0.
 
 | Arbejdsgiver | Kilde | Job i alt | Studiejob | Bemærkning |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@
 | Vestas | rmk | 1 | 0 |  |
 | Energinet | hrmanager | 46 | 1 |  |
 | Norlys | sitemap | 0 | 0 |  |
-| Andel | hrmanager | 15 | 0 |  |
+| Andel | hrmanager | 16 | 0 |  |
 | HOFOR | hrmanager | 23 | 4 |  |
 | Carlsberg | rmk | 1 | 0 |  |
 | Danish Crown | rmk | 3 | 2 |  |
@@ -79,7 +79,7 @@
 | 3 Danmark | teamtailor | 17 | 1 |  |
 | ISS | rmk | 1 | 0 |  |
 | HK | hrmanager | 14 | 2 |  |
-| Aarhus Kommune | hrmanager | 236 | 4 |  |
+| Aarhus Kommune | hrmanager | 236 | 3 |  |
 | Odense Kommune | hrmanager | 0 | 0 |  |
 | Aalborg Kommune | emply | 5 | 4 | 158 opslag på joblisten, 5 ligner studiejob |
 | Frederiksberg Kommune | emply | 3 | 3 | 81 opslag på joblisten, 3 ligner studiejob |
@@ -123,7 +123,7 @@
 | Halsnæs Kommune | emply | 0 | 0 | 22 opslag på joblisten, 0 ligner studiejob |
 | Hedensted Kommune | emply | 0 | 0 | ingen jobliste fundet |
 | Hjørring Kommune | hrmanager | 0 | 0 |  |
-| Ikast-Brande Kommune | emply | 0 | 0 | 51 opslag på joblisten, 0 ligner studiejob |
+| Ikast-Brande Kommune | emply | 0 | 0 | 10 opslag på joblisten, 0 ligner studiejob |
 | Lemvig Kommune | emply | 0 | 0 | 18 opslag på joblisten, 0 ligner studiejob |
 | Mariagerfjord Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
 | Morsø Kommune | emply | 0 | 0 | 13 opslag på joblisten, 0 ligner studiejob |
@@ -135,8 +135,8 @@
 | Stevns Kommune | emply | 0 | 0 | 20 opslag på joblisten, 0 ligner studiejob |
 | Struer Kommune | emply | 0 | 0 | 24 opslag på joblisten, 0 ligner studiejob |
 | Syddjurs Kommune | emply | 0 | 0 | 6 opslag på joblisten, 0 ligner studiejob |
-| Tønder Kommune | emply | 0 | 0 | 36 opslag på joblisten, 0 ligner studiejob |
-| Varde Kommune | emply | 1 | 1 | 25 opslag på joblisten, 1 ligner studiejob |
+| Tønder Kommune | emply | 0 | 0 | 35 opslag på joblisten, 0 ligner studiejob |
+| Varde Kommune | emply | 1 | 1 | 23 opslag på joblisten, 1 ligner studiejob |
 | Tandlægen.dk | hrmanager | 5 | 0 |  |
 | Capio Danmark | emply | 0 | 0 | 2 opslag på joblisten, 0 ligner studiejob |
 | Aleris | hrmanager | 3 | 0 |  |
@@ -146,11 +146,11 @@
 | 7-Eleven Danmark | emply | 0 | 0 | ingen jobliste fundet |
 | Boozt | teamtailor | 10 | 0 |  |
 | Danske Spil | teamtailor | 4 | 1 |  |
-| Topdanmark | workday | 2 | 2 |  |
+| Topdanmark | workday | 0 | 0 | fejl: HTTPError |
 | Accenture Danmark | workday | 0 | 0 | fejl: HTTPError |
 | Kammeradvokaten | emply | 0 | 0 | 4 opslag på joblisten, 0 ligner studiejob |
 | Bech-Bruun | emply | 0 | 0 | ingen jobliste fundet |
 | Accura | hrmanager | 8 | 1 |  |
-| StuderendeOnline.dk | studerendeonline | 937 | 867 | 1008 af 1008 opslag hentet, 937 er studiejob eller praktik i Danmark |
-| Nemlig.com | hrmanager | 5 | 0 |  |
+| StuderendeOnline.dk | studerendeonline | 924 | 854 | 995 af 995 opslag hentet, 924 er studiejob eller praktik i Danmark |
+| Nemlig.com | hrmanager | 3 | 0 |  |
 | Carlsbergfondet | teamtailor | 15 | 0 |  |
