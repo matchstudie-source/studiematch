@@ -149917,5 +149917,148 @@
   ],
   "why": "Jobbet kræver teknisk viden om bygningskonstruktion og arbejde med tegning, detaljering og byggeri, hvilket passer til bygningskonstruktører og beslægtede bygningsuddannelser.",
   "openToAll": false
+ },
+ "bc58ee0518ff062cc740445b1953721e8e6dc397": {
+  "fam": "datasci",
+  "sec": [
+   "operations",
+   "bi"
+  ],
+  "danish": "required",
+  "hMin": 0,
+  "hMax": 0,
+  "skills": [
+   "dataanalyse",
+   "dashboards",
+   "automatisering",
+   "generativ AI",
+   "Power Platform"
+  ],
+  "blurb": "Du analyserer drifts- og procesdata i Pilot Operations og udvikler dashboards eller enkle digitale værktøjer. Du kan også afprøve generativ AI og Power Platform på konkrete problemer og bygge prototyper, som testes med brugere.",
+  "deadlineAt": "2027-01-10T23:59:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "datalogi",
+   "data science",
+   "business analytics",
+   "digitalisering",
+   "it",
+   "teknisk ingeniør",
+   "produktionsteknologi"
+  ],
+  "why": "Jobbet kræver dataanalyse, digitale værktøjer og forståelse for processer, hvilket datalogi, data science og digitalisering dækker godt.",
+  "openToAll": false
+ },
+ "717205c37c6f97648a56809fb29c001c28ac85c9": {
+  "fam": "engineering",
+  "sec": [],
+  "danish": "required",
+  "hMin": 37,
+  "hMax": 37,
+  "skills": [
+   "byggeteknisk analyse",
+   "rapportskrivning",
+   "tilstandsvurdering",
+   "kundedialog",
+   "vedligeholdelsesplanlægning"
+  ],
+  "blurb": "Du deltager i den daglige rådgivning med tilstandsvurderinger, vedligeholdelsesplaner og tekniske gennemgange af ældre ejendomme. Du følger også med i, hvordan renoveringsprojekter projekteres, planlægges og udføres.",
+  "deadlineAt": null,
+  "enrichedBy": "ai",
+  "studies": [
+   "ingeniør",
+   "teknologi",
+   "teknik",
+   "engineering",
+   "byggeri",
+   "bygning",
+   "anlæg",
+   "konstruktør",
+   "byggeteknologi"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for teknik og teknologi, byggeri og konstruktion.",
+  "openToAll": false
+ },
+ "50211c8c132cecf31cece3c43f85a6f7c49a853f": {
+  "fam": "social",
+  "sec": [
+   "public"
+  ],
+  "danish": "plus",
+  "hMin": 30,
+  "hMax": 37,
+  "skills": [
+   "opsøgende arbejde",
+   "relationsarbejde",
+   "formidling",
+   "arrangementsplanlægning",
+   "selvstændighed"
+  ],
+  "blurb": "Du besøger herberger, væresteder og andre sociale tilbud for at fortælle om WeShelters LGBT+ indsatser og skabe kontakt til målgruppen og medarbejdere. Du hjælper også med at planlægge og afvikle sociale og kulturelle arrangementer for LGBT+ personer.",
+  "deadlineAt": "2027-11-27T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for humaniora, samfundsvidenskab.",
+  "openToAll": false
+ },
+ "7150704d8453d3ca40ccfe41bf1f2f98c8bd07c7": {
+  "fam": "marketing",
+  "sec": [
+   "public"
+  ],
+  "danish": "required",
+  "hMin": 37,
+  "hMax": 37,
+  "skills": [
+   "politisk kommunikation",
+   "pressearbejde",
+   "sociale medier",
+   "indholdsproduktion",
+   "politisk analyse"
+  ],
+  "blurb": "Du arbejder i et af partiets fire teams: kommunikation og kampagner, presse, politik eller organisation. Opgaverne kan fx være sociale medier, pressemeddelelser, analyse af politiske forslag og arbejde med medlemmer og lokalforeninger.",
+  "deadlineAt": "2027-11-08T00:00:00+00:00",
+  "enrichedBy": "ai",
+  "studies": [
+   "kommunikation",
+   "journalistik",
+   "medie",
+   "sprog",
+   "engelsk",
+   "tysk",
+   "fransk",
+   "spansk",
+   "humanistisk",
+   "humaniora",
+   "historie",
+   "filosofi",
+   "kultur",
+   "dansk",
+   "statskundskab",
+   "samfundsvidenskab",
+   "sociologi",
+   "økonomi",
+   "politik",
+   "antropologi",
+   "samfundsfag",
+   "socialvidenskab"
+  ],
+  "why": "Arbejdsgiveren søger studerende inden for sprog og kommunikation, humaniora, samfundsvidenskab.",
+  "openToAll": false
  }
 }
